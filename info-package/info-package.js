@@ -48,8 +48,6 @@
       paymentDetails: 'Advance payment details (bank, account holder)',
       twintImage: 'TWINT QR image (optional; PNG or JPEG, max. 3 MB)',
       removeTwint: 'Remove TWINT code',
-      confirmLocation: 'Confirm the venue location',
-      selectLocation: 'Select a matching location',
       publicTransport: 'Public transport directions',
       parking: 'Driving and parking directions',
       accommodation: 'Accommodation suggestions',
@@ -73,9 +71,6 @@
       firstDaySaturdayError: 'The first day must be a Saturday.',
       selectTableError: 'Enter at least one table.',
       maxTablesError: 'The total number of tables must not exceed 999.',
-      locationSelected: 'Location selected. Please verify it in the PDF.',
-      chooseLocation: 'Choose the exact address; if none matches, correct the address.',
-      selectLocationError: 'Select the matching venue location above, then download the PDF again.',
       lookupConnectionError: 'Venue lookup could not connect to swisstopo. Check your connection and try again.',
       lookupHttpError: 'Venue lookup failed (HTTP {status}). Try again.',
       lookupResponseError: 'Venue lookup returned an invalid response. Try again.',
@@ -136,8 +131,6 @@
       paymentDetails: 'Angaben zur Vorauszahlung (Bank, Kontoinhaber)',
       twintImage: 'TWINT-QR-Bild (optional; PNG oder JPEG, max. 3 MB)',
       removeTwint: 'TWINT-Code entfernen',
-      confirmLocation: 'Veranstaltungsort bestätigen',
-      selectLocation: 'Passenden Ort auswählen',
       publicTransport: 'Anreise mit öffentlichen Verkehrsmitteln',
       parking: 'Anreise mit dem Auto und Parkplätze',
       accommodation: 'Übernachtungsmöglichkeiten',
@@ -161,9 +154,6 @@
       firstDaySaturdayError: 'Der erste Tag muss ein Samstag sein.',
       selectTableError: 'Gib mindestens einen Tisch an.',
       maxTablesError: 'Die Gesamtzahl der Tische darf 999 nicht überschreiten.',
-      locationSelected: 'Ort ausgewählt. Bitte prüfe ihn im PDF.',
-      chooseLocation: 'Wähle die genaue Adresse aus; falls keine passt, korrigiere die Adresse.',
-      selectLocationError: 'Wähle oben den passenden Veranstaltungsort aus und lade das PDF erneut herunter.',
       lookupConnectionError: 'Die Ortssuche konnte keine Verbindung zu swisstopo herstellen. Prüfe deine Verbindung und versuche es erneut.',
       lookupHttpError: 'Die Ortssuche ist fehlgeschlagen (HTTP {status}). Versuche es erneut.',
       lookupResponseError: 'Die Ortssuche hat eine ungültige Antwort geliefert. Versuche es erneut.',
@@ -224,8 +214,6 @@
       paymentDetails: 'Détails du paiement anticipé (banque, titulaire du compte)',
       twintImage: 'Image du QR TWINT (facultatif ; PNG ou JPEG, max. 3 Mo)',
       removeTwint: 'Supprimer le code TWINT',
-      confirmLocation: 'Confirmer le lieu',
-      selectLocation: 'Sélectionner un lieu correspondant',
       publicTransport: 'Accès en transports publics',
       parking: 'Accès en voiture et stationnement',
       accommodation: 'Suggestions d’hébergement',
@@ -249,9 +237,6 @@
       firstDaySaturdayError: 'Le premier jour doit être un samedi.',
       selectTableError: 'Indiquez au moins une table.',
       maxTablesError: 'Le nombre total de tables ne peut pas dépasser 999.',
-      locationSelected: 'Lieu sélectionné. Veuillez le vérifier dans le PDF.',
-      chooseLocation: 'Choisissez l’adresse exacte ; si aucune ne correspond, corrigez l’adresse.',
-      selectLocationError: 'Sélectionnez le lieu correspondant ci-dessus, puis téléchargez à nouveau le PDF.',
       lookupConnectionError: 'La recherche du lieu n’a pas pu se connecter à swisstopo. Vérifiez votre connexion et réessayez.',
       lookupHttpError: 'Échec de la recherche du lieu (HTTP {status}). Réessayez.',
       lookupResponseError: 'La recherche du lieu a renvoyé une réponse invalide. Réessayez.',
@@ -312,8 +297,6 @@
       paymentDetails: 'Dettagli del pagamento anticipato (banca, intestatario del conto)',
       twintImage: 'Immagine QR TWINT (facoltativa; PNG o JPEG, max. 3 MB)',
       removeTwint: 'Rimuovi codice TWINT',
-      confirmLocation: 'Conferma la sede',
-      selectLocation: 'Seleziona una sede corrispondente',
       publicTransport: 'Indicazioni con i mezzi pubblici',
       parking: 'Indicazioni stradali e parcheggio',
       accommodation: 'Suggerimenti per l’alloggio',
@@ -337,9 +320,6 @@
       firstDaySaturdayError: 'Il primo giorno deve essere un sabato.',
       selectTableError: 'Inserisci almeno un tavolo.',
       maxTablesError: 'Il numero totale di tavoli non può superare 999.',
-      locationSelected: 'Sede selezionata. Verificala nel PDF.',
-      chooseLocation: 'Scegli l’indirizzo esatto; se nessuno corrisponde, correggi l’indirizzo.',
-      selectLocationError: 'Seleziona la sede corrispondente qui sopra e scarica di nuovo il PDF.',
       lookupConnectionError: 'Impossibile connettersi a swisstopo per cercare la sede. Controlla la connessione e riprova.',
       lookupHttpError: 'Ricerca della sede non riuscita (HTTP {status}). Riprova.',
       lookupResponseError: 'La ricerca della sede ha restituito una risposta non valida. Riprova.',
@@ -408,12 +388,9 @@
   var selectedClubReady = false;
   var mapMatches = [];
   var mapQuery = '';
-  var mapMatchLabel = document.getElementById('mapMatchLabel');
-  var mapStatus = document.getElementById('mapStatus');
   var tableCounts = Array.prototype.slice.call(form.querySelectorAll('[data-table-count]'));
   var clubStatusKey = 'clubsLoading';
   var clubStatusNotices = null;
-  var mapStatusKey = '';
   var formMessageKey = '';
   var formMessageParams = {};
 
@@ -462,7 +439,6 @@
     clubStatus.textContent = clubStatusNotices
       ? clubStatusNotices.map(function (notice) { return formT(notice.key, notice.params); }).join(' ')
       : clubStatusKey ? formT(clubStatusKey) : '';
-    mapStatus.textContent = mapStatusKey ? formT(mapStatusKey) : '';
     if (formMessageKey) message.textContent = formT(formMessageKey, formMessageParams);
   }
 
@@ -478,11 +454,6 @@
     clubStatus.textContent = notices.map(function (notice) {
       return formT(notice.key, notice.params);
     }).join(' ');
-  }
-
-  function setMapStatus(key) {
-    mapStatusKey = key || '';
-    mapStatus.textContent = key ? formT(key) : '';
   }
 
   function setFormMessage(key, params) {
@@ -522,38 +493,29 @@
   function clearMapMatches() {
     mapMatches = [];
     mapQuery = '';
-    var option = new Option(formT('selectLocation'), '');
-    option.dataset.formOption = 'selectLocation';
-    form.elements.mapMatch.replaceChildren(option);
-    mapMatchLabel.hidden = true;
-    setMapStatus('');
   }
   ['venue', 'address'].forEach(function (name) {
     form.elements[name].addEventListener('input', clearMapMatches);
   });
-  form.elements.mapMatch.addEventListener('change', function () {
-    setMapStatus(form.elements.mapMatch.value ? 'locationSelected' : '');
-  });
+  function venueMapFor(match) {
+    var lat = match.lat;
+    var lon = match.lon;
+    var latSpan = 0.006;
+    var lonSpan = latSpan * (800 / 480) / Math.cos(lat * Math.PI / 180);
+    var params = new URLSearchParams({
+      SERVICE: 'WMS', REQUEST: 'GetMap', VERSION: '1.3.0',
+      LAYERS: 'ch.swisstopo.pixelkarte-farbe', STYLES: '', CRS: 'CRS:84',
+      BBOX: [lon - lonSpan / 2, lat - latSpan / 2, lon + lonSpan / 2, lat + latSpan / 2].join(','),
+      WIDTH: '800', HEIGHT: '480', FORMAT: 'image/png'
+    });
+    return { url: 'https://wms.geo.admin.ch/?' + params.toString(), label: match.label };
+  }
 
   function prepareVenueMap() {
     if (images.mapImage || !form.elements.automaticMap.checked) return Promise.resolve(null);
     var query = get('address');
     if (mapQuery === query && mapMatches.length) {
-      if (!form.elements.mapMatch.value) {
-        return Promise.reject(formError('selectLocationError'));
-      }
-      var selected = mapMatches[Number(form.elements.mapMatch.value) - 1];
-      var lat = selected.lat;
-      var lon = selected.lon;
-      var latSpan = 0.006;
-      var lonSpan = latSpan * (800 / 480) / Math.cos(lat * Math.PI / 180);
-      var params = new URLSearchParams({
-        SERVICE: 'WMS', REQUEST: 'GetMap', VERSION: '1.3.0',
-        LAYERS: 'ch.swisstopo.pixelkarte-farbe', STYLES: '', CRS: 'CRS:84',
-        BBOX: [lon - lonSpan / 2, lat - latSpan / 2, lon + lonSpan / 2, lat + latSpan / 2].join(','),
-        WIDTH: '800', HEIGHT: '480', FORMAT: 'image/png'
-      });
-      return Promise.resolve({ url: 'https://wms.geo.admin.ch/?' + params.toString(), label: selected.label });
+      return Promise.resolve(venueMapFor(mapMatches[0]));
     }
     setFormMessage('lookingUpVenue');
     var search = new URLSearchParams({ searchText: query, type: 'locations', origins: 'address', sr: '4326', limit: '10' });
@@ -576,16 +538,7 @@
         });
         mapQuery = query;
         if (!mapMatches.length) throw formError('noAddressError');
-        var option = new Option(formT('selectLocation'), '');
-        option.dataset.formOption = 'selectLocation';
-        form.elements.mapMatch.replaceChildren(option);
-        mapMatches.forEach(function (match, index) {
-          form.elements.mapMatch.add(new Option(match.label, String(index + 1)));
-        });
-        mapMatchLabel.hidden = false;
-        setMapStatus('chooseLocation');
-        form.elements.mapMatch.focus();
-        throw formError('selectLocationError');
+        return venueMapFor(mapMatches[0]);
       });
   }
 
@@ -1359,22 +1312,16 @@
     footer(payment);
 
     var rules = [
-      ['Remarks (EN)', 'Rules and regulations', 'ITSF rules and all STF regulations apply, including the individual sport, licence and administration fee regulations. See www.swisstablesoccer.ch.', 'Anti-doping and ethics', 'STF is a member of Swiss Olympic. Swiss Sport Integrity anti-doping regulations and the STF Ethics Charter apply.', 'Tournament administration', 'The administration may adjust the format or schedule when necessary, after consulting the individual sport regulations.', 'Photo and video', 'By registering, participants agree that STF may use photos and video and share them with partners. STF recording cameras cannot be used for video review; only a private camera or the official STF livestream may be used.', 'Exclusion', 'There is no right to a refund in case of exclusion or cancellation.'],
-      ['Bemerkungen (DE)', 'Regelwerke', 'Es gelten die ITSF-Regeln und alle STF-Reglemente, insbesondere das Reglement Individualsport sowie die Lizenz- und Administrationsgebührenregelungen. Siehe www.swisstablesoccer.ch.', 'Antidoping und Ethik', 'Die STF ist Mitglied von Swiss Olympic. Es gelten die Antidoping-Regelungen von Swiss Sport Integrity und die Ethik-Charta der STF.', 'Turnierleitung', 'Die Turnierleitung kann bei Bedarf Format oder Zeitplan anpassen; zuerst ist das Reglement Individualsport zu konsultieren.', 'Foto und Video', 'Mit der Anmeldung stimmen die Teilnehmenden der Nutzung von Foto- und Filmaufnahmen durch die STF und der Weitergabe an Partner zu. STF-Aufzeichnungskameras dürfen nicht für Videobeweise verwendet werden; zulässig sind private Kameras oder der offizielle STF-Livestream.', 'Ausschluss', 'Bei Ausschluss oder Abmeldung besteht kein Anspruch auf Rückerstattung.'],
-      ['Remarques (FR)', 'Règles et règlements', 'Les règles ITSF et tous les règlements STF s’appliquent, notamment le règlement sport individuel et les règles sur les licences et frais administratifs. Voir www.swisstablesoccer.ch.', 'Antidopage et éthique', 'La STF est membre de Swiss Olympic. Les règles antidopage de Swiss Sport Integrity et la charte éthique de la STF s’appliquent.', 'Direction du tournoi', 'La direction peut adapter le format ou les horaires si nécessaire, après consultation du règlement sport individuel.', 'Photos et vidéos', 'En s’inscrivant, les participants acceptent que la STF utilise les photos et vidéos et les transmette à ses partenaires. Les caméras STF destinées à l’enregistrement ne peuvent servir à un examen vidéo ; seules une caméra privée ou la diffusion officielle STF sont admises.', 'Exclusion', 'Aucun remboursement n’est dû en cas d’exclusion ou d’annulation.'],
-      ['Osservazioni (IT)', 'Regole e regolamenti', 'Si applicano le regole ITSF e tutti i regolamenti STF, in particolare quelli sullo sport individuale, le licenze e le tasse amministrative. Vedere www.swisstablesoccer.ch.', 'Antidoping ed etica', 'La STF è membro di Swiss Olympic. Si applicano le norme antidoping di Swiss Sport Integrity e la Carta etica della STF.', 'Direzione del torneo', 'La direzione può modificare il formato o gli orari se necessario, dopo aver consultato il regolamento dello sport individuale.', 'Foto e video', 'Con l’iscrizione, i partecipanti accettano che la STF utilizzi foto e video e li condivida con i partner. Le telecamere STF destinate alle registrazioni non possono essere utilizzate per la verifica video; sono ammesse solo telecamere private o la diretta ufficiale STF.', 'Esclusione', 'In caso di esclusione o rinuncia non è previsto alcun rimborso.']
+      ['Remarks (EN)', 'Rules and regulations', 'ITSF rules and all STF regulations apply, including the individual sport, licence and administration fee regulations. See www.swisstablesoccer.ch.', 'Tournament administration', 'The administration may adjust the format or schedule when necessary, after consulting the individual sport regulations.', 'Photo and video', 'By registering, participants agree that STF may use photos and video and share them with partners. STF recording cameras cannot be used for video review; only a private camera or the official STF livestream may be used.', 'Exclusion', 'There is no right to a refund in case of exclusion or cancellation.'],
+      ['Bemerkungen (DE)', 'Regelwerke', 'Es gelten die ITSF-Regeln und alle STF-Reglemente, insbesondere das Reglement Individualsport sowie die Lizenz- und Administrationsgebührenregelungen. Siehe www.swisstablesoccer.ch.', 'Turnierleitung', 'Die Turnierleitung kann bei Bedarf Format oder Zeitplan anpassen; zuerst ist das Reglement Individualsport zu konsultieren.', 'Foto und Video', 'Mit der Anmeldung stimmen die Teilnehmenden der Nutzung von Foto- und Filmaufnahmen durch die STF und der Weitergabe an Partner zu. STF-Aufzeichnungskameras dürfen nicht für Videobeweise verwendet werden; zulässig sind private Kameras oder der offizielle STF-Livestream.', 'Ausschluss', 'Bei Ausschluss oder Abmeldung besteht kein Anspruch auf Rückerstattung.'],
+      ['Remarques (FR)', 'Règles et règlements', 'Les règles ITSF et tous les règlements STF s’appliquent, notamment le règlement sport individuel et les règles sur les licences et frais administratifs. Voir www.swisstablesoccer.ch.', 'Direction du tournoi', 'La direction peut adapter le format ou les horaires si nécessaire, après consultation du règlement sport individuel.', 'Photos et vidéos', 'En s’inscrivant, les participants acceptent que la STF utilise les photos et vidéos et les transmette à ses partenaires. Les caméras STF destinées à l’enregistrement ne peuvent servir à un examen vidéo ; seules une caméra privée ou la diffusion officielle STF sont admises.', 'Exclusion', 'Aucun remboursement n’est dû en cas d’exclusion ou d’annulation.'],
+      ['Osservazioni (IT)', 'Regole e regolamenti', 'Si applicano le regole ITSF e tutti i regolamenti STF, in particolare quelli sullo sport individuale, le licenze e le tasse amministrative. Vedere www.swisstablesoccer.ch.', 'Direzione del torneo', 'La direzione può modificare il formato o gli orari se necessario, dopo aver consultato il regolamento dello sport individuale.', 'Foto e video', 'Con l’iscrizione, i partecipanti accettano che la STF utilizzi foto e video e li condivida con i partner. Le telecamere STF destinate alle registrazioni non possono essere utilizzate per la verifica video; sono ammesse solo telecamere private o la diretta ufficiale STF.', 'Esclusione', 'In caso di esclusione o rinuncia non è previsto alcun rimborso.']
     ];
     var dressCodeTexts = [
       ['Dress code', 'Sportswear is mandatory for all players (e.g. no jeans). Non-compliance may lead to exclusion from the tournament.'],
       ['Kleiderordnung', 'Für alle Spielerinnen und Spieler gilt die Kleiderordnung. Sportliche Kleidung ist erforderlich (z. B. keine Jeans). Zuwiderhandlungen können zum Ausschluss führen.'],
       ['Code vestimentaire', 'Une tenue sportive est obligatoire pour tous les joueurs et joueuses (par ex. pas de jeans). Tout manquement peut entraîner une exclusion.'],
       ['Abbigliamento', 'L’abbigliamento sportivo è obbligatorio per tutti i giocatori (per esempio, niente jeans). Il mancato rispetto può comportare l’esclusione dal torneo.']
-    ];
-    var ethicsLinks = [
-      ['Swiss Sport Integrity anti-doping regulations', 'STF Ethics Charter', 'en'],
-      ['Antidoping-Regelungen von Swiss Sport Integrity', 'Ethik-Charta', 'de'],
-      ['règles antidopage de Swiss Sport Integrity', 'charte éthique', 'fr'],
-      ['norme antidoping di Swiss Sport Integrity', 'Carta etica', 'it']
     ];
     var remarksFlags = ['🇬🇧', '🇩🇪', '🇫🇷', '🇮🇹'];
     rules.forEach(function (content, index) {
@@ -1383,7 +1330,7 @@
       heading.appendChild(document.createTextNode(' '));
       append(heading, 'span', remarksFlags[index], 'pdf-remarks-flag');
       var rulesGrid = append(section, 'div', undefined, 'pdf-rules');
-      for (var i = 1; i < content.length; i += 2) {
+      [1, 5, 3, 7].forEach(function (i) {
         var text = content[i + 1];
         var block = paragraph(rulesGrid, content[i], i === 1 ? text.replace('www.swisstablesoccer.ch', 'swisstablesoccer.ch') : text);
         if (i === 1) {
@@ -1393,18 +1340,12 @@
           link(description, 'swisstablesoccer.ch', 'https://swisstablesoccer.ch');
           if (parts.length > 1) description.appendChild(document.createTextNode(parts[1]));
         }
-        if (i === 3) {
-          var ethicsDescription = block.querySelector('p');
-          var antiDopingParts = text.split(ethicsLinks[index][0]);
-          var ethicsParts = antiDopingParts[1].split(ethicsLinks[index][1]);
-          ethicsDescription.textContent = antiDopingParts[0];
-          link(ethicsDescription, ethicsLinks[index][0], 'https://swisstablesoccer.ch/anti-doping/');
-          ethicsDescription.appendChild(document.createTextNode(ethicsParts[0]));
-          link(ethicsDescription, ethicsLinks[index][1], 'https://swisstablesoccer.ch/documents/?doc=ethik-charta-' + ethicsLinks[index][2] + '.md');
-          ethicsDescription.appendChild(document.createTextNode(ethicsParts[1]));
-        }
-      }
+      });
       paragraph(rulesGrid, dressCodeTexts[index][0], dressCodeTexts[index][1]);
+      var federationCard = append(rulesGrid, 'div', undefined, 'pdf-block pdf-federation-logo-card');
+      var federationLogo = append(federationCard, 'img', undefined, 'pdf-federation-logo');
+      federationLogo.src = '../assets/img/Logo%20STF_RZ_komplett.png';
+      federationLogo.alt = 'Swiss Tablesoccer Federation';
       footer(section);
     });
 
@@ -1458,6 +1399,28 @@
       });
     });
     footer(contact);
+
+    var integrity = page(doc, 'Integrität, Respekt & Fair Play');
+    integrity.classList.add('pdf-integrity');
+    var integrityGrid = append(integrity, 'div', undefined, 'pdf-rules');
+    paragraph(integrityGrid, 'Respekt & Fair Play', 'Alle begegnen sich respektvoll – unabhängig von Alter, Geschlecht, Funktion oder Niveau. Diskriminierung, Gewalt, Einschüchterung und Grenzüberschreitungen werden nicht toleriert.');
+    var reporting = paragraph(integrityGrid, 'Ethik-Statut', 'Es gilt das ');
+    link(reporting.querySelector('p'), 'Ethik-Statut', 'https://www.sportintegrity.ch/');
+    reporting.querySelector('p').appendChild(document.createTextNode(' des Schweizer Sports. Bei vermuteten Ethikverstössen, Beobachtungen oder Unsicherheiten direkt an '));
+    link(reporting.querySelector('p'), 'Swiss Sport Integrity', 'https://www.sportintegrity.ch/');
+    reporting.querySelector('p').appendChild(document.createTextNode(' melden – auch anonym und ohne vorherige Meldung an Verein oder STF.'));
+    paragraph(integrityGrid, 'Nähe, Macht & Verantwortung', 'Macht- und Abhängigkeitsverhältnisse dürfen nicht ausgenutzt werden, besonders im Umgang mit Junioren. Grenzen sind zu respektieren; Erwachsene tragen besondere Verantwortung für Minderjährige.');
+    var antiDoping = paragraph(integrityGrid, 'Anti-Doping', 'Athletinnen und Athleten sind für die Einhaltung der ');
+    link(antiDoping.querySelector('p'), 'Anti-Doping-Regeln', 'https://swisstablesoccer.ch/anti-doping/');
+    antiDoping.querySelector('p').appendChild(document.createTextNode(' selbst verantwortlich. Medikamente vor Einnahme auf Dopingrelevanz prüfen; Nahrungsergänzung kann verbotene Stoffe enthalten.'));
+    paragraph(integrityGrid, 'Alkohol & Substanzen', 'Alkohol und berauschende Substanzen sind im Spielbereich nicht gestattet. Alle müssen angemessen und uneingeschränkt wettkampffähig sein. Beeinträchtigt ihr Zustand oder Verhalten den fairen Wettkampf, kann die Turnierleitung einschreiten.');
+    var ssiLogoCard = append(integrityGrid, 'div', undefined, 'pdf-block pdf-ssi-logo-card');
+    var ssiLogoLink = append(ssiLogoCard, 'a', undefined, 'pdf-ssi-logo-link');
+    ssiLogoLink.href = 'https://www.sportintegrity.ch/';
+    var ssiLogo = append(ssiLogoLink, 'img', undefined, 'pdf-ssi-logo');
+    ssiLogo.src = 'logo-ssi.svg';
+    ssiLogo.alt = 'Swiss Sport Integrity';
+    footer(integrity);
     return doc;
   }
 
@@ -1516,7 +1479,7 @@
         var bounds = section.getBoundingClientRect();
         var footerBounds = section.querySelector('.pdf-footer').getBoundingClientRect();
         return section.scrollHeight > section.clientHeight ||
-          footerBounds.bottom > bounds.bottom - 24 ||
+          (!section.classList.contains('pdf-integrity') && footerBounds.bottom > bounds.bottom - 24) ||
           Array.prototype.some.call(section.children, function (child) {
             return !child.classList.contains('pdf-footer') && child.getBoundingClientRect().bottom > footerBounds.top;
           }) ||
