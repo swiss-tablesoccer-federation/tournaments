@@ -133,13 +133,14 @@
 .pdf-coral-logo img { display: block; width: 100%; height: auto; }
 .pdf-registration-help { margin-top: 20px !important; }
 .pdf-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; flex: 1; margin-bottom: 24px; }
+.pdf-remarks-grid { grid-template-rows: 3fr 2.5fr 2.5fr; }
 .pdf-rules .pdf-block { padding: 18px 22px; background: #f3f4f5; margin: 0; }
 .pdf-rules .pdf-federation-logo-card { position: relative; padding: 0; background: transparent; }
 .pdf-federation-logo { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
 .pdf-integrity .pdf-ssi-logo-card { display: flex; align-items: flex-end; justify-content: flex-end; background: #17284b; }
 .pdf-integrity .pdf-ssi-logo-link { display: flex; align-items: center; justify-content: center; padding: 8px 12px; background: #17284b; }
 .pdf-ssi-logo { display: block; width: 300px; max-height: 84px; object-fit: contain; object-position: right center; }
-.pdf-remarks-flag { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.pdf-language-flag { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
 .pdf-travel-venue { display: flex; flex-direction: column; min-height: 0; }
 .pdf-venue-map { position: relative; flex: 1 1 0; min-height: 0; margin-top: 20px; }
 .pdf-venue-map img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }

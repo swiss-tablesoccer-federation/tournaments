@@ -1241,6 +1241,13 @@
     link(refereeDetails, 'Learn more about the STF referee programme →', 'https://referee.swisstablesoccer.ch/');
     footer(referee);
 
+    var languageFlags = ['🇬🇧', '🇩🇪', '🇫🇷', '🇮🇹'];
+    function appendLanguageFlag(section, index) {
+      var heading = section.querySelector('h2');
+      heading.appendChild(document.createTextNode(' '));
+      append(heading, 'span', languageFlags[index], 'pdf-language-flag');
+    }
+
     var registrationTexts = [
       ['Registration via Coral', 'Places are limited and advance registration is mandatory. Registrations are considered in order of receipt.', 'Registration deadline', 'Payment', 'Pay in advance using the details in this package. Payment on site is possible up to 30 minutes before the discipline starts and incurs an additional CHF ' + onsiteFee + ' fee. Participants playing both doubles and singles must pay the full fee by the doubles check-in on the first day.', 'Late arrival and non-appearance', 'If the fee has not been paid 30 minutes before the start, an additional CHF ' + get('lateFee') + ' fee applies unless there is still a queue. Before the deadline, cancel through Coral. After the deadline, notify the organiser with your name, disciplines and reason. Fees remain due and may not be refunded; failure to notify may result in a ban.'],
       ['Anmeldung über Coral', 'Die Startplätze sind beschränkt. Eine Voranmeldung ist Pflicht; Anmeldungen werden nach Eingang berücksichtigt.', 'Anmeldeschluss', 'Bezahlung', 'Bitte im Voraus gemäss den Angaben in diesem Paket bezahlen. Die Bezahlung vor Ort ist bis 30 Minuten vor Disziplinbeginn möglich und kostet zusätzlich CHF ' + onsiteFee + '. Wer Doppel und Einzel spielt, bezahlt die gesamte Gebühr spätestens bei der Anmeldung zum Doppel am ersten Tag.', 'Verspätung und Nichterscheinen', 'Wer die Gebühr nicht 30 Minuten vor Beginn bezahlt hat, bezahlt zusätzlich CHF ' + get('lateFee') + ', sofern keine Warteschlange mehr besteht. Vor Anmeldeschluss über Coral abmelden. Danach den Veranstalter mit Name, Disziplinen und Grund informieren. Gebühren bleiben geschuldet und können nicht zurückerstattet werden; bei unterlassener Meldung kann eine Sperre erfolgen.'],
@@ -1257,6 +1264,7 @@
     var registrationLocales = ['en-GB', 'de-CH', 'fr-CH', 'it-CH'];
     registrationTexts.forEach(function (content, index) {
       var section = page(doc, content[0]);
+      appendLanguageFlag(section, index);
       var registrationGrid = append(section, 'div', undefined, 'pdf-columns');
       var registrationLeft = append(registrationGrid, 'div', undefined, 'pdf-registration-left');
       var registrationIntro = append(registrationLeft, 'div', undefined, 'pdf-panel pdf-panel-dark');
@@ -1312,10 +1320,10 @@
     footer(payment);
 
     var rules = [
-      ['Remarks (EN)', 'Rules and regulations', 'ITSF rules and all STF regulations apply, including the individual sport, licence and administration fee regulations. See www.swisstablesoccer.ch.', 'Tournament administration', 'The administration may adjust the format or schedule when necessary, after consulting the individual sport regulations.', 'Photo and video', 'By registering, participants agree that STF may use photos and video and share them with partners. STF recording cameras cannot be used for video review; only a private camera or the official STF livestream may be used.', 'Exclusion', 'There is no right to a refund in case of exclusion or cancellation.'],
-      ['Bemerkungen (DE)', 'Regelwerke', 'Es gelten die ITSF-Regeln und alle STF-Reglemente, insbesondere das Reglement Individualsport sowie die Lizenz- und Administrationsgebührenregelungen. Siehe www.swisstablesoccer.ch.', 'Turnierleitung', 'Die Turnierleitung kann bei Bedarf Format oder Zeitplan anpassen; zuerst ist das Reglement Individualsport zu konsultieren.', 'Foto und Video', 'Mit der Anmeldung stimmen die Teilnehmenden der Nutzung von Foto- und Filmaufnahmen durch die STF und der Weitergabe an Partner zu. STF-Aufzeichnungskameras dürfen nicht für Videobeweise verwendet werden; zulässig sind private Kameras oder der offizielle STF-Livestream.', 'Ausschluss', 'Bei Ausschluss oder Abmeldung besteht kein Anspruch auf Rückerstattung.'],
-      ['Remarques (FR)', 'Règles et règlements', 'Les règles ITSF et tous les règlements STF s’appliquent, notamment le règlement sport individuel et les règles sur les licences et frais administratifs. Voir www.swisstablesoccer.ch.', 'Direction du tournoi', 'La direction peut adapter le format ou les horaires si nécessaire, après consultation du règlement sport individuel.', 'Photos et vidéos', 'En s’inscrivant, les participants acceptent que la STF utilise les photos et vidéos et les transmette à ses partenaires. Les caméras STF destinées à l’enregistrement ne peuvent servir à un examen vidéo ; seules une caméra privée ou la diffusion officielle STF sont admises.', 'Exclusion', 'Aucun remboursement n’est dû en cas d’exclusion ou d’annulation.'],
-      ['Osservazioni (IT)', 'Regole e regolamenti', 'Si applicano le regole ITSF e tutti i regolamenti STF, in particolare quelli sullo sport individuale, le licenze e le tasse amministrative. Vedere www.swisstablesoccer.ch.', 'Direzione del torneo', 'La direzione può modificare il formato o gli orari se necessario, dopo aver consultato il regolamento dello sport individuale.', 'Foto e video', 'Con l’iscrizione, i partecipanti accettano che la STF utilizzi foto e video e li condivida con i partner. Le telecamere STF destinate alle registrazioni non possono essere utilizzate per la verifica video; sono ammesse solo telecamere private o la diretta ufficiale STF.', 'Esclusione', 'In caso di esclusione o rinuncia non è previsto alcun rimborso.']
+      ['Remarks (EN)', 'Rules and regulations', 'ITSF rules and all STF regulations apply, including the individual sport, licence and administration fee regulations. See www.swisstablesoccer.ch.', 'Tournament administration', 'The administration may adjust the format or schedule when necessary, after consulting the individual sport regulations.', 'Photo and video', 'By registering, participants agree that STF may use photos and video and share them with partners. STF recording cameras cannot be used for video review.', 'Exclusion', 'There is no right to a refund in case of exclusion or cancellation.'],
+      ['Bemerkungen (DE)', 'Regelwerke', 'Es gelten die ITSF-Regeln und alle STF-Reglemente, insbesondere das Reglement Individualsport sowie die Lizenz- und Administrationsgebührenregelungen. Siehe www.swisstablesoccer.ch.', 'Turnierleitung', 'Die Turnierleitung kann bei Bedarf Format oder Zeitplan anpassen; zuerst ist das Reglement Individualsport zu konsultieren.', 'Foto und Video', 'Mit der Anmeldung stimmen die Teilnehmenden der Nutzung von Foto- und Filmaufnahmen durch die STF und der Weitergabe an Partner zu. STF-Aufzeichnungskameras dürfen nicht für Videobeweise verwendet werden.', 'Ausschluss', 'Bei Ausschluss oder Abmeldung besteht kein Anspruch auf Rückerstattung.'],
+      ['Remarques (FR)', 'Règles et règlements', 'Les règles ITSF et tous les règlements STF s’appliquent, notamment le règlement sport individuel et les règles sur les licences et frais administratifs. Voir www.swisstablesoccer.ch.', 'Direction du tournoi', 'La direction peut adapter le format ou les horaires si nécessaire, après consultation du règlement sport individuel.', 'Photos et vidéos', 'En s’inscrivant, les participants acceptent que la STF utilise les photos et vidéos et les transmette à ses partenaires. Les caméras STF destinées à l’enregistrement ne peuvent servir à un examen vidéo.', 'Exclusion', 'Aucun remboursement n’est dû en cas d’exclusion ou d’annulation.'],
+      ['Osservazioni (IT)', 'Regole e regolamenti', 'Si applicano le regole ITSF e tutti i regolamenti STF, in particolare quelli sullo sport individuale, le licenze e le tasse amministrative. Vedere www.swisstablesoccer.ch.', 'Direzione del torneo', 'La direzione può modificare il formato o gli orari se necessario, dopo aver consultato il regolamento dello sport individuale.', 'Foto e video', 'Con l’iscrizione, i partecipanti accettano che la STF utilizzi foto e video e li condivida con i partner. Le telecamere STF destinate alle registrazioni non possono essere utilizzate per la verifica video.', 'Esclusione', 'In caso di esclusione o rinuncia non è previsto alcun rimborso.']
     ];
     var dressCodeTexts = [
       ['Dress code', 'Sportswear is mandatory for all players (e.g. no jeans). Non-compliance may lead to exclusion from the tournament.'],
@@ -1323,13 +1331,10 @@
       ['Code vestimentaire', 'Une tenue sportive est obligatoire pour tous les joueurs et joueuses (par ex. pas de jeans). Tout manquement peut entraîner une exclusion.'],
       ['Abbigliamento', 'L’abbigliamento sportivo è obbligatorio per tutti i giocatori (per esempio, niente jeans). Il mancato rispetto può comportare l’esclusione dal torneo.']
     ];
-    var remarksFlags = ['🇬🇧', '🇩🇪', '🇫🇷', '🇮🇹'];
     rules.forEach(function (content, index) {
       var section = page(doc, content[0].replace(/ \([A-Z]{2}\)$/, ''));
-      var heading = section.querySelector('h2');
-      heading.appendChild(document.createTextNode(' '));
-      append(heading, 'span', remarksFlags[index], 'pdf-remarks-flag');
-      var rulesGrid = append(section, 'div', undefined, 'pdf-rules');
+      appendLanguageFlag(section, index);
+      var rulesGrid = append(section, 'div', undefined, 'pdf-rules pdf-remarks-grid');
       [1, 5, 3, 7].forEach(function (i) {
         var text = content[i + 1];
         var block = paragraph(rulesGrid, content[i], i === 1 ? text.replace('www.swisstablesoccer.ch', 'swisstablesoccer.ch') : text);
