@@ -1,6 +1,6 @@
 # Commission sportive
 
-Développer ensemble le football de table suisse
+<h2>Développer ensemble le football de table suisse</h2>
 
 La Commission sportive de la Swiss Tablesoccer Federation (STF) œuvre au développement sportif du football de table suisse. Notre objectif est de créer des conditions équitables, attrayantes et tournées vers l'avenir pour les tournois nationaux, en tenant compte des besoins des joueurs, des clubs et des organisateurs. Nous voulons renforcer la coopération au sein de la communauté, prendre les demandes au sérieux et rendre les décisions transparentes et compréhensibles.
 
@@ -19,16 +19,7 @@ Notre travail s'appuie sur les règlements en vigueur, les besoins sportifs et l
 
 ## Membres de la Commission sportive
 
-Depuis le 10 septembre 2026, la Commission sportive est composée de :
-
-- Beatrice Berner
-- Luca Freiburghaus
-- Stefan Knutti
-- Michael Köhler
-- Pascal Salzgeber
-- Mike Schrepfer
-
-Nous œuvrons ensemble au développement durable du football de table suisse.
+<!-- sport:members -->
 
 ## Sondage communautaire 2026 – Résultats
 
@@ -67,14 +58,11 @@ La Commission sportive examine les demandes selon les règlements, les conséque
 
 **La transmission d'une proposition n'entraîne pas automatiquement sa mise en œuvre.**
 
-- [Modèle de proposition allemand](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
-- [Modèle de proposition français](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
-- [Modèle de proposition italien](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
-
 ## Règlements et organisation des tournois
 
-- [Règlement du sport individuel, allemand](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_D.pdf)
-- [Règlement du sport individuel, français](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_F.pdf)
+<!-- sport:sidebar -->
+
+- [Règlement du sport individuel](/documents/?doc=reglement-individualsport-fr.md)
 - [Utiliser la nouvelle annonce](https://www.swisstablesoccer.ch/s/Ausschreibung_STS_2026_V2026_02_Vorlage-79br.pptx)
 - [Documents d'organisation des tournois, allemand](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_DE.pdf)
 - [Documents d'organisation des tournois, français](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_FR.pdf)
@@ -82,7 +70,17 @@ La Commission sportive examine les demandes selon les règlements, les conséque
 
 Les conditions d'organisation d'un tournoi sont décrites dans le règlement du sport individuel.
 
+## Modèles de proposition
+
+<!-- sport:sidebar -->
+
+- [Modèle de proposition allemand](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
+- [Modèle de proposition français](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
+- [Modèle de proposition italien](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
+
 ## Contact
+
+<!-- sport:sidebar -->
 
 Vous avez des questions sur le travail de la Commission sportive ou sur le processus de proposition?
 

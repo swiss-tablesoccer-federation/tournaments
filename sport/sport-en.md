@@ -1,6 +1,6 @@
 # Sports Commission
 
-Developing Swiss table soccer together
+<h2>Developing Swiss table soccer together</h2>
 
 The Sports Commission of the Swiss Tablesoccer Federation (STF) promotes the sporting development of table soccer in Switzerland. Our goal is to create fair, attractive and future-oriented conditions for national tournaments, considering the needs of players, clubs and tournament organisers. We aim to strengthen cooperation in the community, take concerns seriously and make decisions transparently and understandably.
 
@@ -19,16 +19,7 @@ Our work follows applicable regulations, sporting needs and the organisation's i
 
 ## Members of the Sports Commission
 
-Since 10 September 2026, the Sports Commission consists of:
-
-- Beatrice Berner
-- Luca Freiburghaus
-- Stefan Knutti
-- Michael Köhler
-- Pascal Salzgeber
-- Mike Schrepfer
-
-Together we work to develop Swiss table soccer sustainably.
+<!-- sport:members -->
 
 ## Community survey 2026 – Results
 
@@ -67,14 +58,11 @@ The Sports Commission reviews proposals against the regulations, sporting impact
 
 **Submission does not automatically mean that a proposed change will be implemented.**
 
-- [Proposal template, German](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
-- [Proposal template, French](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
-- [Proposal template, Italian](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
-
 ## Regulations and tournament organisation
 
-- [Individual Sport Regulations, German](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_D.pdf)
-- [Individual Sport Regulations, French](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_F.pdf)
+<!-- sport:sidebar -->
+
+- [Individual Sport Regulations (German)](/documents/?doc=reglement-individualsport-en.md)
 - [Use the new tournament announcement](https://www.swisstablesoccer.ch/s/Ausschreibung_STS_2026_V2026_02_Vorlage-79br.pptx)
 - [Tournament organisation documents, German](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_DE.pdf)
 - [Tournament organisation documents, French](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_FR.pdf)
@@ -82,7 +70,17 @@ The Sports Commission reviews proposals against the regulations, sporting impact
 
 The framework for organising a tournament is described in the Individual Sport Regulations.
 
+## Proposal templates
+
+<!-- sport:sidebar -->
+
+- [Proposal template, German](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
+- [Proposal template, French](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
+- [Proposal template, Italian](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
+
 ## Contact
+
+<!-- sport:sidebar -->
 
 Do you have questions about the Sports Commission or the proposal process?
 

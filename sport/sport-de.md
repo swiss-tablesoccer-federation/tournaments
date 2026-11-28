@@ -1,6 +1,6 @@
 # Sportkommission
 
-Gemeinsam den Schweizer Tischfussball weiterentwickeln
+<h2>Gemeinsam den Schweizer Tischfussball weiterentwickeln</h2>
 
 Die Sportkommission der Swiss Tablesoccer Federation (STF) setzt sich für die sportliche Weiterentwicklung des Schweizer Tischfussballs ein. Unser Ziel ist es, faire, attraktive und zukunftsorientierte Rahmenbedingungen für den nationalen Turniersport zu schaffen. Dabei berücksichtigen wir die Bedürfnisse der Spielerinnen und Spieler, der Vereine und der Turnierveranstalter. Wir möchten die Zusammenarbeit innerhalb der Community stärken, Anliegen ernst nehmen und Entscheidungen transparent und nachvollziehbar gestalten.
 
@@ -19,16 +19,7 @@ Unsere Arbeit orientiert sich an den geltenden Reglementen, den sportlichen Bed�
 
 ## Die Mitglieder der Sportkommission
 
-Seit dem 10. September 2026 besteht die Sportkommission aus folgenden Mitgliedern:
-
-- Beatrice Berner
-- Luca Freiburghaus
-- Stefan Knutti
-- Michael Köhler
-- Pascal Salzgeber
-- Mike Schrepfer
-
-Gemeinsam setzen wir uns dafür ein, den Schweizer Tischfussball nachhaltig weiterzuentwickeln.
+<!-- sport:members -->
 
 ## Community-Umfrage 2026 – Die Ergebnisse
 
@@ -67,14 +58,11 @@ Die Sportkommission prüft die eingegangenen Anträge unter Berücksichtigung de
 
 **Die Einreichung eines Antrags bedeutet nicht automatisch, dass die vorgeschlagene Änderung umgesetzt wird.**
 
-- [Antragsvorlage Deutsch](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
-- [Antragsvorlage Français](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
-- [Antragsvorlage Italiano](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
-
 ## Reglemente und Turnierorganisation
 
-- [Reglement Individualsport Deutsch](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_D.pdf)
-- [Reglement Individualsport Français](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_F.pdf)
+<!-- sport:sidebar -->
+
+- [Reglement Individualsport](/documents/?doc=reglement-individualsport-de.md)
 - [Neue Ausschreibung verwenden](https://www.swisstablesoccer.ch/s/Ausschreibung_STS_2026_V2026_02_Vorlage-79br.pptx)
 - [Dokumente Turnierorganisation Deutsch](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_DE.pdf)
 - [Dokumente Turnierorganisation Français](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_FR.pdf)
@@ -82,7 +70,17 @@ Die Sportkommission prüft die eingegangenen Anträge unter Berücksichtigung de
 
 Die Rahmenbedingungen zur Durchführung eines Turniers sind im Reglement Individualsport beschrieben.
 
+## Antragsvorlagen
+
+<!-- sport:sidebar -->
+
+- [Antragsvorlage Deutsch](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
+- [Antragsvorlage Français](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
+- [Antragsvorlage Italiano](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
+
 ## Kontakt
+
+<!-- sport:sidebar -->
 
 Habt ihr Fragen zur Arbeit der Sportkommission oder benötigt ihr Informationen zum Antragsprozess?
 

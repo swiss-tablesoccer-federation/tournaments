@@ -1,6 +1,6 @@
 # Commissione sportiva
 
-Sviluppiamo insieme il calcio balilla svizzero
+<h2>Sviluppiamo insieme il calcio balilla svizzero</h2>
 
 La Commissione sportiva della Swiss Tablesoccer Federation (STF) si impegna per lo sviluppo sportivo del calcio balilla svizzero. Il nostro obiettivo è creare condizioni eque, attrattive e orientate al futuro per i tornei nazionali, tenendo conto delle esigenze dei giocatori, dei club e degli organizzatori. Vogliamo rafforzare la collaborazione nella comunità, prendere sul serio le richieste e rendere le decisioni trasparenti e comprensibili.
 
@@ -19,16 +19,7 @@ Il nostro lavoro si basa sui regolamenti vigenti, sulle esigenze sportive e sull
 
 ## Membri della Commissione sportiva
 
-Dal 10 settembre 2026 la Commissione sportiva è composta da:
-
-- Beatrice Berner
-- Luca Freiburghaus
-- Stefan Knutti
-- Michael Köhler
-- Pascal Salzgeber
-- Mike Schrepfer
-
-Insieme lavoriamo allo sviluppo sostenibile del calcio balilla svizzero.
+<!-- sport:members -->
 
 ## Indagine della comunità 2026 – Risultati
 
@@ -67,14 +58,11 @@ La Commissione sportiva esamina le richieste tenendo conto dei regolamenti, degl
 
 **La presentazione di una proposta non significa automaticamente che la modifica venga attuata.**
 
-- [Modello di proposta tedesco](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
-- [Modello di proposta francese](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
-- [Modello di proposta italiano](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
-
 ## Regolamenti e organizzazione dei tornei
 
-- [Regolamento dello sport individuale, tedesco](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_D.pdf)
-- [Regolamento dello sport individuale, francese](https://www.swisstablesoccer.ch/s/reglement-individualsport-2026-02_F.pdf)
+<!-- sport:sidebar -->
+
+- [Regolamento dello sport individuale (francese)](/documents/?doc=reglement-individualsport-it.md)
 - [Utilizzare il nuovo bando](https://www.swisstablesoccer.ch/s/Ausschreibung_STS_2026_V2026_02_Vorlage-79br.pptx)
 - [Documenti per l'organizzazione dei tornei, tedesco](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_DE.pdf)
 - [Documenti per l'organizzazione dei tornei, francese](https://www.swisstablesoccer.ch/s/Turnierorganisation_2027_FR.pdf)
@@ -82,7 +70,17 @@ La Commissione sportiva esamina le richieste tenendo conto dei regolamenti, degl
 
 Le condizioni per l'organizzazione di un torneo sono descritte nel Regolamento dello sport individuale.
 
+## Modelli di proposta
+
+<!-- sport:sidebar -->
+
+- [Modello di proposta tedesco](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_DE.docx)
+- [Modello di proposta francese](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_FR.docx)
+- [Modello di proposta italiano](https://www.swisstablesoccer.ch/s/STF_Antragsvorlage_Sportkommission_IT.docx)
+
 ## Contatto
+
+<!-- sport:sidebar -->
 
 Avete domande sul lavoro della Commissione sportiva o sul processo delle richieste?
 
