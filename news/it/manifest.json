@@ -1,7 +1,25 @@
 {
   "crawledPages": 17,
-  "postCount": 103,
+  "postCount": 105,
   "posts": [
+    {
+      "title": "Cambiamenti nelle squadre nazionali",
+      "date": "24 nov.",
+      "author": "Scritto da Informatik Swisstablesoccer",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/aenderungen-nationalmannschaft",
+      "file": "2026-11-24-df0c00a7.md",
+      "images": 0,
+      "order": 0
+    },
+    {
+      "title": "Incontro della comunità STF a Berna: bilancio e prospettive per la stagione 2027",
+      "date": "23 nov.",
+      "author": "Scritto da Beatrice Berner",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/stf-community-anlass-in-bern-rckblick-und-ausblick-auf-die-saison-2027",
+      "file": "2026-11-23-0dc6a3c6.md",
+      "images": 0,
+      "order": 0
+    },
     {
       "title": "Swiss Tablesoccer Cup 2027",
       "date": "18 nov.",
