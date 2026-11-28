@@ -1,6 +1,22 @@
 (function () {
   'use strict';
 
+  var formSettings = {
+    prize: 2900,
+    seniorCutoffYears: 51,
+    juniorCutoffYears: 18,
+    textDefaults: {
+      registration: 'https://app.tablesoccer.org',
+      hotels: 'www.booking.com\nwww.airbnb.com'
+    },
+    hallOpening: '08:30',
+    tableTypes: {
+      leonhart: { model: 'Leonhart Tournament', image: 'leonhart' },
+      ullrich: { model: 'Ullrich Tournament', image: 'ullrich' },
+      garlando: { model: 'Garlando Tournament', image: 'garlando' },
+      multitable: { model: 'Multitable', image: 'multitable' }
+    }
+  };
   var defaults = [
     ['Mixed Doubles', 1, 'Anyone', ['4 rounds\nBest of 3', '2 or more wins', 'Single KO\nBest of 3; best of 5 from semifinals'], '08:45', '09:00', 'CHF 20', 'Yes', '600', '1st 200; 2nd 150; 3rd 100; 4th 50; 5th–8th 25'],
     ['Open Doubles', 1, 'Anyone', ['5 rounds\nBest of 3', '3 or more wins', 'Single KO\nBest of 5'], '09:30', '10:00', 'CHF 20', 'Yes', '1200', '1st 400; 2nd 300; 3rd 200; 4th 100; 5th–8th 50'],
@@ -28,12 +44,9 @@
   var onsiteFee = 5;
   var images = {};
   var examplePaymentImage = false;
-  var paymentImageChanged = false;
-  var paymentImageStatus = document.getElementById('paymentImageStatus');
-  var removeExamplePaymentImage = document.getElementById('removeExamplePaymentImage');
+  var removePaymentImage = document.getElementById('removePaymentImage');
   var clubSelect = form.elements.club;
   var clubStatus = document.getElementById('clubStatus');
-  var clubDetails = document.getElementById('clubDetails');
   var retryClubs = document.getElementById('retryClubs');
   var clubs = [];
   var exampleClubPending = false;
@@ -43,6 +56,19 @@
   var mapQuery = '';
   var mapMatchLabel = document.getElementById('mapMatchLabel');
   var mapStatus = document.getElementById('mapStatus');
+  var tableCounts = Array.prototype.slice.call(form.querySelectorAll('[data-table-count]'));
+
+  form.elements.prize.value = String(formSettings.prize);
+  form.elements.opening1.value = formSettings.hallOpening;
+  form.elements.opening2.value = formSettings.hallOpening;
+  Object.keys(formSettings.textDefaults).forEach(function (name) {
+    form.elements[name].placeholder = formSettings.textDefaults[name];
+  });
+  function validateFirstDay() {
+    var value = form.elements.date1.value;
+    var isSaturday = value && new Date(value + 'T12:00:00Z').getUTCDay() === 6;
+    form.elements.date1.setCustomValidity(value && !isSaturday ? 'The first day must be a Saturday.' : '');
+  }
 
   function clearMapMatches() {
     mapMatches = [];
@@ -82,14 +108,14 @@
     var search = new URLSearchParams({ searchText: query, type: 'locations', origins: 'address', sr: '4326', limit: '10' });
     return fetch('https://api3.geo.admin.ch/rest/services/api/SearchServer?' + search.toString())
       .catch(function () {
-        throw new Error('Venue lookup could not connect to swisstopo. Check your connection or upload a map image.');
+        throw new Error('Venue lookup could not connect to swisstopo. Check your connection and try again.');
       })
       .then(function (response) {
-        if (!response.ok) throw new Error('Venue lookup failed (HTTP ' + response.status + '). Try again or upload a map image.');
+        if (!response.ok) throw new Error('Venue lookup failed (HTTP ' + response.status + '). Try again.');
         return response.json();
       })
       .then(function (data) {
-        if (!data || !Array.isArray(data.results)) throw new Error('Venue lookup returned an invalid response. Try again or upload a map image.');
+        if (!data || !Array.isArray(data.results)) throw new Error('Venue lookup returned an invalid response. Try again.');
         if (get('address') !== query) throw new Error('The venue address changed. Please download the PDF again.');
         mapMatches = data.results.filter(function (result) {
           return result && result.attrs && Number.isFinite(result.attrs.lat) && Number.isFinite(result.attrs.lon) && typeof result.attrs.label === 'string';
@@ -98,13 +124,13 @@
           return { lat: result.attrs.lat, lon: result.attrs.lon, label: label };
         });
         mapQuery = query;
-        if (!mapMatches.length) throw new Error('No venue address was found. Check the address or upload a map image.');
+        if (!mapMatches.length) throw new Error('No venue address was found. Check the address and try again.');
         form.elements.mapMatch.replaceChildren(new Option('Select a matching location', ''));
         mapMatches.forEach(function (match, index) {
           form.elements.mapMatch.add(new Option(match.label, String(index + 1)));
         });
         mapMatchLabel.hidden = false;
-        mapStatus.textContent = 'Choose the exact address; if none matches, correct the address or upload a map image.';
+        mapStatus.textContent = 'Choose the exact address; if none matches, correct the address.';
         form.elements.mapMatch.focus();
         throw new Error('Select the matching venue location above, then download the PDF again.');
       });
@@ -147,18 +173,13 @@
       return input.validity.valid;
     });
   }
-  function setFallbackField(type, needed, clear) {
-    var input = form.elements[type === 'email' ? 'clubEmail' : 'clubWebsite'];
-    var label = document.getElementById(type === 'email' ? 'clubEmailLabel' : 'clubWebsiteLabel');
-    label.hidden = !needed;
-    input.disabled = !needed;
-    input.required = needed;
-    if (clear) input.value = '';
+  function effectiveClubContacts(club, type) {
+    var override = get(type === 'email' ? 'clubEmail' : 'clubWebsite');
+    return override ? [override] : type === 'website' ? validClubContacts(club, type) : [];
   }
   function updateClubStatus() {
     var club = clubs.find(function (member) { return member.name === clubSelect.value; });
     var image = clubImageUrl(club);
-    clubDetails.replaceChildren();
     if (!club) {
       clubStatus.textContent = '';
       return;
@@ -167,11 +188,8 @@
     if (!image) notices.push('This club has no valid badge image.');
     else if (image === 'organization.svg') notices.push('This club has no custom badge; the generic member image will be used.');
     ['email', 'website'].forEach(function (type) {
-      var values = validClubContacts(club, type);
-      var invalid = clubContactValues(club, type).length - values.length;
-      setFallbackField(type, !values.length, false);
+      var invalid = clubContactValues(club, type).length - validClubContacts(club, type).length;
       if (invalid) notices.push('The directory has an invalid ' + type + '; please update the club profile.');
-      append(clubDetails, 'div', type.charAt(0).toUpperCase() + type.slice(1) + ': ' + (values.length ? values.join(' · ') : 'Not available — please provide below'));
     });
     clubStatus.textContent = notices.join(' ');
   }
@@ -200,8 +218,7 @@
     var name = clubSelect.value;
     var sequence = ++clubLookupSequence;
     selectedClubReady = false;
-    clubDetails.replaceChildren();
-    ['email', 'website'].forEach(function (type) { setFallbackField(type, false, true); });
+    updateLiveConfiguration();
     retryClubs.hidden = true;
     if (!name) {
       clubStatus.textContent = '';
@@ -214,13 +231,17 @@
       if (!club) throw new Error('Selected club not found');
       var index = clubs.findIndex(function (member) { return member.name === name; });
       clubs[index] = club;
+      var emails = validClubContacts(club, 'email');
+      if (!form.elements.clubEmail.value.trim() && emails.length) form.elements.clubEmail.value = emails[0];
       selectedClubReady = true;
       updateClubStatus();
+      updateLiveConfiguration();
     }).catch(function (error) {
       if (sequence !== clubLookupSequence) return;
       console.error('Failed to load selected club details', error);
       clubStatus.textContent = 'Could not load the selected club details. Check your connection and try again.';
       retryClubs.hidden = false;
+      updateLiveConfiguration();
     });
   }
   function loadClubs() {
@@ -240,6 +261,7 @@
           }
         }
         exampleClubPending = false;
+        updateLiveConfiguration();
         if (clubSelect.value) refreshSelectedClub();
         else updateClubStatus();
       })
@@ -251,6 +273,8 @@
   }
   clubSelect.addEventListener('change', function () {
     exampleClubPending = false;
+    form.elements.clubEmail.value = '';
+    form.elements.clubWebsite.value = '';
     message.textContent = '';
     refreshSelectedClub();
   });
@@ -260,16 +284,14 @@
   });
   loadClubs();
 
-  ['coverImage', 'paymentImage', 'mapImage'].forEach(function (name) {
+  ['paymentImage', 'mapImage'].forEach(function (name) {
     var input = form.elements[name];
     input.addEventListener('change', function () {
       if (images[name] && !(name === 'paymentImage' && examplePaymentImage)) URL.revokeObjectURL(images[name]);
       delete images[name];
       if (name === 'paymentImage') {
         examplePaymentImage = false;
-        paymentImageChanged = true;
-        paymentImageStatus.textContent = '';
-        removeExamplePaymentImage.hidden = true;
+        removePaymentImage.hidden = true;
       }
       input.setCustomValidity('');
       var file = input.files[0];
@@ -280,14 +302,16 @@
         return;
       }
       images[name] = URL.createObjectURL(file);
+      if (name === 'paymentImage') removePaymentImage.hidden = false;
     });
   });
-  removeExamplePaymentImage.addEventListener('click', function () {
+  removePaymentImage.addEventListener('click', function () {
+    if (images.paymentImage && !examplePaymentImage) URL.revokeObjectURL(images.paymentImage);
     delete images.paymentImage;
     examplePaymentImage = false;
-    paymentImageChanged = true;
-    paymentImageStatus.textContent = 'Example TWINT code removed.';
-    removeExamplePaymentImage.hidden = true;
+    form.elements.paymentImage.value = '';
+    form.elements.paymentImage.setCustomValidity('');
+    removePaymentImage.hidden = true;
   });
 
   function element(tag, text, className) {
@@ -347,21 +371,26 @@
     });
     card.dataset.index = index;
   });
+  eventsNode.querySelectorAll('input, textarea').forEach(function (input) { input.disabled = true; });
 
   var capacityMultipliers = [3, 5, 5, 5, 2, 5, 5, 5, null, null, 2];
   function updateCalculatedFields() {
     var firstDay = form.elements.date1.value;
-    form.elements.seniorYear.value = firstDay ? String(Number(firstDay.slice(0, 4)) - 51) : '';
+    form.elements.seniorYear.value = firstDay ? String(Number(firstDay.slice(0, 4)) - formSettings.seniorCutoffYears) : '';
+    form.elements.juniorYear.value = firstDay ? String(Number(firstDay.slice(0, 4)) - formSettings.juniorCutoffYears) : '';
     if (firstDay) {
+      var secondDay = new Date(firstDay + 'T12:00:00Z');
+      secondDay.setUTCDate(secondDay.getUTCDate() + 1);
+      form.elements.date2.value = secondDay.toISOString().slice(0, 10);
       var registrationDate = new Date(firstDay + 'T12:00:00Z');
       registrationDate.setUTCDate(registrationDate.getUTCDate() - 3);
       form.elements.deadline.value = registrationDate.toISOString().slice(0, 10);
     } else {
+      form.elements.date2.value = '';
       form.elements.deadline.value = '';
     }
-    var tables = form.elements.tables;
-    var count = Number(tables.value);
-    var validCount = tables.value !== '' && tables.validity.valid && Number.isInteger(count);
+    var count = Number(form.elements.tables.value);
+    var validCount = form.elements.tables.value !== '';
     eventsNode.querySelectorAll('.event-card').forEach(function (card, index) {
       var multiplier = capacityMultipliers[index];
       if (!multiplier) return;
@@ -372,10 +401,37 @@
       }
     });
   }
-  form.elements.date1.addEventListener('input', updateCalculatedFields);
-  form.elements.date1.addEventListener('change', updateCalculatedFields);
-  form.elements.tables.addEventListener('input', updateCalculatedFields);
-  form.elements.tables.addEventListener('change', updateCalculatedFields);
+  form.elements.date1.addEventListener('input', function () {
+    validateFirstDay();
+    updateCalculatedFields();
+  });
+  form.elements.date1.addEventListener('change', function () {
+    validateFirstDay();
+    updateCalculatedFields();
+  });
+  function updateTableCounts() {
+    tableCounts[0].setCustomValidity('');
+    var valid = tableCounts.every(function (input) { return input.validity.valid; });
+    var total = tableCounts.reduce(function (sum, input) { return sum + Number(input.value); }, 0);
+    if (valid && total === 0) tableCounts[0].setCustomValidity('Enter at least one table.');
+    else if (valid && total > 999) tableCounts[0].setCustomValidity('The total number of tables must not exceed 999.');
+    valid = valid && tableCounts[0].validity.valid;
+    var selectedTypes = tableCounts.filter(function (input) { return Number(input.value) > 0; });
+    var selectedType = valid ? (selectedTypes.length > 1 ? 'multitable' : selectedTypes[0].dataset.tableCount) : '';
+    var selected = formSettings.tableTypes[selectedType];
+    form.elements.tables.value = valid ? String(total) : '';
+    form.elements.tableModel.value = selected ? selected.model : '';
+    form.elements.tableBanner.value = selected ? selected.image : '';
+    form.querySelectorAll('.info-table-option').forEach(function (option) {
+      option.classList.toggle('is-selected', option.dataset.table === selectedType);
+    });
+    updateCalculatedFields();
+  }
+  tableCounts.forEach(function (input) {
+    input.addEventListener('input', updateTableCounts);
+    input.addEventListener('change', updateTableCounts);
+  });
+  updateTableCounts();
   eventsNode.querySelectorAll('[name="capacity"]').forEach(function (capacity) {
     capacity.addEventListener('change', updateCalculatedFields);
   });
@@ -383,7 +439,7 @@
   var seedingChanged = false;
   form.elements.seeding.addEventListener('change', function () { seedingChanged = true; });
 
-  document.getElementById('fillExampleBtn').addEventListener('click', function () {
+  function fillExample() {
     var example = {
       name: 'Jahreseröffnungsturnier 2027',
       status: '500',
@@ -392,9 +448,7 @@
       venue: 'Chärnshalle',
       address: 'Chärnsmatt 5, 6023 Rothenburg',
       town: '6023 Rothenburg (LU)',
-      tables: '25',
       prize: '2900',
-      juniorYear: '2009',
       payment: 'Raiffeisen Schweiz Genossenschaft (80808)\nTischfussballclub Luzern\nHauptstrasse 40\n6014 Luzern\nSchweiz',
       paymentIban: 'CH34 8080 8002 4246 1449 9',
       transport: 'Rothenburg, Eschenbachstrasse.',
@@ -406,11 +460,14 @@
       if ((name === 'payment' || name === 'paymentIban') && !useExamplePayment) return;
       if (!form.elements[name].value.trim()) form.elements[name].value = example[name];
     });
-    if (useExamplePayment && !images.paymentImage && !paymentImageChanged) {
+    if (tableCounts.every(function (input) { return input.value === ''; })) {
+      form.elements.leonhartTables.value = '25';
+      updateTableCounts();
+    }
+    if (useExamplePayment && !images.paymentImage) {
       images.paymentImage = 'example-twint.png';
       examplePaymentImage = true;
-      paymentImageStatus.textContent = 'Example TWINT code selected. Replace or remove it and verify all payment details before publishing.';
-      removeExamplePaymentImage.hidden = false;
+      removePaymentImage.hidden = false;
     }
     updateCalculatedFields();
     if (!clubSelect.value) {
@@ -428,10 +485,49 @@
       var capacity = card.querySelector('[name="capacity"]');
       if (juniorCapacities[index] && !capacity.value.trim()) capacity.value = juniorCapacities[index];
     });
-    document.getElementById('exampleMessage').textContent = 'Luzern 2027 example added to empty fields. Existing entries and changed selections were kept. Review all details before publishing.';
-  });
+    updateLiveConfiguration();
+  }
 
-  function get(name) { return form.elements[name].value.trim(); }
+  function get(name) {
+    return form.elements[name].value.trim() || formSettings.textDefaults[name] || '';
+  }
+  function tableBreakdown() {
+    return tableCounts.filter(function (input) { return Number(input.value) > 0; })
+      .map(function (input) {
+        return input.value + ' × ' + formSettings.tableTypes[input.dataset.tableCount].model;
+      }).join('\n');
+  }
+  function updateLiveConfiguration() {
+    var status = form.querySelector('input[name="status"]:checked');
+    var date1 = get('date1');
+    var date2 = get('date2');
+    var venue = [get('venue'), get('address'), get('town')].filter(Boolean).join(', ');
+    var club = selectedClubReady ? clubs.find(function (member) { return member.name === clubSelect.value; }) : null;
+    function liveClubContact(type) {
+      if (!club) return clubSelect.value ? 'Loading or unavailable' : 'Not set';
+      var contacts = effectiveClubContacts(club, type);
+      return contacts.length ? contacts.join('\n') : 'Not set';
+    }
+    var values = {
+      liveTournament: get('name') || 'Not set',
+      liveStatus: !status ? 'Not selected' : status.value === 'none' ? 'None' : 'ITSF ' + status.value,
+      liveDate: date1 && date2 ? coverDate(date1) + ' – ' + coverDate(date2) : 'Not set',
+      liveVenue: venue || 'Not set',
+      liveTables: get('tables') ? tableBreakdown() : 'Not set',
+      liveRegistration: get('registration'),
+      liveClub: get('club') || 'Not selected',
+      liveEmail: liveClubContact('email'),
+      liveWebsite: liveClubContact('website'),
+      liveContact: get('contact') || 'Not set'
+    };
+    Object.keys(values).forEach(function (id) {
+      document.getElementById(id).textContent = values[id];
+    });
+  }
+  form.addEventListener('input', updateLiveConfiguration);
+  form.addEventListener('change', updateLiveConfiguration);
+  updateLiveConfiguration();
+  if (new URLSearchParams(window.location.search).get('example') === 'true') fillExample();
   function date(value) {
     var parts = value.split('-');
     return parts[2] + '.' + parts[1] + '.' + parts[0];
@@ -478,10 +574,12 @@
     olympic.alt = 'Swiss Olympic member';
     olympic.className = 'pdf-olympic';
     brand.appendChild(olympic);
-    var itsf = document.createElement('img');
-    itsf.src = '../assets/img/itsf_' + get('status') + '.svg';
-    itsf.alt = 'ITSF ' + get('status');
-    brand.appendChild(itsf);
+    if (get('status') !== 'none') {
+      var itsf = document.createElement('img');
+      itsf.src = '../assets/img/itsf_' + get('status') + '.svg';
+      itsf.alt = 'ITSF ' + get('status');
+      brand.appendChild(itsf);
+    }
     if (heading) {
       append(section, 'div', 'TOURNAMENT INFORMATION  /  ' + get('town'), 'pdf-kicker');
       append(section, 'h2', heading);
@@ -600,7 +698,7 @@
       }).catch(function (error) {
         console.error('Could not embed PDF image', error);
         if (image.classList.contains('pdf-map-automatic')) {
-          throw new Error('Could not load the venue map from swisstopo. Try again or upload a map image.');
+          throw new Error('Could not load the venue map from swisstopo. Try again.');
         }
         throw new Error('Could not load the badge for ' + get('club') + '. Check your connection and try again.');
       });
@@ -614,10 +712,13 @@
     });
     var cover = page(doc);
     cover.classList.add('pdf-cover');
+    if (get('tableBanner') === 'multitable') cover.classList.add('pdf-cover-multitable');
     var hero = append(cover, 'div', undefined, 'pdf-hero');
     var heroBackground = append(hero, 'div', undefined, 'pdf-hero-background');
     heroBackground.style.backgroundImage = 'linear-gradient(90deg, rgba(18, 19, 23, .88), rgba(18, 19, 23, .25)), url("' + (images.coverImage || 'cover.png') + '")';
-    append(hero, 'p', 'SWISS TABLESOCCER SERIES  /  ITSF ' + get('status'), 'pdf-hero-kicker');
+    var heroKicker = 'SWISS TABLESOCCER SERIES';
+    if (get('status') !== 'none') heroKicker += '  /  ITSF ' + get('status');
+    append(hero, 'p', heroKicker, 'pdf-hero-kicker');
     append(hero, 'h1', get('name'));
     append(hero, 'p', get('town'), 'pdf-hero-town');
     var registrationLink = append(hero, 'div', undefined, 'pdf-cover-link');
@@ -636,7 +737,7 @@
     badge.src = clubImageUrl(clubs.find(function (club) { return club.name === get('club'); }));
     badge.alt = get('club') + ' badge';
     paragraph(details, 'VENUE', get('venue') + '\n' + get('address'));
-    paragraph(details, 'TABLES', get('tables') + ' × ' + get('tableModel'));
+    paragraph(details, 'TABLES', tableBreakdown());
     var coverBottom = append(cover, 'div', undefined, 'pdf-cover-bottom');
     var tableImage = get('tableBanner');
     if (['leonhart', 'garlando', 'ullrich', 'multitable'].indexOf(tableImage) !== -1) {
@@ -882,17 +983,17 @@
     var contactDetails = append(contactGrid, 'div', undefined, 'pdf-panel pdf-contact-details');
     paragraph(contactDetails, 'ORGANISING CLUB', contactClub.name);
     if (typeof contactClub.status === 'string' && contactClub.status.trim()) paragraph(contactDetails, 'Status', contactClub.status.trim());
+    if (get('contact')) paragraph(contactDetails, 'Tournament contact', get('contact'));
     [['Email', 'email'], ['Website', 'website']].forEach(function (item) {
+      var values = effectiveClubContacts(contactClub, item[1]);
+      if (!values.length) return;
       var block = append(contactDetails, 'div', undefined, 'pdf-block');
       append(block, 'h3', item[0]);
-      var values = validClubContacts(contactClub, item[1]);
-      if (!values.length) values = [get(item[1] === 'email' ? 'clubEmail' : 'clubWebsite')];
       values.forEach(function (value) {
         var line = append(block, 'p');
         link(line, value, item[1] === 'email' ? 'mailto:' + value : clubWebsiteUrl(value));
       });
     });
-    if (get('contact')) paragraph(contactDetails, 'Tournament contact', get('contact'));
     footer(contact);
     return doc;
   }
@@ -902,6 +1003,12 @@
     message.textContent = '';
     if (get('date2') < get('date1')) {
       message.textContent = 'The second day must not be before the first day.';
+      return;
+    }
+    validateFirstDay();
+    if (form.elements.date1.validationMessage) {
+      message.textContent = form.elements.date1.validationMessage;
+      form.elements.date1.reportValidity();
       return;
     }
     if (!eventsNode.querySelector('input[type="checkbox"]:checked')) {
@@ -934,7 +1041,7 @@
             throw new Error('Could not load the badge for ' + get('club') + '. Check your connection and try again.');
           }
           if (image.classList.contains('pdf-map-automatic')) {
-            throw new Error('Could not load the venue map from swisstopo. Try again or upload a map image.');
+            throw new Error('Could not load the venue map from swisstopo. Try again.');
           }
           throw error;
         });

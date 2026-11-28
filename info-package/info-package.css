@@ -1,16 +1,49 @@
 .info-shell { overflow-y: auto; }
+.info-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr); align-items: start; gap: 2rem; max-width: 1500px; margin-inline: auto; }
+#infoForm { min-width: 0; }
+.live-configuration { position: sticky; top: 0; min-width: 0; padding: 1.25rem; border: 1px solid #ced4da; background: #fff; }
+.live-configuration h2 { margin: 0 0 1rem; color: #e30613; font-size: 1.2rem; font-weight: 700; }
+.live-configuration dl { margin: 0; }
+.live-configuration dl > div { padding: .65rem 0; border-top: 1px solid #e1e1e1; }
+.live-configuration dt { color: #555; font-size: .82rem; font-weight: 600; }
+.live-configuration dd { margin: .2rem 0 0; overflow-wrap: anywhere; color: #222; }
+#liveTables, #liveEmail, #liveWebsite, #liveContact { white-space: pre-line; }
 .info-intro p { max-width: 900px; }
-.info-example { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+.info-notice { display: flex; align-items: flex-start; gap: .75rem; margin-bottom: 1.5rem; padding: 1rem; border-left: 4px solid #337ab7; background: #eaf3fa; color: #214f72; }
+.info-notice i { margin-top: .2rem; }
+.info-notice p { margin: 0; }
 .info-card { margin-bottom: 1.5rem; }
 .info-card h2 { color: #e30613; font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem; }
 .info-card > p { color: #555; }
-.info-grid, .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.info-grid, .event-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.info-card .event-grid { grid-template-columns: minmax(0, 1fr); }
+.info-status-picker, .info-table-picker { min-width: 0; padding: 0; border: 0; margin: 0; }
+.info-status-picker { grid-column: 1 / -1; }
+.info-status-picker legend, .info-table-picker legend { float: none; width: auto; margin: 0 0 .5rem; color: #333; font-size: .9rem; font-weight: 600; }
+.info-status-options, .info-table-options { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+.info-status-options { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.info-status-options label { position: relative; display: block; cursor: pointer; }
+.info-status-options input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.info-status-options label > span { display: flex; height: 100%; flex-direction: column; align-items: center; justify-content: center; gap: .5rem; padding: .65rem; border: 1px solid #ced4da; border-radius: 0; background: #fff; text-align: center; transition: border-color .15s, box-shadow .15s; }
+.info-status-options input:checked + span { border: 2px solid #e30613; box-shadow: 0 0 0 2px rgba(227, 6, 19, .12); }
+.info-status-options input:focus-visible + span { outline: 2px solid rgba(227, 6, 19, .35); outline-offset: 2px; }
+.info-status-options img { display: block; width: 100%; height: 36px; object-fit: contain; }
+.info-status-options .fa-ban { font-size: 1.65rem; line-height: 36px; }
+.info-table-options img { display: block; width: 100%; height: 72px; object-fit: cover; }
+.info-card .info-table-option { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: .5rem; padding: .65rem; border: 1px solid #ced4da; background: #fff; text-align: center; font-size: .9rem; font-weight: 600; }
+.info-card .info-table-option.is-selected { border: 2px solid #e30613; box-shadow: 0 0 0 2px rgba(227, 6, 19, .12); }
+.info-table-option small { font-size: .75rem; font-weight: 400; }
+.info-fixed-note { align-self: center; margin: 0; color: #555; font-size: .9rem; }
 .info-card label { display: flex; flex-direction: column; gap: .35rem; color: #333; font-size: .9rem; font-weight: 600; }
 .info-card label[hidden] { display: none; }
-.info-card input:not([type=checkbox]), .info-card select, .info-card textarea { width: 100%; padding: .55rem .7rem; border: 1px solid #ced4da; border-radius: 4px; background: #fff; font: inherit; font-weight: 400; }
+.info-card input:not([type=checkbox]), .info-card select, .info-card textarea { width: 100%; padding: .55rem .7rem; border: 1px solid #ced4da; border-radius: 0; background: #fff; font: inherit; font-weight: 400; }
+#infoForm .btn { border-radius: 0; }
+.info-upload-row { display: flex; align-items: center; gap: .75rem; margin-top: .35rem; }
+.info-card .info-upload-row input { flex: 1; min-width: 0; }
+.info-upload-row .btn { flex: none; }
 .info-card input:focus, .info-card select:focus, .info-card textarea:focus { outline: 2px solid rgba(227, 6, 19, .25); border-color: #e30613; }
 .info-card textarea { resize: vertical; }
-.info-wide, .info-block { grid-column: 1 / -1; }
+.info-wide, .info-block { grid-column: 1; }
 .info-block { margin-top: 1rem; }
 .info-card label.info-check { flex-direction: row; align-items: center; margin: 0 0 1rem; }
 .event-card { border: 1px solid #e1e1e1; background: #fafafa; padding: 1rem; margin-bottom: .65rem; }
@@ -57,6 +90,7 @@
 .pdf-table-images div { display: flex; justify-content: flex-end; flex: 1; min-width: 0; }
 .pdf-table-images img { display: block; width: auto; height: auto; max-width: 100%; max-height: 90px; }
 .pdf-cover-facts { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 20px; align-content: start; }
+.pdf-cover-multitable .pdf-cover-facts { row-gap: 4px; }
 .pdf-cover-facts h3 { font-size: 11px; letter-spacing: .8px; margin-bottom: 5px; }
 .pdf-cover-facts p { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.3; }
 .pdf-cover-facts .pdf-prize { transform: translateY(16px); margin-bottom: 12px; }
@@ -127,5 +161,14 @@
 .pdf-payment-surcharge-flag { flex-shrink: 0; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 16px; line-height: 1; }
 .pdf-payment-surcharge-amount { color: #b9000c; font-size: 36px; font-weight: 700; text-align: center; white-space: nowrap; }
 @media (max-width: 650px) {
-  .info-grid, .event-grid { grid-template-columns: 1fr; }
+  .info-status-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .info-table-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 400px) {
+  .info-upload-row { flex-wrap: wrap; }
+  .info-card .info-upload-row input { flex-basis: 100%; }
+}
+@media (max-width: 767px) {
+  .info-layout { grid-template-columns: minmax(0, 1fr); }
+  .live-configuration { display: none; }
 }

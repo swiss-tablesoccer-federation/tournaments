@@ -28,79 +28,126 @@
   </div>
 </nav>
 <main class="container-fluid py-4 page-content info-shell">
-  <header class="info-intro">
-    <h1 class="page-title">Info package generator</h1>
-    <p>Create a consistent tournament package from the STF template. The form and event tables are in English; registration and remarks, including the dress code, are in English, German, French and Italian.</p>
-    <p>Review all prefilled formats, fees and rules against the current regulations before publishing. Entries stay in this browser, except that the venue address is sent to swisstopo when looking up an automatic map.</p>
-  </header>
-  <form id="infoForm">
-    <div class="info-example">
-      <button type="button" class="btn btn-outline-secondary" id="fillExampleBtn">Fill empty fields with example data</button>
-      <span id="exampleMessage" role="status" aria-live="polite"></span>
-    </div>
-    <section class="about-section info-card">
-      <h2>1. Tournament and venue</h2>
+  <div class="info-layout">
+    <form id="infoForm">
+      <header class="info-intro">
+        <h1 class="page-title">Info package generator</h1>
+        <p>Create a consistent tournament package from the STF template. The form and event tables are in English; registration and remarks, including the dress code, are in English, German, French and Italian.</p>
+        <div class="info-notice">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>Review all prefilled formats, fees and rules against the current regulations before publishing. Entries stay in this browser, except that the venue address is sent to swisstopo when looking up an automatic map.</p>
+        </div>
+      </header>
+      <section class="about-section info-card">
+      <h2>Tournament and venue</h2>
       <div class="info-grid">
-        <label>Tournament name <input name="name" required maxlength="100" /></label>
-        <label>ITSF status <select name="status" required><option value="">Select a status</option><option value="250">250</option><option value="500">500</option><option value="750">750</option><option value="1000">1000</option></select></label>
-        <label>First day <input type="date" name="date1" required /></label>
-        <label>Second day <input type="date" name="date2" required /></label>
-        <label>First day programme <input name="programme1" value="Doubles | Mixed | Seniors" required maxlength="100" /></label>
-        <label>Second day programme <input name="programme2" value="Singles | Juniors | Seniors" required maxlength="100" /></label>
-        <label>Venue name <input name="venue" required maxlength="100" /></label>
-        <label>Venue address <input name="address" required maxlength="150" /></label>
-        <label>Town / canton <input name="town" required maxlength="100" /></label>
-        <label>Number of tables <input name="tables" type="number" min="1" max="999" required /></label>
-        <label>Table model <input name="tableModel" value="Leonhart Tournament" required maxlength="100" /></label>
-        <label>Table image <select name="tableBanner"><option value="leonhart">Leonhart</option><option value="garlando">Garlando</option><option value="ullrich">Ullrich</option><option value="multitable">Multitable</option><option value="none">None</option></select></label>
-        <label>Cover image (optional; PNG or JPEG, max. 3 MB) <input name="coverImage" type="file" accept="image/png,image/jpeg" /></label>
-        <label>Guaranteed prize money (CHF) <input name="prize" type="number" min="0" step="0.01" required /></label>
-        <label>Registration deadline (three days before the first day, 23:59) <input name="deadline" type="date" readonly /></label>
-        <label>Registration URL <input name="registration" type="url" value="https://app.tablesoccer.org" required /></label>
-        <label>Hall opening, first day <input name="opening1" type="time" value="08:30" required /></label>
-        <label>Hall opening, second day <input name="opening2" type="time" value="08:30" required /></label>
-        <label>Senior birth year cutoff (first day’s year minus 51) <input name="seniorYear" type="number" readonly /></label>
-        <label>Junior birth year cutoff <input name="juniorYear" type="number" min="1900" max="2100" required /></label>
+        <label>Tournament name <input name="name" required maxlength="100" placeholder="e.g. Swiss Open" /></label>
+        <label>Organising club <select name="club" required><option value="">Loading clubs…</option></select></label>
+        <div class="info-block"><span id="clubStatus" role="status" aria-live="polite">Loading clubs…</span> <button type="button" class="btn btn-outline-secondary btn-sm" id="retryClubs" hidden>Retry loading clubs</button></div>
+        <fieldset class="info-status-picker">
+          <legend>ITSF status</legend>
+          <div class="info-status-options">
+            <label title="No ITSF status"><input type="radio" name="status" value="none" aria-label="No ITSF status" required /><span><i class="fa-solid fa-ban" aria-hidden="true"></i></span></label>
+            <label><input type="radio" name="status" value="250" required /><span><img src="../assets/img/itsf_250.svg" alt="" /></span></label>
+            <label><input type="radio" name="status" value="500" required /><span><img src="../assets/img/itsf_500.svg" alt="" /></span></label>
+            <label><input type="radio" name="status" value="750" required /><span><img src="../assets/img/itsf_750.svg" alt="" /></span></label>
+            <label><input type="radio" name="status" value="1000" required /><span><img src="../assets/img/itsf_1000.svg" alt="" /></span></label>
+          </div>
+        </fieldset>
+        <label>First day (Saturday) <input type="date" name="date1" min="1970-01-03" step="7" required /></label>
+        <input type="hidden" name="date2" />
+        <div class="info-notice">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>The tournament runs Saturday and Sunday. Day 1: Doubles | Mixed | Seniors. Day 2: Singles | Juniors | Seniors.</p>
+        </div>
+        <input type="hidden" name="programme1" value="Doubles | Mixed | Seniors" />
+        <input type="hidden" name="programme2" value="Singles | Juniors | Seniors" />
+        <label>Venue name (optional) <input name="venue" maxlength="100" placeholder="e.g. Sports hall" /></label>
+        <label>Venue address <input name="address" required maxlength="150" placeholder="e.g. Main Street 1" /></label>
+        <label>Town / canton <input name="town" required maxlength="100" placeholder="e.g. 8000 Zurich (ZH)" /></label>
+        <fieldset class="info-table-picker info-wide">
+          <legend class="visually-hidden">Tables</legend>
+          <div class="info-table-options">
+            <label class="info-table-option" data-table="leonhart"><span>Leonhart</span><img src="table-banners/leonhart.jpeg" alt="" /><input type="number" name="leonhartTables" data-table-count="leonhart" min="0" max="999" step="1" placeholder="0" aria-label="Number of Leonhart tables" /></label>
+            <label class="info-table-option" data-table="ullrich"><span>Ullrich</span><img src="table-banners/ullrich.jpeg" alt="" /><input type="number" name="ullrichTables" data-table-count="ullrich" min="0" max="999" step="1" placeholder="0" aria-label="Number of Ullrich tables" /></label>
+            <label class="info-table-option" data-table="garlando"><span>Garlando</span><img src="table-banners/garlando.jpeg" alt="" /><input type="number" name="garlandoTables" data-table-count="garlando" min="0" max="999" step="1" placeholder="0" aria-label="Number of Garlando tables" /></label>
+            <div class="info-table-option" data-table="multitable"><span>Multitable</span><img src="table-banners/multitable.jpeg" alt="" /><small>Selected automatically</small></div>
+          </div>
+        </fieldset>
+        <input type="hidden" name="tables" />
+        <input type="hidden" name="tableModel" />
+        <input type="hidden" name="tableBanner" />
+        <input type="hidden" name="prize" value="2900" />
+        <label>Registration URL (optional) <input name="registration" type="url" /></label>
+        <input type="hidden" name="deadline" />
+        <input type="hidden" name="opening1" value="08:30" />
+        <input type="hidden" name="opening2" value="08:30" />
+        <input type="hidden" name="seniorYear" />
+        <input type="hidden" name="juniorYear" />
       </div>
-    </section>
-    <section class="about-section info-card">
-      <h2>2. Disciplines, schedule and prizes</h2>
+      </section>
+      <section class="about-section info-card" hidden>
+      <h2>Disciplines, schedule and prizes</h2>
       <p>Adjust each discipline to match this tournament. Clear the “Include” checkbox for disciplines not offered. Capacities for Mixed, Open, Women, Senior and Amateur events are calculated from the number of tables until edited; clear a capacity to resume automatic calculation. Junior capacities remain editable. State any shared capacity in the capacity field. Keep eligibility descriptions short and use the optional eligibility footnote for additional conditions. Use the prize distribution field for the amounts per placing. In event details, {seniorYear} and {juniorYear} are replaced by the birth year cutoffs above.</p>
       <label class="info-check"><input name="seeding" type="checkbox" /> Include the ITSF seeding note (one seed per eight teams; announced five days before the tournament)</label>
       <div id="events"></div>
       <label class="info-block">Additional schedule and fee notes (optional) <textarea name="scheduleNotes" rows="4" maxlength="1600"></textarea></label>
-    </section>
-    <section class="about-section info-card">
-      <h2>3. Payment, travel and contact</h2>
+      </section>
+      <section class="about-section info-card">
+      <h2>Payment, travel and contact</h2>
       <div class="info-grid">
-        <label>Late arrival surcharge (CHF) <input name="lateFee" type="number" min="0" step="0.01" value="5" required /></label>
-        <label>Fee without STF licence, except amateur-only players (CHF) <input name="licenceFee" type="number" min="0" step="0.01" value="15" required /></label>
-        <label>IBAN (optional) <input name="paymentIban" maxlength="60" placeholder="CH..." /></label>
-        <label class="info-wide">Advance payment details (bank, account holder, TWINT, etc.) <textarea name="payment" rows="4" required maxlength="600"></textarea></label>
-        <div><label>TWINT QR image (optional; PNG or JPEG, max. 3 MB) <input name="paymentImage" type="file" accept="image/png,image/jpeg" /></label><div id="paymentImageStatus" role="status" aria-live="polite"></div><button type="button" class="btn btn-outline-secondary btn-sm" id="removeExamplePaymentImage" hidden>Remove example TWINT code</button></div>
-        <label>Venue map image (optional; PNG or JPEG, max. 3 MB) <input name="mapImage" type="file" accept="image/png,image/jpeg" /></label>
+        <input name="lateFee" type="hidden" value="5" />
+        <input name="licenceFee" type="hidden" value="15" />
+        <label>IBAN <input name="paymentIban" maxlength="60" placeholder="CH..." required /></label>
+        <label class="info-wide">Advance payment details (bank, account holder) <textarea name="payment" rows="6" required maxlength="600" placeholder="e.g. Bank name and account holder"></textarea></label>
         <div>
-          <label class="info-check"><input name="automaticMap" type="checkbox" checked /> Find a venue map automatically if no image is uploaded</label>
+          <label for="paymentImage">TWINT QR image (optional; PNG or JPEG, max. 3 MB)</label>
+          <div class="info-upload-row">
+            <input id="paymentImage" name="paymentImage" type="file" accept="image/png,image/jpeg" />
+            <button type="button" class="btn btn-outline-secondary btn-sm" id="removePaymentImage" hidden>Remove TWINT code</button>
+          </div>
+        </div>
+        <input name="mapImage" type="file" accept="image/png,image/jpeg" hidden disabled />
+        <input name="automaticMap" type="checkbox" checked hidden />
+        <div>
           <label id="mapMatchLabel" hidden>Confirm the venue location <select name="mapMatch"><option value="">Select a matching location</option></select></label>
           <div id="mapStatus" role="status" aria-live="polite"></div>
         </div>
-        <label class="info-wide">Public transport directions <textarea name="transport" rows="3" required maxlength="400"></textarea></label>
-        <label class="info-wide">Driving and parking directions <textarea name="parking" rows="3" required maxlength="400"></textarea></label>
-        <label class="info-wide">Accommodation suggestions <textarea name="hotels" rows="2" maxlength="300">www.booking.com
-www.airbnb.com</textarea></label>
-        <label>Organising club <select name="club" required><option value="">Loading clubs…</option></select></label>
-        <div class="info-block"><span id="clubStatus" role="status" aria-live="polite">Loading clubs…</span> <button type="button" class="btn btn-outline-secondary btn-sm" id="retryClubs" hidden>Retry loading clubs</button></div>
-        <div class="info-wide"><p>The selected club's logo, email and website are loaded from the <a href="/members/">members directory</a>. If an email or website is missing or invalid, provide it below.</p><div id="clubDetails"></div></div>
-        <label id="clubEmailLabel" hidden>Club email <input name="clubEmail" type="email" maxlength="150" disabled /></label>
-        <label id="clubWebsiteLabel" hidden>Club website <input name="clubWebsite" type="url" pattern="https?://.+" maxlength="2048" placeholder="https://" title="Enter a URL beginning with http:// or https://" disabled /></label>
-        <label>Additional tournament contact person / phone (optional) <input name="contact" maxlength="150" /></label>
+        <label class="info-wide">Public transport directions <textarea name="transport" rows="3" required maxlength="400" placeholder="e.g. Bus stop and walking directions"></textarea></label>
+        <label class="info-wide">Driving and parking directions <textarea name="parking" rows="3" required maxlength="400" placeholder="e.g. Motorway exit and parking information"></textarea></label>
+        <label class="info-wide">Accommodation suggestions <textarea name="hotels" rows="2" maxlength="300"></textarea></label>
+        <div class="info-wide">
+          <div class="info-notice">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            <p>The selected club's logo, email and website are loaded from the <a href="/members/">members directory</a>. The email is required and can be edited. Enter a website below to replace the directory website in this package.</p>
+          </div>
+        </div>
+        <label id="clubEmailLabel">Club email <input name="clubEmail" type="email" maxlength="150" placeholder="e.g. club@example.com" required /></label>
+        <label id="clubWebsiteLabel">Club website override (optional) <input name="clubWebsite" type="url" pattern="https?://.+" maxlength="2048" placeholder="https://" title="Enter a URL beginning with http:// or https://" /></label>
+        <label>Tournament Contact <input name="contact" maxlength="150" placeholder="e.g. Contact name" required /></label>
       </div>
-    </section>
-    <div class="info-actions">
-      <button type="submit" class="btn btn-danger" id="downloadBtn"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download PDF</button>
-      <span id="statusMessage" role="status" aria-live="polite"></span>
-    </div>
-  </form>
+      </section>
+      <div class="info-actions">
+        <button type="submit" class="btn btn-danger" id="downloadBtn"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download PDF</button>
+        <span id="statusMessage" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+    <aside class="live-configuration" aria-labelledby="liveConfigurationTitle">
+      <h2 id="liveConfigurationTitle">Live configuration</h2>
+      <dl>
+        <div><dt>Tournament</dt><dd id="liveTournament">Not set</dd></div>
+        <div><dt>ITSF status</dt><dd id="liveStatus">Not selected</dd></div>
+        <div><dt>Date</dt><dd id="liveDate">Not set</dd></div>
+        <div><dt>Venue</dt><dd id="liveVenue">Not set</dd></div>
+        <div><dt>Tables</dt><dd id="liveTables">Not set</dd></div>
+        <div><dt>Registration</dt><dd id="liveRegistration">https://app.tablesoccer.org</dd></div>
+        <div><dt>Organising club</dt><dd id="liveClub">Not selected</dd></div>
+        <div><dt>Club email</dt><dd id="liveEmail">Not set</dd></div>
+        <div><dt>Club website</dt><dd id="liveWebsite">Not set</dd></div>
+        <div><dt>Tournament contact</dt><dd id="liveContact">Not set</dd></div>
+      </dl>
+    </aside>
+  </div>
   <div class="page-footer mt-3">
     <div class="page-footer-left"><span>Swiss Tablesoccer Federation</span></div>
     <div class="page-footer-right" aria-label="Social links">
