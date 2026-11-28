@@ -1,0 +1,131 @@
+.info-shell { overflow-y: auto; }
+.info-intro p { max-width: 900px; }
+.info-example { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.5rem; }
+.info-card { margin-bottom: 1.5rem; }
+.info-card h2 { color: #e30613; font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem; }
+.info-card > p { color: #555; }
+.info-grid, .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.5rem; }
+.info-card label { display: flex; flex-direction: column; gap: .35rem; color: #333; font-size: .9rem; font-weight: 600; }
+.info-card label[hidden] { display: none; }
+.info-card input:not([type=checkbox]), .info-card select, .info-card textarea { width: 100%; padding: .55rem .7rem; border: 1px solid #ced4da; border-radius: 4px; background: #fff; font: inherit; font-weight: 400; }
+.info-card input:focus, .info-card select:focus, .info-card textarea:focus { outline: 2px solid rgba(227, 6, 19, .25); border-color: #e30613; }
+.info-card textarea { resize: vertical; }
+.info-wide, .info-block { grid-column: 1 / -1; }
+.info-block { margin-top: 1rem; }
+.info-card label.info-check { flex-direction: row; align-items: center; margin: 0 0 1rem; }
+.event-card { border: 1px solid #e1e1e1; background: #fafafa; padding: 1rem; margin-bottom: .65rem; }
+.event-card summary { cursor: pointer; font-weight: 600; }
+.event-card .event-grid { padding-top: 1rem; }
+.event-card label.event-include { display: inline-flex; flex-direction: row; align-items: center; margin: .75rem 0 0; }
+.info-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+#statusMessage { color: #9c0010; }
+#pdfRoot { position: fixed; left: -10000px; top: 0; width: 1120px; }
+.pdf-document { color: #25272c; font-family: Arial, sans-serif; font-size: 16px; line-height: 1.42; background: #fff; }
+.pdf-page { display: flex; flex-direction: column; padding: 32px 48px 25px; height: 780px; box-sizing: border-box; break-after: page; page-break-after: always; }
+.pdf-page:last-child { break-after: auto; page-break-after: auto; }
+.pdf-page h1, .pdf-page h2, .pdf-page h3, .pdf-page p { overflow-wrap: anywhere; }
+.pdf-page h2 { font-size: 32px; line-height: 1.15; font-weight: 700; margin: 7px 0 23px; color: #202127; }
+.pdf-page h3 { font-size: 15px; line-height: 1.3; font-weight: 700; margin: 0 0 8px; color: #bd0611; }
+.pdf-page p { margin: 0 0 14px; white-space: pre-line; }
+.pdf-page a { color: #bb0010; overflow-wrap: anywhere; }
+.pdf-brand { display: flex; justify-content: space-between; align-items: center; flex-shrink: 0; height: 57px; border-bottom: 1px solid #dedfe1; padding-bottom: 15px; margin-bottom: 23px; }
+.pdf-brand img:first-child { width: 160px; }
+.pdf-brand img.pdf-olympic { width: 150px; }
+.pdf-brand img:last-child { width: 150px; }
+.pdf-kicker { color: #b9000c; font-size: 11px; font-weight: 700; letter-spacing: 1.4px; }
+.pdf-footer { display: flex; justify-content: space-between; flex-shrink: 0; gap: 12px; border-top: 1px solid #dfe0e2; margin-top: auto; padding-top: 13px; font-size: 10px; font-weight: 700; letter-spacing: .4px; color: #777a80; }
+.pdf-cover { padding: 0; }
+.pdf-cover .pdf-brand { height: 89px; padding: 32px 48px 15px; margin: 0; }
+.pdf-cover .pdf-footer { margin: auto 48px 25px; }
+.pdf-hero { position: relative; overflow: hidden; background-color: #2b2d33; border-top: 4px solid #e30613; border-bottom: 4px solid #e30613; color: white; padding: 46px 48px; min-height: 280px; display: flex; flex-direction: column; justify-content: center; }
+.pdf-hero-background { position: absolute; top: -24px; right: 0; bottom: 0; left: 0; background-position: center top; background-size: cover; }
+.pdf-hero > h1, .pdf-hero > p { position: relative; }
+.pdf-hero .pdf-hero-kicker { color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin-bottom: 14px; }
+.pdf-hero h1 { color: #fff; font-size: 43px; line-height: 1.08; font-weight: 700; padding: 0; margin: 0 0 14px; max-width: 780px; }
+.pdf-hero .pdf-hero-town { font-size: 19px; margin: 0; max-width: 780px; }
+.pdf-cover-details { display: flex; gap: 30px; padding: 28px 48px 4px; }
+.pdf-cover-dates { flex: 0 0 43%; display: flex; flex-direction: column; gap: 32px; padding-top: 16px; }
+.pdf-cover-dates .pdf-block { border-left: 5px solid #e30613; padding-left: 16px; }
+.pdf-cover-dates h3 { color: #202127; font-size: 32px; margin-bottom: 6px; }
+.pdf-cover-dates p { margin: 0; font-size: 17px; font-weight: 600; }
+.pdf-cover-bottom { display: flex; align-items: flex-end; justify-content: flex-end; flex-shrink: 0; gap: 20px; margin: auto 48px 8px; line-height: 0; }
+.pdf-organiser { grid-column: 2; grid-row: 1 / span 3; align-self: start; display: flex; align-items: center; justify-content: flex-end; text-align: right; gap: 12px; min-width: 0; }
+.pdf-club-badge { width: 72px; height: 72px; flex-shrink: 0; border-radius: 50%; object-fit: cover; }
+.pdf-organiser h3 { font-size: 11px; letter-spacing: .8px; margin-bottom: 5px; }
+.pdf-organiser p { font-size: 16px; font-weight: 600; margin: 0; }
+.pdf-table-images { display: flex; justify-content: flex-end; align-items: flex-end; gap: 10px; width: 420px; }
+.pdf-table-images div { display: flex; justify-content: flex-end; flex: 1; min-width: 0; }
+.pdf-table-images img { display: block; width: auto; height: auto; max-width: 100%; max-height: 90px; }
+.pdf-cover-facts { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 20px; align-content: start; }
+.pdf-cover-facts h3 { font-size: 11px; letter-spacing: .8px; margin-bottom: 5px; }
+.pdf-cover-facts p { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.3; }
+.pdf-cover-facts .pdf-prize { transform: translateY(16px); margin-bottom: 12px; }
+.pdf-cover-facts .pdf-prize p { font-size: 32px; color: #b9000c; font-weight: 700; }
+.pdf-cover-link { position: absolute; right: 48px; bottom: 20px; font-size: 14px; font-weight: 700; }
+.pdf-page a.pdf-register-button { display: inline-block; background: #e30613; color: #fff; padding: 8px 14px; font-size: 14px; font-weight: 700; text-decoration: none; }
+.pdf-table { border-collapse: collapse; width: 100%; font-size: 12px; table-layout: fixed; }
+.pdf-table th, .pdf-table td { border-bottom: 1px solid #dfe1e4; padding: 10px 9px; vertical-align: top; white-space: pre-line; overflow-wrap: anywhere; }
+.pdf-table th { background: #25272d; color: #fff; font-size: 11px; text-align: left; }
+.pdf-table td:first-child { font-weight: 700; color: #b9000c; }
+.pdf-table tbody tr:nth-child(even) { background: #f5f5f6; }
+.pdf-events .pdf-table, .pdf-schedule .pdf-table { font-size: 13px; line-height: 1.3; }
+.pdf-events .pdf-table th, .pdf-schedule .pdf-table th { background: #c90010; color: #fff; font-size: 13px; text-align: center; }
+.pdf-events .pdf-table th, .pdf-events .pdf-table td,
+.pdf-schedule .pdf-table th, .pdf-schedule .pdf-table td { border: 1px solid #fff; padding: 8px; }
+.pdf-events .pdf-table th:first-child, .pdf-schedule .pdf-table th:first-child { width: 17%; }
+.pdf-events .pdf-table td, .pdf-schedule .pdf-table td { text-align: center; background: #f3f4f5; }
+.pdf-events .pdf-table tbody tr:nth-child(odd) td, .pdf-schedule .pdf-table tbody tr:nth-child(odd) td { background: #e1e1e1; }
+.pdf-events .pdf-table td:first-child, .pdf-schedule .pdf-table td:first-child { color: #25272c; text-align: left; }
+.pdf-note { font-size: 11px; color: #555b61; margin: 8px 0 0 !important; }
+.pdf-seeding-note { color: #b9000c; font-weight: 700; }
+.pdf-highlight { font-size: 13px; font-weight: 700; color: #b9000c; letter-spacing: .5px; }
+.pdf-columns { display: flex; gap: 18px; align-items: stretch; flex: 1; margin-bottom: 24px; }
+.pdf-panel { flex: 1; padding: 27px 30px; background: #f3f4f5; }
+.pdf-panel-dark { background: #26282e; color: #fff; }
+.pdf-panel-dark h3, .pdf-panel-dark a { color: #fff; }
+.pdf-panel-dark h3 { font-size: 12px; letter-spacing: 1px; }
+.pdf-panel-dark p { font-size: 18px; }
+.pdf-panel .pdf-block + .pdf-block { margin-top: 24px; }
+.pdf-block p:last-child { margin-bottom: 0; }
+.pdf-big-number { font-size: 105px; font-weight: 700; line-height: 1; color: #e30613; }
+.pdf-panel-label { font-size: 11px !important; font-weight: 700; letter-spacing: 1px; margin-top: 18px !important; }
+.pdf-panel-lead { font-size: 27px !important; font-weight: 700; line-height: 1.2; margin-top: 24px !important; }
+.pdf-registration-left, .pdf-registration-details { flex: 1 1 50%; min-width: 0; box-sizing: border-box; }
+.pdf-registration-left { display: flex; flex-direction: column; gap: 18px; }
+.pdf-registration-deadline { border-left: 4px solid #e30613; padding-left: 14px; margin: 0 0 24px; }
+.pdf-panel-dark .pdf-registration-deadline p { font-size: 24px; font-weight: 700; line-height: 1.25; }
+.pdf-coral-card { flex: none; display: flex; justify-content: center; align-items: center; }
+.pdf-coral-logo { display: block; width: 220px; max-width: 100%; }
+.pdf-coral-logo img { display: block; width: 100%; height: auto; }
+.pdf-registration-help { margin-top: 20px !important; }
+.pdf-rules { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; flex: 1; margin-bottom: 24px; }
+.pdf-rules .pdf-block { padding: 18px 22px; background: #f3f4f5; margin: 0; }
+.pdf-remarks-flag { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.pdf-travel-venue { display: flex; flex-direction: column; min-height: 0; }
+.pdf-venue-map { position: relative; flex: 1 1 0; min-height: 0; margin-top: 20px; }
+.pdf-venue-map img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.pdf-venue-map img.pdf-map-upload { object-fit: contain; }
+.pdf-venue-map-marker { position: absolute; left: 50%; top: 50%; width: 18px; height: 18px; border: 3px solid #fff; border-radius: 50%; background: #e30613; transform: translate(-50%, -50%); }
+.pdf-venue-map-credit { position: absolute; right: 0; bottom: 0; padding: 3px 6px; background: rgba(255,255,255,.9); color: #25272c; font-size: 10px; }
+.pdf-panel-dark p.pdf-map-match { margin: 8px 0 0; font-size: 12px; }
+.pdf-contact-logo-panel { position: relative; min-width: 0; padding: 0; background: #fff; }
+.pdf-contact-logo { position: absolute; top: 50%; left: 50%; display: block; width: auto; height: auto; max-width: 66%; max-height: 66%; box-sizing: border-box; border: 4px solid #dfe1e4; border-radius: 50%; transform: translate(-50%, -50%); }
+.pdf-contact-details .pdf-block + .pdf-block { margin-top: 18px; }
+.pdf-contact-details p { margin-bottom: 5px; font-size: 16px; }
+.pdf-payment-qr-card, .pdf-payment-right { flex: 1 1 50%; min-width: 0; box-sizing: border-box; }
+.pdf-payment-right { display: flex; flex-direction: column; gap: 18px; }
+.pdf-payment-details { min-height: 0; }
+.pdf-payment-qr-card { display: flex; align-items: center; justify-content: center; padding: 18px; background: #fff; }
+.pdf-payment-qr { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; }
+.pdf-payment-details h3 { font-size: 15px; }
+.pdf-payment-iban-label { font-size: 12px; font-weight: 700; margin: 24px 0 4px !important; }
+.pdf-payment-iban { font-size: 23px; font-weight: 700; color: #b9000c; line-height: 1.3; }
+.pdf-payment-copy { font-size: 16px; }
+.pdf-payment-surcharge { flex: none; display: grid; grid-template-columns: 1fr 2fr; align-items: center; }
+.pdf-payment-surcharge-labels { min-width: 0; }
+.pdf-payment-surcharge-row { display: flex; align-items: center; gap: 6px; min-height: 26px; font-size: 12px; white-space: nowrap; }
+.pdf-payment-surcharge-flag { flex-shrink: 0; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; font-size: 16px; line-height: 1; }
+.pdf-payment-surcharge-amount { color: #b9000c; font-size: 36px; font-weight: 700; text-align: center; white-space: nowrap; }
+@media (max-width: 650px) {
+  .info-grid, .event-grid { grid-template-columns: 1fr; }
+}
