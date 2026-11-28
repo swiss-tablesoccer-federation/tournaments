@@ -1354,6 +1354,105 @@
       footer(section);
     });
 
+    var integrityTexts = [
+      {
+        title: 'Integrity, Respect & Fair Play',
+        respectTitle: 'Respect & Fair Play',
+        respect: 'Everyone treats others with respect, regardless of age, gender, role or level. Discrimination, violence, intimidation and boundary violations are not tolerated.',
+        ethicsTitle: 'Ethics Statute',
+        ethicsBefore: 'The ',
+        ethicsLink: 'Ethics Statute',
+        ethicsAfter: ' of Swiss sport applies. Report suspected ethics violations, observations or concerns directly to ',
+        reportingAfter: ', anonymously if desired and without first informing the club or STF.',
+        responsibilityTitle: 'Boundaries, Power & Responsibility',
+        responsibility: 'Positions of power or dependency must not be exploited, especially with juniors. Respect personal boundaries; adults have a special responsibility towards minors.',
+        dopingTitle: 'Anti-Doping',
+        dopingBefore: 'Athletes are responsible for following the ',
+        dopingLink: 'anti-doping rules',
+        dopingAfter: '. Check medication for prohibited substances before use; supplements may also contain prohibited substances.',
+        alcoholTitle: 'Alcohol & Substances',
+        alcohol: 'Alcohol and intoxicating substances are not permitted in the playing area. Everyone must be in an appropriate state and fully fit to compete. Tournament management may intervene if a person’s condition or behaviour affects fair competition.'
+      },
+      {
+        title: 'Integrität, Respekt & Fair Play',
+        respectTitle: 'Respekt & Fair Play',
+        respect: 'Alle begegnen sich respektvoll – unabhängig von Alter, Geschlecht, Funktion oder Niveau. Diskriminierung, Gewalt, Einschüchterung und Grenzüberschreitungen werden nicht toleriert.',
+        ethicsTitle: 'Ethik-Statut',
+        ethicsBefore: 'Es gilt das ',
+        ethicsLink: 'Ethik-Statut',
+        ethicsAfter: ' des Schweizer Sports. Bei vermuteten Ethikverstössen, Beobachtungen oder Unsicherheiten direkt an ',
+        reportingAfter: ' melden – auch anonym und ohne vorherige Meldung an Verein oder STF.',
+        responsibilityTitle: 'Nähe, Macht & Verantwortung',
+        responsibility: 'Macht- und Abhängigkeitsverhältnisse dürfen nicht ausgenutzt werden, besonders im Umgang mit Junioren. Grenzen sind zu respektieren; Erwachsene tragen besondere Verantwortung für Minderjährige.',
+        dopingTitle: 'Anti-Doping',
+        dopingBefore: 'Athletinnen und Athleten sind für die Einhaltung der ',
+        dopingLink: 'Anti-Doping-Regeln',
+        dopingAfter: ' selbst verantwortlich. Medikamente vor Einnahme auf Dopingrelevanz prüfen; Nahrungsergänzung kann verbotene Stoffe enthalten.',
+        alcoholTitle: 'Alkohol & Substanzen',
+        alcohol: 'Alkohol und berauschende Substanzen sind im Spielbereich nicht gestattet. Alle müssen angemessen und uneingeschränkt wettkampffähig sein. Beeinträchtigt ihr Zustand oder Verhalten den fairen Wettkampf, kann die Turnierleitung einschreiten.'
+      },
+      {
+        title: 'Intégrité, respect & fair-play',
+        respectTitle: 'Respect & fair-play',
+        respect: 'Chacun se respecte, quels que soient son âge, son genre, son rôle ou son niveau. Discrimination, violence, intimidation et atteintes aux limites personnelles ne sont pas tolérées.',
+        ethicsTitle: 'Statut en matière d’éthique',
+        ethicsBefore: 'Le ',
+        ethicsLink: 'Statut en matière d’éthique',
+        ethicsAfter: ' du sport suisse s’applique. Signaler directement à ',
+        reportingAfter: ' les soupçons, observations ou incertitudes, même anonymement et sans informer au préalable le club ou la STF.',
+        responsibilityTitle: 'Proximité, pouvoir & responsabilité',
+        responsibility: 'Les rapports de pouvoir ou de dépendance ne doivent pas être exploités, notamment avec les juniors. Respecter les limites ; les adultes ont une responsabilité particulière envers les mineurs.',
+        dopingTitle: 'Antidopage',
+        dopingBefore: 'Les athlètes sont responsables du respect des ',
+        dopingLink: 'règles antidopage',
+        dopingAfter: '. Vérifier les médicaments avant leur prise ; les compléments alimentaires peuvent contenir des substances interdites.',
+        alcoholTitle: 'Alcool & substances',
+        alcohol: 'L’alcool et les substances intoxicantes sont interdits dans l’aire de jeu. Tous doivent être dans un état approprié et pleinement aptes à concourir. La direction peut intervenir si l’état ou le comportement d’une personne nuit à l’équité.'
+      },
+      {
+        title: 'Integrità, rispetto & fair play',
+        respectTitle: 'Rispetto & fair play',
+        respect: 'Tutti si rispettano, indipendentemente da età, genere, ruolo o livello. Discriminazione, violenza, intimidazione e violazioni dei limiti personali non sono tollerate.',
+        ethicsTitle: 'Statuto etico',
+        ethicsBefore: 'Si applica lo ',
+        ethicsLink: 'Statuto etico',
+        ethicsAfter: ' dello sport svizzero. Segnalare sospette violazioni, osservazioni o dubbi direttamente a ',
+        reportingAfter: ', anche in forma anonima e senza informare prima il club o la STF.',
+        responsibilityTitle: 'Vicinanza, potere & responsabilità',
+        responsibility: 'I rapporti di potere o dipendenza non devono essere sfruttati, soprattutto con i junior. Rispettare i limiti personali; gli adulti hanno una responsabilità speciale verso i minorenni.',
+        dopingTitle: 'Antidoping',
+        dopingBefore: 'Gli atleti sono responsabili del rispetto delle ',
+        dopingLink: 'regole antidoping',
+        dopingAfter: '. Verificare i medicinali prima dell’uso; anche gli integratori possono contenere sostanze vietate.',
+        alcoholTitle: 'Alcol & sostanze',
+        alcohol: 'Alcol e sostanze inebrianti non sono ammessi nell’area di gioco. Tutti devono essere in condizioni appropriate e pienamente idonei a gareggiare. La direzione può intervenire se condizioni o comportamento compromettono la correttezza.'
+      }
+    ];
+    integrityTexts.forEach(function (content, index) {
+      var integrity = page(doc, content.title);
+      integrity.classList.add('pdf-integrity');
+      appendLanguageFlag(integrity, index);
+      var integrityGrid = append(integrity, 'div', undefined, 'pdf-rules');
+      paragraph(integrityGrid, content.respectTitle, content.respect);
+      var reporting = paragraph(integrityGrid, content.ethicsTitle, content.ethicsBefore);
+      link(reporting.querySelector('p'), content.ethicsLink, 'https://www.sportintegrity.ch/');
+      reporting.querySelector('p').appendChild(document.createTextNode(content.ethicsAfter));
+      link(reporting.querySelector('p'), 'Swiss Sport Integrity', 'https://www.sportintegrity.ch/');
+      reporting.querySelector('p').appendChild(document.createTextNode(content.reportingAfter));
+      paragraph(integrityGrid, content.responsibilityTitle, content.responsibility);
+      var antiDoping = paragraph(integrityGrid, content.dopingTitle, content.dopingBefore);
+      link(antiDoping.querySelector('p'), content.dopingLink, 'https://swisstablesoccer.ch/anti-doping/');
+      antiDoping.querySelector('p').appendChild(document.createTextNode(content.dopingAfter));
+      paragraph(integrityGrid, content.alcoholTitle, content.alcohol);
+      var ssiLogoCard = append(integrityGrid, 'div', undefined, 'pdf-block pdf-ssi-logo-card');
+      var ssiLogoLink = append(ssiLogoCard, 'a', undefined, 'pdf-ssi-logo-link');
+      ssiLogoLink.href = 'https://www.sportintegrity.ch/';
+      var ssiLogo = append(ssiLogoLink, 'img', undefined, 'pdf-ssi-logo');
+      ssiLogo.src = 'logo-ssi.svg';
+      ssiLogo.alt = 'Swiss Sport Integrity';
+      footer(integrity);
+    });
+
     var travel = page(doc, 'Travel and accommodation');
     var travelGrid = append(travel, 'div', undefined, 'pdf-columns');
     var travelVenue = append(travelGrid, 'div', undefined, 'pdf-panel pdf-panel-dark pdf-travel-venue');
@@ -1404,28 +1503,6 @@
       });
     });
     footer(contact);
-
-    var integrity = page(doc, 'Integrität, Respekt & Fair Play');
-    integrity.classList.add('pdf-integrity');
-    var integrityGrid = append(integrity, 'div', undefined, 'pdf-rules');
-    paragraph(integrityGrid, 'Respekt & Fair Play', 'Alle begegnen sich respektvoll – unabhängig von Alter, Geschlecht, Funktion oder Niveau. Diskriminierung, Gewalt, Einschüchterung und Grenzüberschreitungen werden nicht toleriert.');
-    var reporting = paragraph(integrityGrid, 'Ethik-Statut', 'Es gilt das ');
-    link(reporting.querySelector('p'), 'Ethik-Statut', 'https://www.sportintegrity.ch/');
-    reporting.querySelector('p').appendChild(document.createTextNode(' des Schweizer Sports. Bei vermuteten Ethikverstössen, Beobachtungen oder Unsicherheiten direkt an '));
-    link(reporting.querySelector('p'), 'Swiss Sport Integrity', 'https://www.sportintegrity.ch/');
-    reporting.querySelector('p').appendChild(document.createTextNode(' melden – auch anonym und ohne vorherige Meldung an Verein oder STF.'));
-    paragraph(integrityGrid, 'Nähe, Macht & Verantwortung', 'Macht- und Abhängigkeitsverhältnisse dürfen nicht ausgenutzt werden, besonders im Umgang mit Junioren. Grenzen sind zu respektieren; Erwachsene tragen besondere Verantwortung für Minderjährige.');
-    var antiDoping = paragraph(integrityGrid, 'Anti-Doping', 'Athletinnen und Athleten sind für die Einhaltung der ');
-    link(antiDoping.querySelector('p'), 'Anti-Doping-Regeln', 'https://swisstablesoccer.ch/anti-doping/');
-    antiDoping.querySelector('p').appendChild(document.createTextNode(' selbst verantwortlich. Medikamente vor Einnahme auf Dopingrelevanz prüfen; Nahrungsergänzung kann verbotene Stoffe enthalten.'));
-    paragraph(integrityGrid, 'Alkohol & Substanzen', 'Alkohol und berauschende Substanzen sind im Spielbereich nicht gestattet. Alle müssen angemessen und uneingeschränkt wettkampffähig sein. Beeinträchtigt ihr Zustand oder Verhalten den fairen Wettkampf, kann die Turnierleitung einschreiten.');
-    var ssiLogoCard = append(integrityGrid, 'div', undefined, 'pdf-block pdf-ssi-logo-card');
-    var ssiLogoLink = append(ssiLogoCard, 'a', undefined, 'pdf-ssi-logo-link');
-    ssiLogoLink.href = 'https://www.sportintegrity.ch/';
-    var ssiLogo = append(ssiLogoLink, 'img', undefined, 'pdf-ssi-logo');
-    ssiLogo.src = 'logo-ssi.svg';
-    ssiLogo.alt = 'Swiss Sport Integrity';
-    footer(integrity);
     return doc;
   }
 
