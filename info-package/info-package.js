@@ -17,6 +17,360 @@
       multitable: { model: 'Multitable', image: 'multitable' }
     }
   };
+  var formTranslations = {
+    en: {
+      pageTitle: 'Info package generator',
+      intro: 'Complete this form to generate a consistent tournament information package. The generated PDF remains in English; registration and remarks, including the dress code, are available in English, German, French and Italian.',
+      privacyNotice: 'Review all prefilled formats, fees and rules against the current regulations before publishing. Entries stay in this browser, except that the venue address is sent to swisstopo when looking up an automatic map.',
+      tournamentSection: 'Tournament and venue',
+      tournamentName: 'Tournament name',
+      organisingClub: 'Organising club',
+      selectClub: 'Select a club',
+      retry: 'Retry loading clubs',
+      itsfStatus: 'ITSF status',
+      noItsfTitle: 'No ITSF status',
+      firstDay: 'First day (Saturday)',
+      fixedProgram: 'The tournament runs Saturday and Sunday. Day 1: Doubles | Mixed | Seniors. Day 2: Singles | Juniors | Seniors.',
+      venueName: 'Venue name (optional)',
+      venueAddress: 'Venue address',
+      town: 'Town / canton',
+      tables: 'Tables',
+      leonhartTableCount: 'Number of Leonhart tables',
+      ullrichTableCount: 'Number of Ullrich tables',
+      garlandoTableCount: 'Number of Garlando tables',
+      selectedAutomatically: 'Selected automatically',
+      registrationUrl: 'Registration URL (optional)',
+      disciplinesSection: 'Disciplines, schedule and prizes',
+      seedingNote: 'Include the ITSF seeding note (one seed per eight teams; announced five days before the tournament)',
+      scheduleNotes: 'Additional schedule and fee notes (optional)',
+      paymentSection: 'Payment, travel and contact',
+      iban: 'IBAN',
+      paymentDetails: 'Advance payment details (bank, account holder)',
+      twintImage: 'TWINT QR image (optional; PNG or JPEG, max. 3 MB)',
+      removeTwint: 'Remove TWINT code',
+      confirmLocation: 'Confirm the venue location',
+      selectLocation: 'Select a matching location',
+      publicTransport: 'Public transport directions',
+      parking: 'Driving and parking directions',
+      accommodation: 'Accommodation suggestions',
+      clubDataIntro: "The selected club's logo, email and website are loaded from the",
+      membersDirectory: 'members directory',
+      clubDataOutro: '. The email is required and can be edited. Enter a website below to replace the directory website in this package.',
+      clubEmail: 'Club email',
+      clubWebsite: 'Club website override (optional)',
+      clubWebsiteTitle: 'Enter a URL beginning with http:// or https://',
+      tournamentContact: 'Tournament Contact',
+      downloadPdf: 'Download PDF',
+      liveConfiguration: 'Live configuration',
+      summaryTournament: 'Tournament',
+      summaryDate: 'Date',
+      summaryVenue: 'Venue',
+      summaryRegistration: 'Registration',
+      clubWebsiteSummary: 'Club website',
+      notSet: 'Not set',
+      notSelected: 'Not selected',
+      none: 'None',
+      firstDaySaturdayError: 'The first day must be a Saturday.',
+      selectTableError: 'Enter at least one table.',
+      maxTablesError: 'The total number of tables must not exceed 999.',
+      locationSelected: 'Location selected. Please verify it in the PDF.',
+      chooseLocation: 'Choose the exact address; if none matches, correct the address.',
+      selectLocationError: 'Select the matching venue location above, then download the PDF again.',
+      lookupConnectionError: 'Venue lookup could not connect to swisstopo. Check your connection and try again.',
+      lookupHttpError: 'Venue lookup failed (HTTP {status}). Try again.',
+      lookupResponseError: 'Venue lookup returned an invalid response. Try again.',
+      addressChangedError: 'The venue address changed. Please download the PDF again.',
+      noAddressError: 'No venue address was found. Check the address and try again.',
+      clubsLoading: 'Loading clubs…',
+      lookingUpVenue: 'Looking up the venue address…',
+      clubDetailsLoading: 'Loading club details…',
+      clubDetailsError: 'Could not load the selected club details. Check your connection and try again.',
+      clubsError: 'Could not load clubs. Check your connection and try again.',
+      clubNotFound: 'The selected club is not available in the club list. Please select a club.',
+      clubUnavailable: 'Loading or unavailable',
+      emailType: 'email',
+      websiteType: 'website',
+      badgeMissingNotice: 'This club has no valid badge image.',
+      genericBadgeNotice: 'This club has no custom badge; the generic member image will be used.',
+      invalidDirectoryContact: 'The directory has an invalid {type}; please update the club profile.',
+      imageFileError: 'Choose a PNG or JPEG image no larger than 3 MB.',
+      secondDayError: 'The second day must not be before the first day.',
+      includeDisciplineError: 'Include at least one discipline.',
+      clubNotLoadedError: 'Club details are not loaded. Wait for the lookup or retry it.',
+      selectedBadgeError: 'The selected club has no valid badge image. Please select a club with a badge.',
+      pdfLibraryError: 'The PDF library could not be loaded. Check your connection and try again.',
+      generatingPdf: 'Generating PDF…',
+      pdfDownloaded: 'PDF downloaded. Please review it before publishing.',
+      contentTooLongError: 'The content on "{title}" is too long for one page. Please shorten the corresponding entries.',
+      badgeLoadError: 'Could not load the badge for {club}. Check your connection and try again.',
+      mapLoadError: 'Could not load the venue map from swisstopo. Try again.',
+      pdfGenerationError: 'Could not generate the PDF. Check that the images loaded and try again.'
+    },
+    de: {
+      pageTitle: 'Ausschreibungs-Generator',
+      intro: 'Fülle dieses Formular aus, um eine einheitliche Turnierausschreibung zu erstellen. Das generierte PDF bleibt auf Englisch; Anmeldung und Bemerkungen, einschliesslich Dresscode, sind auf Englisch, Deutsch, Französisch und Italienisch verfügbar.',
+      privacyNotice: 'Prüfe alle vorausgefüllten Formate, Gebühren und Regeln vor der Veröffentlichung anhand der aktuellen Reglemente. Die Eingaben bleiben in diesem Browser; für die automatische Karte wird die Veranstaltungsadresse an swisstopo gesendet.',
+      tournamentSection: 'Turnier und Veranstaltungsort',
+      tournamentName: 'Turniername',
+      organisingClub: 'Organisierender Verein',
+      selectClub: 'Verein auswählen',
+      retry: 'Vereinsliste erneut laden',
+      itsfStatus: 'ITSF-Status',
+      noItsfTitle: 'Kein ITSF-Status',
+      firstDay: 'Erster Tag (Samstag)',
+      fixedProgram: 'Das Turnier findet am Samstag und Sonntag statt. Tag 1: Doppel | Mixed | Senioren. Tag 2: Einzel | Junioren | Senioren.',
+      venueName: 'Name des Veranstaltungsorts (optional)',
+      venueAddress: 'Adresse des Veranstaltungsorts',
+      town: 'Ort / Kanton',
+      tables: 'Tische',
+      leonhartTableCount: 'Anzahl Leonhart-Tische',
+      ullrichTableCount: 'Anzahl Ullrich-Tische',
+      garlandoTableCount: 'Anzahl Garlando-Tische',
+      selectedAutomatically: 'Wird automatisch ausgewählt',
+      registrationUrl: 'Anmeldelink (optional)',
+      disciplinesSection: 'Disziplinen, Zeitplan und Preisgelder',
+      seedingNote: 'ITSF-Setzhinweis hinzufügen (ein gesetztes Team pro acht Teams; Bekanntgabe fünf Tage vor dem Turnier)',
+      scheduleNotes: 'Zusätzliche Hinweise zu Zeitplan und Gebühren (optional)',
+      paymentSection: 'Zahlung, Anreise und Kontakt',
+      iban: 'IBAN',
+      paymentDetails: 'Angaben zur Vorauszahlung (Bank, Kontoinhaber)',
+      twintImage: 'TWINT-QR-Bild (optional; PNG oder JPEG, max. 3 MB)',
+      removeTwint: 'TWINT-Code entfernen',
+      confirmLocation: 'Veranstaltungsort bestätigen',
+      selectLocation: 'Passenden Ort auswählen',
+      publicTransport: 'Anreise mit öffentlichen Verkehrsmitteln',
+      parking: 'Anreise mit dem Auto und Parkplätze',
+      accommodation: 'Übernachtungsmöglichkeiten',
+      clubDataIntro: 'Logo, E-Mail und Website des ausgewählten Vereins werden aus dem',
+      membersDirectory: 'Mitgliederverzeichnis',
+      clubDataOutro: ' geladen. Die E-Mail-Adresse ist erforderlich und kann bearbeitet werden. Gib unten eine Website ein, um die Verzeichnis-Website in dieser Ausschreibung zu ersetzen.',
+      clubEmail: 'Vereins-E-Mail',
+      clubWebsite: 'Vereins-Website überschreiben (optional)',
+      clubWebsiteTitle: 'Gib eine URL ein, die mit http:// oder https:// beginnt',
+      tournamentContact: 'Turnierkontakt',
+      downloadPdf: 'PDF herunterladen',
+      liveConfiguration: 'Aktuelle Konfiguration',
+      summaryTournament: 'Turnier',
+      summaryDate: 'Datum',
+      summaryVenue: 'Veranstaltungsort',
+      summaryRegistration: 'Anmeldung',
+      clubWebsiteSummary: 'Vereins-Website',
+      notSet: 'Nicht angegeben',
+      notSelected: 'Nicht ausgewählt',
+      none: 'Keiner',
+      firstDaySaturdayError: 'Der erste Tag muss ein Samstag sein.',
+      selectTableError: 'Gib mindestens einen Tisch an.',
+      maxTablesError: 'Die Gesamtzahl der Tische darf 999 nicht überschreiten.',
+      locationSelected: 'Ort ausgewählt. Bitte prüfe ihn im PDF.',
+      chooseLocation: 'Wähle die genaue Adresse aus; falls keine passt, korrigiere die Adresse.',
+      selectLocationError: 'Wähle oben den passenden Veranstaltungsort aus und lade das PDF erneut herunter.',
+      lookupConnectionError: 'Die Ortssuche konnte keine Verbindung zu swisstopo herstellen. Prüfe deine Verbindung und versuche es erneut.',
+      lookupHttpError: 'Die Ortssuche ist fehlgeschlagen (HTTP {status}). Versuche es erneut.',
+      lookupResponseError: 'Die Ortssuche hat eine ungültige Antwort geliefert. Versuche es erneut.',
+      addressChangedError: 'Die Adresse des Veranstaltungsorts wurde geändert. Lade das PDF erneut herunter.',
+      noAddressError: 'Keine Adresse für den Veranstaltungsort gefunden. Prüfe die Adresse und versuche es erneut.',
+      clubsLoading: 'Vereine werden geladen…',
+      lookingUpVenue: 'Veranstaltungsadresse wird gesucht…',
+      clubDetailsLoading: 'Vereinsdetails werden geladen…',
+      clubDetailsError: 'Die Details des ausgewählten Vereins konnten nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.',
+      clubsError: 'Vereine konnten nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.',
+      clubNotFound: 'Der ausgewählte Verein ist nicht in der Liste verfügbar. Bitte wähle einen Verein aus.',
+      clubUnavailable: 'Wird geladen oder ist nicht verfügbar',
+      emailType: 'E-Mail-Adresse',
+      websiteType: 'Website',
+      badgeMissingNotice: 'Dieser Verein hat kein gültiges Logo.',
+      genericBadgeNotice: 'Dieser Verein hat kein eigenes Logo; das allgemeine Mitgliederbild wird verwendet.',
+      invalidDirectoryContact: 'Das Verzeichnis enthält eine ungültige Angabe für {type}; bitte aktualisiere das Vereinsprofil.',
+      imageFileError: 'Wähle ein PNG- oder JPEG-Bild mit maximal 3 MB.',
+      secondDayError: 'Der zweite Tag darf nicht vor dem ersten Tag liegen.',
+      includeDisciplineError: 'Füge mindestens eine Disziplin hinzu.',
+      clubNotLoadedError: 'Die Vereinsdetails sind noch nicht geladen. Warte die Suche ab oder versuche es erneut.',
+      selectedBadgeError: 'Der ausgewählte Verein hat kein gültiges Logo. Bitte wähle einen Verein mit Logo.',
+      pdfLibraryError: 'Die PDF-Bibliothek konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.',
+      generatingPdf: 'PDF wird erstellt…',
+      pdfDownloaded: 'PDF heruntergeladen. Bitte prüfe es vor der Veröffentlichung.',
+      contentTooLongError: 'Der Inhalt auf „{title}“ ist zu lang für eine Seite. Bitte kürze die entsprechenden Einträge.',
+      badgeLoadError: 'Das Logo von {club} konnte nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.',
+      mapLoadError: 'Die Veranstaltungsort-Karte von swisstopo konnte nicht geladen werden. Versuche es erneut.',
+      pdfGenerationError: 'Das PDF konnte nicht erstellt werden. Prüfe, ob die Bilder geladen wurden, und versuche es erneut.'
+    },
+    fr: {
+      pageTitle: 'Générateur de dossier d’information',
+      intro: 'Remplissez ce formulaire pour générer un dossier de tournoi cohérent. Le PDF généré reste en anglais ; l’inscription et les remarques, y compris le code vestimentaire, sont disponibles en anglais, allemand, français et italien.',
+      privacyNotice: 'Vérifiez les formats, frais et règles préremplis selon les règlements en vigueur avant publication. Les données restent dans ce navigateur, sauf l’adresse du lieu envoyée à swisstopo pour rechercher une carte automatique.',
+      tournamentSection: 'Tournoi et lieu',
+      tournamentName: 'Nom du tournoi',
+      organisingClub: 'Club organisateur',
+      selectClub: 'Sélectionner un club',
+      retry: 'Recharger la liste des clubs',
+      itsfStatus: 'Statut ITSF',
+      noItsfTitle: 'Aucun statut ITSF',
+      firstDay: 'Premier jour (samedi)',
+      fixedProgram: 'Le tournoi se déroule samedi et dimanche. Jour 1 : Doubles | Mixte | Seniors. Jour 2 : Simples | Juniors | Seniors.',
+      venueName: 'Nom du lieu (facultatif)',
+      venueAddress: 'Adresse du lieu',
+      town: 'Ville / canton',
+      tables: 'Tables',
+      leonhartTableCount: 'Nombre de tables Leonhart',
+      ullrichTableCount: 'Nombre de tables Ullrich',
+      garlandoTableCount: 'Nombre de tables Garlando',
+      selectedAutomatically: 'Sélectionné automatiquement',
+      registrationUrl: 'Lien d’inscription (facultatif)',
+      disciplinesSection: 'Disciplines, horaires et prix',
+      seedingNote: 'Inclure la note de têtes de série ITSF (une équipe tête de série par huit équipes ; annoncées cinq jours avant le tournoi)',
+      scheduleNotes: 'Remarques supplémentaires sur les horaires et les frais (facultatif)',
+      paymentSection: 'Paiement, déplacement et contact',
+      iban: 'IBAN',
+      paymentDetails: 'Détails du paiement anticipé (banque, titulaire du compte)',
+      twintImage: 'Image du QR TWINT (facultatif ; PNG ou JPEG, max. 3 Mo)',
+      removeTwint: 'Supprimer le code TWINT',
+      confirmLocation: 'Confirmer le lieu',
+      selectLocation: 'Sélectionner un lieu correspondant',
+      publicTransport: 'Accès en transports publics',
+      parking: 'Accès en voiture et stationnement',
+      accommodation: 'Suggestions d’hébergement',
+      clubDataIntro: 'Le logo, l’adresse e-mail et le site web du club sélectionné sont chargés depuis le',
+      membersDirectory: 'répertoire des membres',
+      clubDataOutro: '. L’adresse e-mail est obligatoire et modifiable. Saisissez un site web ci-dessous pour remplacer celui du répertoire dans ce dossier.',
+      clubEmail: 'E-mail du club',
+      clubWebsite: 'Remplacer le site web du club (facultatif)',
+      clubWebsiteTitle: 'Saisissez une URL commençant par http:// ou https://',
+      tournamentContact: 'Contact du tournoi',
+      downloadPdf: 'Télécharger le PDF',
+      liveConfiguration: 'Configuration en direct',
+      summaryTournament: 'Tournoi',
+      summaryDate: 'Date',
+      summaryVenue: 'Lieu',
+      summaryRegistration: 'Inscription',
+      clubWebsiteSummary: 'Site web du club',
+      notSet: 'Non renseigné',
+      notSelected: 'Non sélectionné',
+      none: 'Aucun',
+      firstDaySaturdayError: 'Le premier jour doit être un samedi.',
+      selectTableError: 'Indiquez au moins une table.',
+      maxTablesError: 'Le nombre total de tables ne peut pas dépasser 999.',
+      locationSelected: 'Lieu sélectionné. Veuillez le vérifier dans le PDF.',
+      chooseLocation: 'Choisissez l’adresse exacte ; si aucune ne correspond, corrigez l’adresse.',
+      selectLocationError: 'Sélectionnez le lieu correspondant ci-dessus, puis téléchargez à nouveau le PDF.',
+      lookupConnectionError: 'La recherche du lieu n’a pas pu se connecter à swisstopo. Vérifiez votre connexion et réessayez.',
+      lookupHttpError: 'Échec de la recherche du lieu (HTTP {status}). Réessayez.',
+      lookupResponseError: 'La recherche du lieu a renvoyé une réponse invalide. Réessayez.',
+      addressChangedError: 'L’adresse du lieu a changé. Veuillez télécharger à nouveau le PDF.',
+      noAddressError: 'Aucune adresse de lieu trouvée. Vérifiez l’adresse et réessayez.',
+      clubsLoading: 'Chargement des clubs…',
+      lookingUpVenue: 'Recherche de l’adresse du lieu…',
+      clubDetailsLoading: 'Chargement des informations du club…',
+      clubDetailsError: 'Impossible de charger les informations du club sélectionné. Vérifiez votre connexion et réessayez.',
+      clubsError: 'Impossible de charger les clubs. Vérifiez votre connexion et réessayez.',
+      clubNotFound: 'Le club sélectionné ne figure pas dans la liste. Veuillez choisir un club.',
+      clubUnavailable: 'Chargement ou indisponible',
+      emailType: 'e-mail',
+      websiteType: 'site web',
+      badgeMissingNotice: 'Ce club ne possède pas d’image de logo valide.',
+      genericBadgeNotice: 'Ce club n’a pas de logo personnalisé ; l’image générique du membre sera utilisée.',
+      invalidDirectoryContact: 'Le répertoire contient une valeur {type} invalide ; veuillez mettre à jour le profil du club.',
+      imageFileError: 'Choisissez une image PNG ou JPEG de 3 Mo maximum.',
+      secondDayError: 'Le deuxième jour ne peut pas précéder le premier.',
+      includeDisciplineError: 'Incluez au moins une discipline.',
+      clubNotLoadedError: 'Les informations du club ne sont pas chargées. Attendez la recherche ou réessayez.',
+      selectedBadgeError: 'Le club sélectionné n’a pas de logo valide. Veuillez choisir un club avec un logo.',
+      pdfLibraryError: 'La bibliothèque PDF n’a pas pu être chargée. Vérifiez votre connexion et réessayez.',
+      generatingPdf: 'Génération du PDF…',
+      pdfDownloaded: 'PDF téléchargé. Veuillez le vérifier avant publication.',
+      contentTooLongError: 'Le contenu de « {title} » est trop long pour une page. Veuillez raccourcir les champs concernés.',
+      badgeLoadError: 'Impossible de charger le logo de {club}. Vérifiez votre connexion et réessayez.',
+      mapLoadError: 'Impossible de charger la carte du lieu depuis swisstopo. Réessayez.',
+      pdfGenerationError: 'Impossible de générer le PDF. Vérifiez le chargement des images et réessayez.'
+    },
+    it: {
+      pageTitle: 'Generatore del pacchetto informativo',
+      intro: 'Compila questo modulo per generare un pacchetto informativo uniforme per il torneo. Il PDF generato resta in inglese; iscrizione e note, incluso il codice di abbigliamento, sono disponibili in inglese, tedesco, francese e italiano.',
+      privacyNotice: 'Prima della pubblicazione, verifica formati, quote e regole precompilati rispetto ai regolamenti vigenti. I dati restano in questo browser, tranne l’indirizzo della sede che viene inviato a swisstopo per cercare una mappa automatica.',
+      tournamentSection: 'Torneo e sede',
+      tournamentName: 'Nome del torneo',
+      organisingClub: 'Club organizzatore',
+      selectClub: 'Seleziona un club',
+      retry: 'Ricarica l’elenco dei club',
+      itsfStatus: 'Stato ITSF',
+      noItsfTitle: 'Nessuno stato ITSF',
+      firstDay: 'Primo giorno (sabato)',
+      fixedProgram: 'Il torneo si svolge sabato e domenica. Giorno 1: Doppio | Misto | Senior. Giorno 2: Singolo | Junior | Senior.',
+      venueName: 'Nome della sede (facoltativo)',
+      venueAddress: 'Indirizzo della sede',
+      town: 'Località / cantone',
+      tables: 'Tavoli',
+      leonhartTableCount: 'Numero di tavoli Leonhart',
+      ullrichTableCount: 'Numero di tavoli Ullrich',
+      garlandoTableCount: 'Numero di tavoli Garlando',
+      selectedAutomatically: 'Selezionato automaticamente',
+      registrationUrl: 'Link di iscrizione (facoltativo)',
+      disciplinesSection: 'Discipline, programma e premi',
+      seedingNote: 'Includi la nota ITSF sulle teste di serie (una squadra testa di serie ogni otto; annunciate cinque giorni prima del torneo)',
+      scheduleNotes: 'Note aggiuntive su programma e quote (facoltativo)',
+      paymentSection: 'Pagamento, viaggio e contatto',
+      iban: 'IBAN',
+      paymentDetails: 'Dettagli del pagamento anticipato (banca, intestatario del conto)',
+      twintImage: 'Immagine QR TWINT (facoltativa; PNG o JPEG, max. 3 MB)',
+      removeTwint: 'Rimuovi codice TWINT',
+      confirmLocation: 'Conferma la sede',
+      selectLocation: 'Seleziona una sede corrispondente',
+      publicTransport: 'Indicazioni con i mezzi pubblici',
+      parking: 'Indicazioni stradali e parcheggio',
+      accommodation: 'Suggerimenti per l’alloggio',
+      clubDataIntro: 'Il logo, l’e-mail e il sito web del club selezionato vengono caricati dalla',
+      membersDirectory: 'directory dei membri',
+      clubDataOutro: '. L’e-mail è obbligatoria e modificabile. Inserisci un sito web qui sotto per sostituire quello della directory nel pacchetto.',
+      clubEmail: 'E-mail del club',
+      clubWebsite: 'Sostituisci il sito web del club (facoltativo)',
+      clubWebsiteTitle: 'Inserisci un URL che inizi con http:// o https://',
+      tournamentContact: 'Contatto del torneo',
+      downloadPdf: 'Scarica PDF',
+      liveConfiguration: 'Configurazione in tempo reale',
+      summaryTournament: 'Torneo',
+      summaryDate: 'Data',
+      summaryVenue: 'Sede',
+      summaryRegistration: 'Iscrizione',
+      clubWebsiteSummary: 'Sito web del club',
+      notSet: 'Non specificato',
+      notSelected: 'Non selezionato',
+      none: 'Nessuno',
+      firstDaySaturdayError: 'Il primo giorno deve essere un sabato.',
+      selectTableError: 'Inserisci almeno un tavolo.',
+      maxTablesError: 'Il numero totale di tavoli non può superare 999.',
+      locationSelected: 'Sede selezionata. Verificala nel PDF.',
+      chooseLocation: 'Scegli l’indirizzo esatto; se nessuno corrisponde, correggi l’indirizzo.',
+      selectLocationError: 'Seleziona la sede corrispondente qui sopra e scarica di nuovo il PDF.',
+      lookupConnectionError: 'Impossibile connettersi a swisstopo per cercare la sede. Controlla la connessione e riprova.',
+      lookupHttpError: 'Ricerca della sede non riuscita (HTTP {status}). Riprova.',
+      lookupResponseError: 'La ricerca della sede ha restituito una risposta non valida. Riprova.',
+      addressChangedError: 'L’indirizzo della sede è cambiato. Scarica di nuovo il PDF.',
+      noAddressError: 'Nessun indirizzo della sede trovato. Controlla l’indirizzo e riprova.',
+      clubsLoading: 'Caricamento dei club…',
+      lookingUpVenue: 'Ricerca dell’indirizzo della sede…',
+      clubDetailsLoading: 'Caricamento dei dettagli del club…',
+      clubDetailsError: 'Impossibile caricare i dettagli del club selezionato. Controlla la connessione e riprova.',
+      clubsError: 'Impossibile caricare i club. Controlla la connessione e riprova.',
+      clubNotFound: 'Il club selezionato non è disponibile nell’elenco. Seleziona un club.',
+      clubUnavailable: 'Caricamento o non disponibile',
+      emailType: 'e-mail',
+      websiteType: 'sito web',
+      badgeMissingNotice: 'Questo club non ha un’immagine del logo valida.',
+      genericBadgeNotice: 'Questo club non ha un logo personalizzato; verrà usata l’immagine generica del membro.',
+      invalidDirectoryContact: 'La directory contiene un valore {type} non valido; aggiorna il profilo del club.',
+      imageFileError: 'Scegli un’immagine PNG o JPEG non superiore a 3 MB.',
+      secondDayError: 'Il secondo giorno non può precedere il primo.',
+      includeDisciplineError: 'Includi almeno una disciplina.',
+      clubNotLoadedError: 'I dettagli del club non sono ancora caricati. Attendi la ricerca o riprova.',
+      selectedBadgeError: 'Il club selezionato non ha un logo valido. Seleziona un club con un logo.',
+      pdfLibraryError: 'Impossibile caricare la libreria PDF. Controlla la connessione e riprova.',
+      generatingPdf: 'Generazione del PDF…',
+      pdfDownloaded: 'PDF scaricato. Controllalo prima della pubblicazione.',
+      contentTooLongError: 'Il contenuto di “{title}” è troppo lungo per una pagina. Riduci i campi corrispondenti.',
+      badgeLoadError: 'Impossibile caricare il logo di {club}. Controlla la connessione e riprova.',
+      mapLoadError: 'Impossibile caricare la mappa della sede da swisstopo. Riprova.',
+      pdfGenerationError: 'Impossibile generare il PDF. Verifica che le immagini siano state caricate e riprova.'
+    }
+  };
   var defaults = [
     ['Mixed Doubles', 1, 'Anyone', ['4 rounds\nBest of 3', '2 or more wins', 'Single KO\nBest of 3; best of 5 from semifinals'], '08:45', '09:00', 'CHF 20', 'Yes', '600', '1st 200; 2nd 150; 3rd 100; 4th 50; 5th–8th 25'],
     ['Open Doubles', 1, 'Anyone', ['5 rounds\nBest of 3', '3 or more wins', 'Single KO\nBest of 5'], '09:30', '10:00', 'CHF 20', 'Yes', '1200', '1st 400; 2nd 300; 3rd 200; 4th 100; 5th–8th 50'],
@@ -57,6 +411,101 @@
   var mapMatchLabel = document.getElementById('mapMatchLabel');
   var mapStatus = document.getElementById('mapStatus');
   var tableCounts = Array.prototype.slice.call(form.querySelectorAll('[data-table-count]'));
+  var clubStatusKey = 'clubsLoading';
+  var clubStatusNotices = null;
+  var mapStatusKey = '';
+  var formMessageKey = '';
+  var formMessageParams = {};
+
+  function formT(key, params) {
+    var language = typeof currentLang === 'string' ? currentLang : 'en';
+    var dictionary = formTranslations[language] || formTranslations.en;
+    var text = dictionary[key] || formTranslations.en[key] || key;
+    Object.keys(params || {}).forEach(function (name) {
+      var safeName = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      text = text.replace(new RegExp('\\{' + safeName + '\\}', 'g'), String(params[name]));
+    });
+    return text;
+  }
+
+  function syncFormTranslations() {
+    document.querySelectorAll('[data-form-i18n]').forEach(function (node) {
+      var translated = formT(node.getAttribute('data-form-i18n'));
+      if (node.tagName === 'LABEL') {
+        var textNode = Array.prototype.find.call(node.childNodes, function (child) {
+          return child.nodeType === Node.TEXT_NODE && child.nodeValue.trim();
+        });
+        if (textNode) textNode.nodeValue = translated + (/\s$/.test(textNode.nodeValue) ? ' ' : '');
+      } else {
+        node.textContent = translated;
+      }
+    });
+    document.querySelectorAll('[data-form-placeholder]').forEach(function (node) {
+      node.placeholder = formT(node.getAttribute('data-form-placeholder'));
+    });
+    document.querySelectorAll('[data-form-title]').forEach(function (node) {
+      node.title = formT(node.getAttribute('data-form-title'));
+    });
+    document.querySelectorAll('[data-form-aria-label]').forEach(function (node) {
+      node.setAttribute('aria-label', formT(node.getAttribute('data-form-aria-label')));
+    });
+    document.querySelectorAll('[data-form-option]').forEach(function (node) {
+      node.textContent = formT(node.getAttribute('data-form-option'));
+    });
+    ['paymentImage', 'mapImage'].forEach(function (name) {
+      var input = form.elements[name];
+      var file = input.files[0];
+      input.setCustomValidity(file && (['image/png', 'image/jpeg'].indexOf(file.type) === -1 || file.size > 3 * 1024 * 1024)
+        ? formT('imageFileError')
+        : '');
+    });
+    clubStatus.textContent = clubStatusNotices
+      ? clubStatusNotices.map(function (notice) { return formT(notice.key, notice.params); }).join(' ')
+      : clubStatusKey ? formT(clubStatusKey) : '';
+    mapStatus.textContent = mapStatusKey ? formT(mapStatusKey) : '';
+    if (formMessageKey) message.textContent = formT(formMessageKey, formMessageParams);
+  }
+
+  function setClubStatus(key) {
+    clubStatusKey = key || '';
+    clubStatusNotices = null;
+    clubStatus.textContent = key ? formT(key) : '';
+  }
+
+  function setClubNotices(notices) {
+    clubStatusKey = '';
+    clubStatusNotices = notices;
+    clubStatus.textContent = notices.map(function (notice) {
+      return formT(notice.key, notice.params);
+    }).join(' ');
+  }
+
+  function setMapStatus(key) {
+    mapStatusKey = key || '';
+    mapStatus.textContent = key ? formT(key) : '';
+  }
+
+  function setFormMessage(key, params) {
+    formMessageKey = key || '';
+    formMessageParams = params || {};
+    message.textContent = key ? formT(key, formMessageParams) : '';
+  }
+
+  function formError(key, params) {
+    var error = new Error(formT(key, params));
+    error.formMessageKey = key;
+    error.formMessageParams = params || {};
+    return error;
+  }
+
+  document.addEventListener('langChanged', function () {
+    syncFormTranslations();
+    validateFirstDay();
+    updateTableCounts();
+    if (selectedClubReady && clubSelect.value) updateClubStatus();
+    updateLiveConfiguration();
+  });
+  syncFormTranslations();
 
   form.elements.prize.value = String(formSettings.prize);
   form.elements.opening1.value = formSettings.hallOpening;
@@ -67,21 +516,23 @@
   function validateFirstDay() {
     var value = form.elements.date1.value;
     var isSaturday = value && new Date(value + 'T12:00:00Z').getUTCDay() === 6;
-    form.elements.date1.setCustomValidity(value && !isSaturday ? 'The first day must be a Saturday.' : '');
+    form.elements.date1.setCustomValidity(value && !isSaturday ? formT('firstDaySaturdayError') : '');
   }
 
   function clearMapMatches() {
     mapMatches = [];
     mapQuery = '';
-    form.elements.mapMatch.replaceChildren(new Option('Select a matching location', ''));
+    var option = new Option(formT('selectLocation'), '');
+    option.dataset.formOption = 'selectLocation';
+    form.elements.mapMatch.replaceChildren(option);
     mapMatchLabel.hidden = true;
-    mapStatus.textContent = '';
+    setMapStatus('');
   }
   ['venue', 'address'].forEach(function (name) {
     form.elements[name].addEventListener('input', clearMapMatches);
   });
   form.elements.mapMatch.addEventListener('change', function () {
-    mapStatus.textContent = form.elements.mapMatch.value ? 'Location selected. Please verify it in the PDF.' : '';
+    setMapStatus(form.elements.mapMatch.value ? 'locationSelected' : '');
   });
 
   function prepareVenueMap() {
@@ -89,7 +540,7 @@
     var query = get('address');
     if (mapQuery === query && mapMatches.length) {
       if (!form.elements.mapMatch.value) {
-        return Promise.reject(new Error('Select the matching venue location above, then download the PDF again.'));
+        return Promise.reject(formError('selectLocationError'));
       }
       var selected = mapMatches[Number(form.elements.mapMatch.value) - 1];
       var lat = selected.lat;
@@ -104,19 +555,19 @@
       });
       return Promise.resolve({ url: 'https://wms.geo.admin.ch/?' + params.toString(), label: selected.label });
     }
-    message.textContent = 'Looking up the venue address…';
+    setFormMessage('lookingUpVenue');
     var search = new URLSearchParams({ searchText: query, type: 'locations', origins: 'address', sr: '4326', limit: '10' });
     return fetch('https://api3.geo.admin.ch/rest/services/api/SearchServer?' + search.toString())
       .catch(function () {
-        throw new Error('Venue lookup could not connect to swisstopo. Check your connection and try again.');
+        throw formError('lookupConnectionError');
       })
       .then(function (response) {
-        if (!response.ok) throw new Error('Venue lookup failed (HTTP ' + response.status + '). Try again.');
+        if (!response.ok) throw formError('lookupHttpError', { status: response.status });
         return response.json();
       })
       .then(function (data) {
-        if (!data || !Array.isArray(data.results)) throw new Error('Venue lookup returned an invalid response. Try again.');
-        if (get('address') !== query) throw new Error('The venue address changed. Please download the PDF again.');
+        if (!data || !Array.isArray(data.results)) throw formError('lookupResponseError');
+        if (get('address') !== query) throw formError('addressChangedError');
         mapMatches = data.results.filter(function (result) {
           return result && result.attrs && Number.isFinite(result.attrs.lat) && Number.isFinite(result.attrs.lon) && typeof result.attrs.label === 'string';
         }).map(function (result) {
@@ -124,15 +575,17 @@
           return { lat: result.attrs.lat, lon: result.attrs.lon, label: label };
         });
         mapQuery = query;
-        if (!mapMatches.length) throw new Error('No venue address was found. Check the address and try again.');
-        form.elements.mapMatch.replaceChildren(new Option('Select a matching location', ''));
+        if (!mapMatches.length) throw formError('noAddressError');
+        var option = new Option(formT('selectLocation'), '');
+        option.dataset.formOption = 'selectLocation';
+        form.elements.mapMatch.replaceChildren(option);
         mapMatches.forEach(function (match, index) {
           form.elements.mapMatch.add(new Option(match.label, String(index + 1)));
         });
         mapMatchLabel.hidden = false;
-        mapStatus.textContent = 'Choose the exact address; if none matches, correct the address.';
+        setMapStatus('chooseLocation');
         form.elements.mapMatch.focus();
-        throw new Error('Select the matching venue location above, then download the PDF again.');
+        throw formError('selectLocationError');
       });
   }
 
@@ -181,17 +634,20 @@
     var club = clubs.find(function (member) { return member.name === clubSelect.value; });
     var image = clubImageUrl(club);
     if (!club) {
-      clubStatus.textContent = '';
+      setClubStatus('');
       return;
     }
     var notices = [];
-    if (!image) notices.push('This club has no valid badge image.');
-    else if (image === 'organization.svg') notices.push('This club has no custom badge; the generic member image will be used.');
+    if (!image) notices.push({ key: 'badgeMissingNotice' });
+    else if (image === 'organization.svg') notices.push({ key: 'genericBadgeNotice' });
     ['email', 'website'].forEach(function (type) {
       var invalid = clubContactValues(club, type).length - validClubContacts(club, type).length;
-      if (invalid) notices.push('The directory has an invalid ' + type + '; please update the club profile.');
+      if (invalid) notices.push({
+        key: 'invalidDirectoryContact',
+        params: { type: formT(type === 'email' ? 'emailType' : 'websiteType') }
+      });
     });
-    clubStatus.textContent = notices.join(' ');
+    setClubNotices(notices);
   }
 
   function fetchClubs() {
@@ -221,10 +677,10 @@
     updateLiveConfiguration();
     retryClubs.hidden = true;
     if (!name) {
-      clubStatus.textContent = '';
+      setClubStatus('');
       return;
     }
-    clubStatus.textContent = 'Loading club details…';
+    setClubStatus('clubDetailsLoading');
     fetchClubs().then(function (members) {
       if (sequence !== clubLookupSequence) return;
       var club = members.find(function (member) { return member.name === name; });
@@ -239,23 +695,25 @@
     }).catch(function (error) {
       if (sequence !== clubLookupSequence) return;
       console.error('Failed to load selected club details', error);
-      clubStatus.textContent = 'Could not load the selected club details. Check your connection and try again.';
+      setClubStatus('clubDetailsError');
       retryClubs.hidden = false;
       updateLiveConfiguration();
     });
   }
   function loadClubs() {
-    clubStatus.textContent = 'Loading clubs…';
+    setClubStatus('clubsLoading');
     retryClubs.hidden = true;
     fetchClubs()
       .then(function (members) {
         clubs = members;
-        clubSelect.replaceChildren(new Option('Select a club', ''));
+        var option = new Option(formT('selectClub'), '');
+        option.dataset.formOption = 'selectClub';
+        clubSelect.replaceChildren(option);
         clubs.forEach(function (club) { clubSelect.add(new Option(club.name, club.name)); });
         if (exampleClubPending && !clubSelect.value) {
           clubSelect.value = 'TFC Luzern';
           if (!clubSelect.value) {
-            clubStatus.textContent = 'TFC Luzern is not available in the club list. Please select a club.';
+            setClubStatus('clubNotFound');
             exampleClubPending = false;
             return;
           }
@@ -267,7 +725,7 @@
       })
       .catch(function (error) {
         console.error('Failed to load organising clubs', error);
-        clubStatus.textContent = 'Could not load clubs. Check your connection and try again.';
+        setClubStatus('clubsError');
         retryClubs.hidden = false;
       });
   }
@@ -275,7 +733,7 @@
     exampleClubPending = false;
     form.elements.clubEmail.value = '';
     form.elements.clubWebsite.value = '';
-    message.textContent = '';
+    setFormMessage('');
     refreshSelectedClub();
   });
   retryClubs.addEventListener('click', function () {
@@ -297,7 +755,7 @@
       var file = input.files[0];
       if (!file) return;
       if (['image/png', 'image/jpeg'].indexOf(file.type) === -1 || file.size > 3 * 1024 * 1024) {
-        input.setCustomValidity('Choose a PNG or JPEG image no larger than 3 MB.');
+        input.setCustomValidity(formT('imageFileError'));
         input.reportValidity();
         return;
       }
@@ -413,8 +871,8 @@
     tableCounts[0].setCustomValidity('');
     var valid = tableCounts.every(function (input) { return input.validity.valid; });
     var total = tableCounts.reduce(function (sum, input) { return sum + Number(input.value); }, 0);
-    if (valid && total === 0) tableCounts[0].setCustomValidity('Enter at least one table.');
-    else if (valid && total > 999) tableCounts[0].setCustomValidity('The total number of tables must not exceed 999.');
+    if (valid && total === 0) tableCounts[0].setCustomValidity(formT('selectTableError'));
+    else if (valid && total > 999) tableCounts[0].setCustomValidity(formT('maxTablesError'));
     valid = valid && tableCounts[0].validity.valid;
     var selectedTypes = tableCounts.filter(function (input) { return Number(input.value) > 0; });
     var selectedType = valid ? (selectedTypes.length > 1 ? 'multitable' : selectedTypes[0].dataset.tableCount) : '';
@@ -475,7 +933,7 @@
       if (clubs.length) {
         clubSelect.value = 'TFC Luzern';
         exampleClubPending = false;
-        if (!clubSelect.value) clubStatus.textContent = 'TFC Luzern is not available in the club list. Please select a club.';
+        if (!clubSelect.value) setClubStatus('clubNotFound');
         else refreshSelectedClub();
       }
     }
@@ -504,21 +962,26 @@
     var venue = [get('venue'), get('address'), get('town')].filter(Boolean).join(', ');
     var club = selectedClubReady ? clubs.find(function (member) { return member.name === clubSelect.value; }) : null;
     function liveClubContact(type) {
-      if (!club) return clubSelect.value ? 'Loading or unavailable' : 'Not set';
+      if (!club) return clubSelect.value ? formT('clubUnavailable') : formT('notSet');
       var contacts = effectiveClubContacts(club, type);
-      return contacts.length ? contacts.join('\n') : 'Not set';
+      return contacts.length ? contacts.join('\n') : formT('notSet');
+    }
+    var locale = { en: 'en-GB', de: 'de-CH', fr: 'fr-CH', it: 'it-CH' }[currentLang] || 'en-GB';
+    function summaryDate(value) {
+      return new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric' })
+        .format(new Date(value + 'T12:00:00Z'));
     }
     var values = {
-      liveTournament: get('name') || 'Not set',
-      liveStatus: !status ? 'Not selected' : status.value === 'none' ? 'None' : 'ITSF ' + status.value,
-      liveDate: date1 && date2 ? coverDate(date1) + ' – ' + coverDate(date2) : 'Not set',
-      liveVenue: venue || 'Not set',
-      liveTables: get('tables') ? tableBreakdown() : 'Not set',
+      liveTournament: get('name') || formT('notSet'),
+      liveStatus: !status ? formT('notSelected') : status.value === 'none' ? formT('none') : 'ITSF ' + status.value,
+      liveDate: date1 && date2 ? summaryDate(date1) + ' – ' + summaryDate(date2) : formT('notSet'),
+      liveVenue: venue || formT('notSet'),
+      liveTables: get('tables') ? tableBreakdown() : formT('notSet'),
       liveRegistration: get('registration'),
-      liveClub: get('club') || 'Not selected',
+      liveClub: get('club') || formT('notSelected'),
       liveEmail: liveClubContact('email'),
       liveWebsite: liveClubContact('website'),
-      liveContact: get('contact') || 'Not set'
+      liveContact: get('contact') || formT('notSet')
     };
     Object.keys(values).forEach(function (id) {
       document.getElementById(id).textContent = values[id];
@@ -1000,36 +1463,36 @@
 
   form.addEventListener('submit', function (event) {
     event.preventDefault();
-    message.textContent = '';
+    setFormMessage('');
     if (get('date2') < get('date1')) {
-      message.textContent = 'The second day must not be before the first day.';
+      setFormMessage('secondDayError');
       return;
     }
     validateFirstDay();
     if (form.elements.date1.validationMessage) {
-      message.textContent = form.elements.date1.validationMessage;
+      setFormMessage('firstDaySaturdayError');
       form.elements.date1.reportValidity();
       return;
     }
     if (!eventsNode.querySelector('input[type="checkbox"]:checked')) {
-      message.textContent = 'Include at least one discipline.';
+      setFormMessage('includeDisciplineError');
       return;
     }
     var club = clubs.find(function (member) { return member.name === get('club'); });
     if (!selectedClubReady) {
-      message.textContent = 'Club details are not loaded. Wait for the lookup or retry it.';
+      setFormMessage('clubNotLoadedError');
       return;
     }
     if (!clubImageUrl(club)) {
-      message.textContent = 'The selected club has no valid badge image. Please select a club with a badge.';
+      setFormMessage('selectedBadgeError');
       return;
     }
     if (typeof window.html2pdf !== 'function') {
-      message.textContent = 'The PDF library could not be loaded. Check your connection and try again.';
+      setFormMessage('pdfLibraryError');
       return;
     }
     button.disabled = true;
-    message.textContent = 'Generating PDF…';
+    setFormMessage('generatingPdf');
     Promise.resolve().then(prepareVenueMap).then(function (venueMap) {
       root.replaceChildren(render(venueMap));
       var coverImage = new Image();
@@ -1038,10 +1501,10 @@
       return Promise.all(pdfImages.map(function (image) {
         return image.decode().catch(function (error) {
           if (image.classList.contains('pdf-club-badge') || image.classList.contains('pdf-contact-logo')) {
-            throw new Error('Could not load the badge for ' + get('club') + '. Check your connection and try again.');
+            throw formError('badgeLoadError', { club: get('club') });
           }
           if (image.classList.contains('pdf-map-automatic')) {
-            throw new Error('Could not load the venue map from swisstopo. Try again.');
+            throw formError('mapLoadError');
           }
           throw error;
         });
@@ -1063,17 +1526,16 @@
       });
       if (tooLong) {
         var title = tooLong.querySelector('h1, h2');
-        throw new Error('The content on "' + (title ? title.textContent : 'the cover') + '" is too long for one page. Please shorten the corresponding entries.');
+        throw formError('contentTooLongError', { title: title ? title.textContent : 'the cover' });
       }
       var filename = 'info-package-' + get('name').replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '').toLowerCase() + '.pdf';
       return exportPdf(Array.prototype.slice.call(root.querySelectorAll('.pdf-page')), filename);
     }).then(function () {
-      message.textContent = 'PDF downloaded. Please review it before publishing.';
+      setFormMessage('pdfDownloaded');
     }).catch(function (error) {
       console.error('PDF generation failed', error);
-      message.textContent = error.message && (error.message.indexOf('The content on "') === 0 || error.message.indexOf('Could not load the badge for ') === 0 || error.message.indexOf('Could not load the venue map') === 0 || error.message.indexOf('Venue lookup') === 0 || error.message.indexOf('No venue address') === 0 || error.message.indexOf('Select the matching venue') === 0 || error.message.indexOf('The venue address changed') === 0)
-        ? error.message
-        : 'Could not generate the PDF. Check that the images loaded and try again.';
+      if (error && error.formMessageKey) setFormMessage(error.formMessageKey, error.formMessageParams);
+      else setFormMessage('pdfGenerationError');
     }).then(function () {
       root.replaceChildren();
       button.disabled = false;
