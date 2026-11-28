@@ -65,7 +65,7 @@ function renderFinalsContent(markdown, targetId) {
   if (!$logo.length) throw new Error('Finals logo card is missing');
 
   if (parsed.h1) {
-    parts.push('<h1 class="finals-main-title">' + escapeHtml(parsed.h1) + '</h1>');
+    parts.push('<h1 class="page-title">' + escapeHtml(parsed.h1) + '</h1>');
   }
 
   parts.push(

@@ -58,7 +58,7 @@ function renderCompetitionContent(markdown, targetId) {
     var introMarkdown = group.introLines.join('\n').trim();
     var introHtml = introMarkdown ? marked.parse(introMarkdown) : '';
 
-    parts.push('<h1 class="finals-main-title">' + escapeHtml(group.title) + '</h1>');
+    parts.push('<h1 class="page-title">' + escapeHtml(group.title) + '</h1>');
 
     if (!group.cards.length) {
       var groupEditions = splitCompetitionEditions(introMarkdown);

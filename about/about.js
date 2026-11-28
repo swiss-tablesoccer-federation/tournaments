@@ -21,6 +21,9 @@ function loadMarkdown(baseName, targetId) {
     })
     .then(function (res) { return res.text(); })
     .then(function (text) {
+      if (baseName === 'about') {
+        text = text.replace(/^#[^\r\n]*(?:\r?\n)?/, '');
+      }
       $target.html(marked.parse(text));
     })
     .catch(function () {

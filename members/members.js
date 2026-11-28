@@ -1,4 +1,4 @@
-var MEMBERS_API = 'https://api.swisstablesoccer.ch/members';
+var MEMBERS_API = window.STF_MEMBERS_API || 'https://api.swisstablesoccer.ch/members';
 var DEFAULT_MEMBER_IMAGE = 'https://app.tablesoccer.org/icon/organization.svg';
 
 function loadMarkdown(baseName, targetId) {
