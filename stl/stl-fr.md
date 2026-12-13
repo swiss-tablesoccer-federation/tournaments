@@ -5,7 +5,7 @@
   <h4>2027</h4>
   <div class="stc-actions">
     <a href="https://app.tablesoccer.org/p/ZY4XA6">Coral</a>
-    <button type="button" disabled>Annonce</button>
+    <a href="https://s3.tablesoccer.org/tournament/STF/ZY4XA6/info_package_fr.pdf">Annonce</a>
     <a href="/documents/?doc=reglement-swiss-tablesoccer-league-fr.md">Règlement</a>
   </div>
 </div>
