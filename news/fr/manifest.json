@@ -1,7 +1,25 @@
 {
   "crawledPages": 17,
-  "postCount": 105,
+  "postCount": 110,
   "posts": [
+    {
+      "title": "Swiss Tablesoccer League 2027",
+      "date": "13 déc.",
+      "author": "Rédigé par Lukas Bärtsch",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-league-2027",
+      "file": "2026-12-13-63184550.md",
+      "images": 0,
+      "order": 0
+    },
+    {
+      "title": "Swiss Tablesoccer Finals 2026 : sept titres suisses à Wimmis",
+      "date": "8 déc.",
+      "author": "Rédigé par Beatrice Berner",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-finals-2026-sieben-schweizermeistertitel-in-wimmis",
+      "file": "2026-12-08-bd04e655.md",
+      "images": 0,
+      "order": 0
+    },
     {
       "title": "Changements au sein des équipes nationales",
       "date": "24 nov.",
@@ -26,6 +44,24 @@
       "author": "Rédigé par Hannes Wallimann",
       "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-cup-2027-anmeldung",
       "file": "2026-11-18-1906750d.md",
+      "images": 0,
+      "order": 0
+    },
+    {
+      "title": "Sondage communautaire STF 2026 : votre avis, notre avenir commun",
+      "date": "8 nov.",
+      "author": "Rédigé par Beatrice Berner",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/stf-community-umfrage-2026-eure-meinung-unsere-gemeinsame-zukunft",
+      "file": "2026-11-08-a33c2d3f.md",
+      "images": 0,
+      "order": 0
+    },
+    {
+      "title": "Swiss Tablesoccer Finals 2026 : ensemble à Wimmis pour le sommet de la saison",
+      "date": "27 oct.",
+      "author": "Rédigé par Beatrice Berner",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-finals-2026-gemeinsam-zum-saisonhhepunkt-in-wimmis",
+      "file": "2026-10-27-3864af1b.md",
       "images": 0,
       "order": 0
     },
@@ -57,10 +93,19 @@
       "order": 0
     },
     {
+      "title": "De 15-20 à la finale : les Suisses renversent l'Allemagne",
+      "date": "22 sept.",
+      "author": "Rédigé par Informatik Swisstablesoccer",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/aus-1520-wird-ein-finaleinzug-schweizer-mnner-drehen-den-halbfinal-gegen-deutschland",
+      "file": "2026-09-22-408cbf75.md",
+      "images": 0,
+      "order": 0
+    },
+    {
       "title": "Swiss Tablesoccer League 2027",
       "date": "14 sept.",
       "author": "Rédigé par Lukas Bärtsch",
-      "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-league-2027",
+      "sourceUrl": "https://www.swisstablesoccer.ch/home/swiss-tablesoccer-league-2027-nyy2e",
       "file": "2026-09-14-8d4e2a61.md",
       "images": 0,
       "order": 0
