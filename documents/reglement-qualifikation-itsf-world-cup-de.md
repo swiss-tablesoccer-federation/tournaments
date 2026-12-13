@@ -40,7 +40,7 @@
 
 ## 1. Einleitung
 
-Das vorliegende Dokument soll festhalten, wie sich Spieler für WORLD CUP der International Table Soccer Federation (ITSF) qualifizieren können und wie der Prozess erfolgt.
+Das vorliegende Dokument beschreibt, wie sich Personen für den WORLD CUP der International Table Soccer Federation (ITSF) qualifizieren können und wie der Qualifikationsprozess abläuft.
 
 Das Dokument ist in deutscher Sprache verfasst. Die deutsche Fassung gilt als Original in Wort und Schrift. Versionen in anderen Sprachen sind mittels elektronischer Übersetzung erstellt.
 
@@ -109,17 +109,17 @@ Und zwar gemäss nachfolgenden Bestimmungen (Beispiel bei 3 SM zwischen zwei ITS
 
 ### 6.1 Classic Doppel
 
-Sollten die entsprechenden Bewerbe an Schweizer Meisterschaften ausgespielt werden, qualifizieren sich Spieler und Teams anhand der Bestimmungen zur Qualifikation gemäss Ziffern 4 und 5.
+Sollten die entsprechenden Bewerbe an Schweizer Meisterschaften ausgespielt werden, qualifizieren sich Personen und Teams anhand der Bestimmungen zur Qualifikation gemäss Ziffern 4 und 5.
 
 **ITSF-Weg:**
 
-- Die über den ITSF-Weg im Classic Doppel qualifizierten Spieler müssen in derselben Formation auch am ITSF WORLD CUP antreten.
-- Über den ITSF-Weg im Classic Doppel qualifizierte Spieler, welche für den entsprechenden Bewerb nicht in dieser Formation am ITSF WORLD CUP antreten, können auch dann nicht antreten, wenn sie sich (zusätzlich) über den STF-Weg (mit einem anderen Partner) qualifiziert haben. Einzige Ausnahme ist, sofern ein Spieler des Teams, welches sich via ITSF qualifiziert hat, an der ITSF WORLD CUP gänzlich verhindert sein sollte (also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen kann), hat der verbleibende Spieler die Möglichkeit, sich mit einem anderen Partner über den STF-Weg zu qualifizieren.
-- Ist ein Spieler des Teams, welches sich über den ITSF-Weg qualifiziert hat, an der ITSF WORLD CUP gänzlich verhindert (kann also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen), hat der verbleibende Spieler die Möglichkeit, sich mit einem anderen Partner über den STF-Weg zu qualifizieren.
+- Die über den ITSF-Weg im Classic Doppel qualifizierten Personen müssen in derselben Formation auch am ITSF WORLD CUP antreten.
+- Über den ITSF-Weg im Classic Doppel qualifizierte Personen, welche für den entsprechenden Bewerb nicht in dieser Formation am ITSF WORLD CUP antreten, können auch dann nicht antreten, wenn sie sich (zusätzlich) über den STF-Weg (mit einer anderen Person als Partner*in) qualifiziert haben. Einzige Ausnahme ist, wenn eine Person des Teams, welches sich via ITSF qualifiziert hat, an der ITSF WORLD CUP gänzlich verhindert sein sollte (also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen kann): Die verbleibende Person hat dann die Möglichkeit, sich mit einer anderen Person als Partner*in über den STF-Weg zu qualifizieren.
+- Ist eine Person des Teams, welches sich über den ITSF-Weg qualifiziert hat, an der ITSF WORLD CUP gänzlich verhindert (kann also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen), hat die verbleibende Person die Möglichkeit, sich mit einer anderen Person als Partner*in über den STF-Weg zu qualifizieren.
 
 **STF-Weg:**
 
-- Die Qualifikation über den STF-Weg erfolgt anhand der Ergebnisse an den SM der Disziplinen Damen Doppel und Herren Doppel. Je nach Anzahl Wildcards qualifizieren sich Spieler gemäss nachfolgender Tabelle:
+- Die Qualifikation über den STF-Weg erfolgt anhand der Ergebnisse an den SM in den Disziplinen Damen-Doppel und Herren-Doppel. Je nach Anzahl der Wildcards qualifizieren sich die bestplatzierten Teams gemäss nachfolgender Tabelle:
 
 | | 2 WC | 3 WC | 4 WC | 5 WC | 6 WC | 7 WC usw. |
 |---|---|---|---|---|---|---|
@@ -132,9 +132,9 @@ Sollten die entsprechenden Bewerbe an Schweizer Meisterschaften ausgespielt werd
 - Jene Teams, welche sich auf dem STF-Weg qualifiziert haben, haben die Wahl, ob sie in derselben Formation auch die Disziplin Classic Doppel bestreiten.
 - Ein Team muss sich bei der Anmeldung zur Schweizer Meisterschaft entscheiden, ob bei einer Rangierung bei der anstehenden SM, welche für eine Qualifikation an die ITSF WORLD CUP reichen würde, dieser Startplatz auch wahrgenommen wird.
 - Entscheidet sich ein Team bei der Anmeldung zur SM, den Startplatz wahrzunehmen, verfällt ein an einer früheren SM erzielter Startplatz desselben Bewerbs (es gibt kein Wahlrecht/Partnerwahl).
-- Falls sich der Doppel-Partner über den ITSF-Weg mit einem anderen Spieler qualifiziert, kann sich der verbleibende Spieler mit einem anderen Partner via ITSF-Weg oder STF-Weg, an einer anderen SM, qualifizieren.
-- Entscheidet sich ein Team bei der Anmeldung zur SM, den Startplatz wahrzunehmen, verfällt ein an einer früheren SM erzielter Startplatz desselben Bewerbs (es gibt kein Wahlrecht/Partnerwahl). Einzige Ausnahme ist, sofern ein Spieler des Teams, welches sich via STF-Weg qualifiziert hat, am ITSF WORLD CUP gänzlich verhindert sein sollte (also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen kann), hat der verbleibende Spieler die Möglichkeit, sich mit einem anderen Partner via STF-Weg zu qualifizieren.
-- Die Teams müssen sich bis zur Deadline gem. Ziffer 7 entscheiden. Verzichten entsprechende Teams auf die Teilnahme an der Disziplin Classic Doppel oder sind noch weitere Startplätze zu vergeben, werden die Teilnehmer gemäss Ziffer 8 definiert.
+- Falls sich der Doppelpartner über den ITSF-Weg mit einer anderen Person qualifiziert, kann sich die verbleibende Person mit einer anderen Person als Partner*in bei einer anderen SM über den ITSF-Weg oder den STF-Weg qualifizieren.
+- Entscheidet sich ein Team bei der Anmeldung zur SM, den Startplatz wahrzunehmen, verfällt ein an einer früheren SM erzielter Startplatz desselben Bewerbs (es gibt kein Wahlrecht/Partnerwahl). Einzige Ausnahme ist, wenn eine Person des Teams, welches sich via STF-Weg qualifiziert hat, am ITSF WORLD CUP gänzlich verhindert sein sollte (also auch keinerlei andere Bewerbe inkl. Nationalmannschaft spielen kann): Die verbleibende Person hat dann die Möglichkeit, sich mit einer anderen Person als Partner*in über den STF-Weg zu qualifizieren.
+- Die Teams müssen sich bis zur Deadline gem. Ziffer 7 entscheiden. Verzichten entsprechende Teams auf die Teilnahme an der Disziplin Classic Doppel oder sind noch weitere Startplätze zu vergeben, werden die Teilnehmenden gemäss Ziffer 8 definiert.
 
 ### 6.2 Junioren Doppel / Senioren Doppel / Behindertenbewerbe und weitere im Reglement nicht erwähnte Disziplinen
 

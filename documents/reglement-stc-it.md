@@ -36,7 +36,7 @@
   - [3. Scelta del tavolo](#3-scelta-del-tavolo)
   - [4. Sede della partita](#4-sede-della-partita)
   - [5. Determinazione della squadra di casa](#5-determinazione-della-squadra-di-casa)
-  - [6. Arbitro](#6-arbitro)
+  - [6. Arbitraggio](#6-arbitraggio)
 
 ---
 
@@ -48,7 +48,7 @@
 
 **1.2** Ogni club può iscrivere una sola squadra.
 
-**1.3** I giocatori possono rappresentare un solo club all'anno. Non è consentito partecipare con club diversi sia nella Coppa che nella Swiss Tablesoccer League.
+**1.3** Ogni persona può rappresentare un solo club all'anno. Non è consentito partecipare con club diversi sia nella Coppa che nella Swiss Tablesoccer League.
 
 ### 2. Obblighi finanziari
 
@@ -86,7 +86,7 @@
 
 **1.4** È consigliata la modalità di gioco della [Swiss Tablesoccer League](/documents/?doc=reglement-swiss-tablesoccer-league-it.md). Tuttavia, con accordo reciproco, è possibile modificarla (es. formato Best-of-3).
 
-**1.5** Al termine della partita, è obbligatorio segnalare la squadra vincente e i giocatori utilizzati.
+**1.5** Al termine della partita, è obbligatorio comunicare la squadra vincente e le persone che hanno giocato.
 
 **1.6** Se una partita non si disputa, entrambi i club vengono eliminati.
 
@@ -94,9 +94,9 @@
 
 ### 2. Iscrizione della squadra
 
-**2.1** Ogni squadra deve iscrivere almeno 6 giocatori per la Coppa. Il club è responsabile della corretta registrazione sulla homepage della STF.
+**2.1** Ogni squadra deve iscrivere almeno 6 persone per la Coppa. Il club è responsabile della corretta registrazione sulla homepage della STF.
 
-**2.2** In casi giustificati, è possibile aggiungere giocatori dopo la scadenza delle iscrizioni, previa approvazione del comitato organizzatore.
+**2.2** In casi giustificati, è possibile iscrivere altre persone dopo la scadenza delle iscrizioni, previa approvazione del comitato organizzatore.
 
 ### 3. Scelta del tavolo
 
@@ -112,6 +112,6 @@
 
 **5.1** È considerata squadra di casa quella peggio classificata nella scorsa edizione della Swiss Tablesoccer League.
 
-### 6. Arbitro
+### 6. Arbitraggio
 
-**6.1** La STF non fornisce arbitri. Le squadre possono accordarsi bilateralmente per l'eventuale presenza di un arbitro.
+**6.1** La STF non fornisce il servizio arbitrale. Le squadre possono accordarsi bilateralmente sull'eventuale arbitraggio.

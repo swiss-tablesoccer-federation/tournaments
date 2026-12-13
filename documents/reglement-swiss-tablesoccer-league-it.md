@@ -39,7 +39,7 @@
   - [1. Tavoli e palline](#1-tavoli-e-palline)
   - [2. Iscrizione delle squadre](#2-iscrizione-delle-squadre)
   - [3. Mancata presentazione di una squadra](#3-mancata-presentazione-di-una-squadra)
-  - [4. Permesso di gioco e tesserino del giocatore](#4-permesso-di-gioco-e-tesserino-del-giocatore)
+  - [4. Diritto di partecipazione e licenza](#4-diritto-di-partecipazione-e-licenza)
   - [5. Suddivisione e nomi delle leghe](#5-suddivisione-e-nomi-delle-leghe)
   - [6. Modalità](#6-modalita)
     - [6.1 Modalità lega aperta](#61-modalita-lega-aperta)
@@ -65,7 +65,7 @@
 
 2.3 Le donne devono decidere se partecipare alla Tablesoccer League aperta o alla Tablesoccer League femminile.
 
-2.4 I giocatori possono giocare per un solo club nell'arco di un anno. Ciò significa che i giocatori non possono partecipare alla Swiss Tablesoccer Cup e alla Swiss Tablesoccer League per club diversi.
+2.4 Ogni persona può giocare per un solo club nell'arco di un anno. La stessa persona non può quindi partecipare alla Swiss Tablesoccer Cup e alla Swiss Tablesoccer League per club diversi.
 
 ## 3. Obblighi finanziari
 
@@ -87,9 +87,9 @@
 
 ## 6. Abbigliamento
 
-6.1 Tutti i giocatori e le giocatrici devono indossare un abbigliamento superiore uniforme. L'abbigliamento ammesso comprende giacche e pantaloni da training, maglie, T-shirt sportive, polo, pantaloncini sportivi e scarpe sportive. Sono inoltre ammessi cappellini, visiere, fasce assorbenti e fazzoletti sportivi per la testa.
+6.1 Tutte le persone di una squadra devono indossare un abbigliamento superiore uniforme. L'abbigliamento ammesso comprende giacche e pantaloni da training, maglie, T-shirt sportive, polo, pantaloncini sportivi e scarpe sportive. Sono inoltre ammessi cappellini, visiere, fasce assorbenti e fazzoletti sportivi per la testa.
 
-6.2 Tutti i giocatori e le giocatrici devono obbligatoriamente indossare scarpe con suola non marcante.
+6.2 Tutte le persone devono obbligatoriamente indossare scarpe con suola non marcante.
 
 6.3 Non sono ammessi jeans e pantaloni cargo. Non sono inoltre ammessi infradito, sandali e scarpe non sportive.
 
@@ -99,7 +99,7 @@
 
 7.2 Per la squadra vincitrice delle leghe più alte è previsto un trofeo itinerante, che deve essere restituito intatto per la stagione successiva.
 
-7.3 (Conformemente all'ITSF.) Il vincitore della Super League si qualifica automaticamente per la European Champions League dell'anno in corso. Se alla Tablesoccer League partecipano più di 15 squadre, anche la seconda classificata è ammessa. Se partecipano più di 39 squadre, anche la terza classificata è ammessa. (Lega femminile: più di 7 squadre -> la seconda classificata è ammessa; più di 19 squadre -> la terza classificata è ammessa.)
+7.3 (Conformemente all'ITSF.) La squadra vincitrice della Super League si qualifica automaticamente per la European Champions League dell'anno in corso. Se alla Tablesoccer League partecipano più di 15 squadre, anche la seconda classificata è ammessa. Se partecipano più di 39 squadre, anche la terza classificata è ammessa. (Lega femminile: più di 7 squadre -> la seconda classificata è ammessa; più di 19 squadre -> la terza classificata è ammessa.)
 
 7.4 Se una squadra qualificata non desidera partecipare alla Champions League, deve comunicarlo alla STF il più rapidamente possibile. In questo caso subentra la squadra successiva in classifica.
 
@@ -109,7 +109,7 @@
 
 ## 8. Richieste di risarcimento nei confronti della STF
 
-8.1 Le richieste di risarcimento nei confronti della STF, dei suoi organi e del tribunale arbitrale per le loro azioni in base ai presenti statuti e agli altri regolamenti e disposizioni della STF sono escluse, a meno che un titolare di licenza o un(a) atleta dimostri che il danno è stato causato intenzionalmente o per grave negligenza, e che il club o l'atleta abbia adottato tutti i rimedi giuridici per evitare il danno e che il danneggiato non possa ottenere risarcimento in altro modo.
+8.1 Le richieste di risarcimento nei confronti della STF, dei suoi organi e del tribunale arbitrale per le loro azioni in base ai presenti statuti e agli altri regolamenti e disposizioni della STF sono escluse, a meno che una persona titolare di licenza o che pratica attività sportiva dimostri che il danno è stato causato intenzionalmente o per grave negligenza, che il club o la persona interessata abbia adottato tutti i rimedi giuridici per evitare il danno e che la persona danneggiata non possa ottenere risarcimento in altro modo.
 
 ## 9. Clausola di salvaguardia
 
@@ -131,25 +131,25 @@
 
 ## 2. Iscrizione delle squadre
 
-2.1 Ogni squadra della Lega aperta iscrive da un minimo di 6 a un massimo di 9 giocatori. Spetta al club verificare l'eventuale iscrizione sul sito della STF.
+2.1 Ogni squadra della Lega aperta iscrive da un minimo di 6 a un massimo di 9 persone. Spetta al club verificare l'eventuale iscrizione sul sito della STF.
 
 2.2 Ogni squadra femminile iscrive da un minimo di 3 a un massimo di 6 giocatrici. Spetta al club verificare l'iscrizione sul sito della STF.
 
-2.3 In casi giustificati, giocatori/giocatrici possono essere iscritti dopo il termine d'iscrizione. La decisione spetta al comitato organizzativo.
+2.3 In casi giustificati, è possibile iscrivere altre persone dopo il termine d'iscrizione. La decisione spetta al comitato organizzativo.
 
 ## 3. Mancata presentazione di una squadra
 
-3.1 Se una squadra della Lega aperta dispone il giorno della competizione di meno di 5 giocatori, ciò è considerato mancata presentazione. Con 5 giocatori, la prima partita di singolo è considerata persa per 5:3; 5:3. Nella Lega femminile la mancata presentazione si verifica con meno di 3 giocatrici.
+3.1 Se una squadra della Lega aperta dispone il giorno della competizione di meno di 5 persone, ciò è considerato mancata presentazione. Con 5 persone, la prima partita di singolo è considerata persa per 5:3; 5:3. Nella Lega femminile la mancata presentazione si verifica con meno di 3 giocatrici.
 
 3.2 Se una squadra è presente sul luogo di gioco ma per qualsiasi motivo non scende in campo, ciò equivale a una mancata presentazione. Tutti i risultati vengono di conseguenza annullati.
 
 3.3 In tutti questi casi la squadra interessata non ha, ai sensi del punto 2.2, alcun diritto al rimborso delle quote di partecipazione e non è più ammessa al prosieguo della Tablesoccer League.
 
-## 4. Permesso di gioco e tesserino del giocatore
+## 4. Diritto di partecipazione e licenza
 
-4.1 Condizione per la partecipazione di un/una giocatore/giocatrice alla competizione è che disponga, per l'anno in questione, di una licenza annuale STF valida oppure ottenga una licenza giornaliera per la Tablesoccer League.
+4.1 Per partecipare alla competizione, ogni persona deve disporre, per l'anno in questione, di una licenza annuale STF valida oppure ottenere una licenza giornaliera per la Tablesoccer League.
 
-4.2 Durante la stagione in corso un giocatore può essere iscritto a una sola squadra; un cambio di squadra durante la stagione in corso non è consentito.
+4.2 Durante la stagione in corso, ogni persona può essere iscritta a una sola squadra; un cambio di squadra durante la stagione in corso non è consentito.
 
 ## 5. Suddivisione e nomi delle leghe
 
@@ -181,15 +181,15 @@
 
 6.1.8 Per set, ciascuna squadra può prendere 2 timeout.
 
-6.1.9 Nelle prime quattro partite (D1, D2, S1, S2) devono essere schierati sei giocatori diversi. Se sono presenti solo 5 giocatori, la partita S1 è considerata persa per 5:3; 5:3.
+6.1.9 Nelle prime quattro partite (D1, D2, S1, S2) devono essere schierate sei persone diverse. Se sono presenti solo 5 persone, la partita S1 è considerata persa per 5:3; 5:3.
 
-6.1.10 Anche nelle ulteriori due partite (D3, D4) devono essere schierati quattro giocatori diversi.
+6.1.10 Anche nelle ulteriori due partite (D3, D4) devono essere schierate quattro persone diverse.
 
-6.1.11 Un giocatore può essere schierato in un massimo di 2 partite e non può disputare più di un singolo.
+6.1.11 Ogni persona può essere schierata in un massimo di 2 partite e non può disputare più di un singolo.
 
-6.1.12 Le formazioni delle squadre devono essere compilate per intero, inclusi i giocatori di riserva, prima dell'inizio dell'incontro e scambiate fra le squadre.
+6.1.12 Le formazioni delle squadre devono essere compilate per intero, incluse le persone di riserva, prima dell'inizio dell'incontro e scambiate fra le squadre.
 
-6.1.13 Durante un incontro sono possibili due sostituzioni. Possono essere sostituiti soltanto giocatori che abbiano già completato una partita intera, cioè solo in D3 o D4 (donne anche S2). La sostituzione deve avvenire prima dell'inizio di una partita e deve essere comunicata al capitano avversario. Possono essere inseriti solo giocatori che fino a quel momento non abbiano disputato alcuna partita. I giocatori sostituiti non possono pertanto essere reinseriti. Allo stesso modo, i giocatori subentrati non possono essere sostituiti nuovamente.
+6.1.13 Durante un incontro sono possibili due sostituzioni. Possono essere sostituite soltanto le persone che abbiano già completato una partita intera, cioè solo in D3 o D4 (nella lega femminile anche in S2). La sostituzione deve avvenire prima dell'inizio di una partita e deve essere comunicata al capitano avversario. Possono subentrare solo persone che fino a quel momento non abbiano disputato alcuna partita. Le persone sostituite non possono pertanto essere reinserite. Allo stesso modo, le persone subentrate non possono essere sostituite nuovamente.
 
 *Figura 1: Esempio di turno preliminare e partite a eliminazione diretta*
 
@@ -222,7 +222,7 @@
 
 ## 7. Valutazione delle partite
 
-7.1 Vengono disputate partite di singolo e di doppio, ciascuna su 2 set fino a 5 gol con due gol di scarto, fino a un massimo di 6 gol. Poiché sul punteggio di 4:4 si giocano ancora due punti, in ogni set vi è sempre un vincitore. Per ogni set vinto viene assegnato un punto partita: due set vinti = 2:0 punti partita; un set vinto e uno perso = 1:1 punti partita; due set persi = 0:2 punti partita.
+7.1 Vengono disputate partite di singolo e di doppio, ciascuna su 2 set fino a 5 gol con due gol di scarto, fino a un massimo di 6 gol. Poiché sul punteggio di 4:4 si giocano ancora due punti, ogni set si conclude sempre con una vittoria. Per ogni set vinto viene assegnato un punto partita: due set vinti = 2:0 punti partita; un set vinto e uno perso = 1:1 punti partita; due set persi = 0:2 punti partita.
 
 7.2 Incontro vinto = 2 punti di squadra nel turno preliminare. Incontro perso = 0 punti di squadra nel turno preliminare. Incontro in parità (6:6 punti partita) = 1:1 punti di squadra nel turno preliminare.
 
@@ -234,15 +234,15 @@
 
 ## 8. Servizio e scelta del lato del tavolo
 
-8.1 Prima di ogni incontro e prima dello scambio delle formazioni, le rispettive squadre effettuano un sorteggio con una moneta: il vincitore può decidere su quale lato giocare o su quale tavolo iniziare. Il perdente del sorteggio ha l'opzione rimanente. La scelta del lato del tavolo vale per entrambi i tavoli e per l'intero incontro. Il tavolo viene cambiato dopo ogni set. Una squadra ha sempre, sul proprio tavolo di casa, il primo servizio per set.
+8.1 Prima di ogni incontro e prima dello scambio delle formazioni, le rispettive squadre effettuano un sorteggio con una moneta: la squadra vincitrice può decidere su quale lato giocare o su quale tavolo iniziare. L'altra squadra ha l'opzione rimanente. La scelta del lato del tavolo vale per entrambi i tavoli e per l'intero incontro. Il tavolo viene cambiato dopo ogni set. Una squadra ha sempre, sul proprio tavolo di casa, il primo servizio per set.
 
 ## 9. Doppio decisivo
 
-9.1 Prima dell'inizio del doppio decisivo, entrambe le squadre designano due giocatori.
+9.1 Prima dell'inizio del doppio decisivo, entrambe le squadre designano due persone.
 
 9.2 Il doppio decisivo è un set fino a 5 punti con due punti di scarto, fino a un massimo di 8.
 
-9.3 Se le due squadre giocano su modelli di tavolo diversi, il primo punto viene giocato sul primo tavolo. Poi si cambia tavolo e vengono giocate due palline sul secondo tavolo. Successivamente vengono giocate di nuovo due palline sul primo tavolo, e così via. Il vincitore del sorteggio decide tra tavolo di partenza e servizio.
+9.3 Se le due squadre giocano su modelli di tavolo diversi, il primo punto viene giocato sul primo tavolo. Poi si cambia tavolo e vengono giocate due palline sul secondo tavolo. Successivamente vengono giocate di nuovo due palline sul primo tavolo, e così via. La squadra vincitrice del sorteggio decide tra tavolo di partenza e servizio.
 
 9.4 Se entrambe le squadre giocano sullo stesso modello di tavolo, il sorteggio decide quale squadra abbia il servizio.
 

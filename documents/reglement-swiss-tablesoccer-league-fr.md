@@ -39,7 +39,7 @@
   - [1. Tables et balles de jeu](#1-tables-et-balles-de-jeu)
   - [2. Inscription des équipes](#2-inscription-des-equipes)
   - [3. Non-présentation d'une équipe](#3-non-presentation-dune-equipe)
-  - [4. Licence et Autorisation de jouer](#4-licence-et-autorisation-de-jouer)
+  - [4. Licence et droit de participation](#4-licence-et-droit-de-participation)
   - [5. Composition et nom des ligues](#5-composition-et-nom-des-ligues)
   - [6. Mode de jeu](#6-mode-de-jeu)
     - [6.1 Mode de jeu ligue ouverte](#61-mode-de-jeu-ligue-ouverte)
@@ -65,7 +65,7 @@
 
 2.3 Les femmes doivent se décider pour la Tablesoccer League ouverte ou la Tablesoccer League féminine.
 
-2.4 Les joueurs ne peuvent jouer que pour un seul club par saison sportive. Cela signifie que les joueurs ne peuvent pas participer à la Swiss Tablesoccer Cup et à la Swiss Tablesoccer League pour différents clubs.
+2.4 Chaque personne ne peut jouer que pour un seul club par saison sportive. Une même personne ne peut donc pas participer à la Swiss Tablesoccer Cup et à la Swiss Tablesoccer League pour différents clubs.
 
 ## 3. Engagements financiers
 
@@ -87,9 +87,9 @@
 
 ## 6. Tenue vestimentaire
 
-6.1 Tous les joueurs et joueuses d'une équipe doivent porter le même haut. Font partie de la tenue vestimentaire autorisée les vestes et pantalons de survêtement, les maillots, les T-shirts de sport, les polos, les shorts et les chaussures de sport. En outre, les casquettes, visières, bandeaux et foulards sont autorisés.
+6.1 Toutes les personnes d'une équipe doivent porter le même haut. Font partie de la tenue vestimentaire autorisée les vestes et pantalons de survêtement, les maillots, les T-shirts de sport, les polos, les shorts et les chaussures de sport. En outre, les casquettes, visières, bandeaux et foulards sont autorisés.
 
-6.2 Tous les joueurs doivent porter des chaussures avec une semelle non marquante.
+6.2 Toutes les personnes doivent porter des chaussures avec une semelle non marquante.
 
 6.3 Les jeans de toutes sortes, ainsi que les pantalons cargo ne sont pas autorisés. De même, les tongs, sandales et chaussures non sportives ne sont pas autorisées.
 
@@ -109,7 +109,7 @@
 
 ## 8. Actions en réparation contre la STF
 
-8.1 Toute demande de dommages et intérêts à l'encontre de la STF, de ses organes, ou autre, en raison de leurs actions sur la base des présents statuts et des autres règlements et dispositions de la STF est exclue, à moins qu'un licencié ou un(e) sportif(ve) ne prouve que le préjudice a été causé intentionnellement ou par négligence grave, et que le club ou le(la) sportif(ve) a pris toutes les mesures juridiques pour éviter le préjudice et que la personne lésée ne puisse pas obtenir réparation d'une autre manière.
+8.1 Toute demande de dommages et intérêts à l'encontre de la STF, de ses organes, ou autre, en raison de leurs actions sur la base des présents statuts et des autres règlements et dispositions de la STF est exclue, à moins qu'une personne titulaire d'une licence ou pratiquant le sport ne prouve que le préjudice a été causé intentionnellement ou par négligence grave, que le club ou la personne concernée a pris toutes les mesures juridiques pour éviter le préjudice et que la personne lésée ne puisse pas obtenir réparation d'une autre manière.
 
 ## 9. Nullité partielle
 
@@ -131,25 +131,25 @@
 
 ## 2. Inscription des équipes
 
-2.1 Chaque équipe de la Ligue ouverte inscrit de 6 à 9 joueurs. Il revient au club de contrôler la validité de l'inscription sur le site web de la STF.
+2.1 Chaque équipe de la Ligue ouverte inscrit de 6 à 9 personnes. Il revient au club de contrôler la validité de l'inscription sur le site web de la STF.
 
 2.2 Les équipes féminines inscrivent de 3 à 6 joueuses. Il revient au club de contrôler la validité de l'inscription sur le site web de la STF.
 
-2.3 Dans des cas justifiés des joueurs/joueuses peuvent être inscrits après le délai d'inscription. Ceci sera décidé au cas par cas par le comité d'organisation du tournoi.
+2.3 Dans des cas justifiés, des personnes peuvent être inscrites après le délai d'inscription. La décision revient au comité d'organisation du tournoi.
 
 ## 3. Non-présentation d'une équipe
 
-3.1 Si une équipe se présente à la ligue ouverte avec moins de 5 joueurs le jour du match, ceci sera considéré comme une non-présentation. Avec 5 joueurs, le premier match simple est considéré comme perdu avec 5:3, 5:3. Pour la ligue féminine moins de 3 joueuses sera considéré comme une non-présentation.
+3.1 Si une équipe se présente à la ligue ouverte avec moins de 5 personnes le jour du match, ceci sera considéré comme une non-présentation. Avec 5 personnes, le premier match simple est considéré comme perdu avec 5:3, 5:3. Pour la ligue féminine, moins de 3 joueuses constitue une non-présentation.
 
 3.2 Si une équipe est présente sur le lieu du match, mais ne joue pas pour une quelconque raison, ceci sera considéré comme une non-présentation et tous les résultats de cette équipe seront annulés.
 
 3.3 En cas de non-présentation l'équipe fautive sera exclue de la compétition. En outre l'article 2.2 s'applique et l'équipe concernée ne peut prétendre au remboursement des frais d'inscription.
 
-## 4. Licence et Autorisation de jouer
+## 4. Licence et droit de participation
 
-4.1 Pour participer à une compétition, le joueur ou la joueuse doit disposer d'une licence annuelle STF pour l'année concernée ou d'une licence journalière pour la Tablesoccer-League.
+4.1 Pour participer à une compétition, toute personne doit disposer d'une licence annuelle STF pour l'année concernée ou d'une licence journalière pour la Tablesoccer-League.
 
-4.2 Pendant la saison en cours, un joueur peut uniquement être inscrit pour une équipe. Il est donc interdit de changer d'équipe pendant la saison en cours.
+4.2 Pendant la saison en cours, chaque personne ne peut être inscrite que pour une seule équipe. Il est donc interdit de changer d'équipe pendant la saison en cours.
 
 ## 5. Composition et nom des ligues
 
@@ -182,15 +182,15 @@ Toutes les confrontations sont jouées pour établir un classement même s'il n'
 
 6.1.8 Chaque équipe dispose de 2 timeouts par set.
 
-6.1.9 Pour les quatre premiers matchs (D1, D2, S1, S2), il faut six joueurs différents. Si seuls 5 joueurs sont présents, le match S1 est considéré comme perdu 5:3, 5:3.
+6.1.9 Pour les quatre premiers matchs (D1, D2, S1, S2), six personnes différentes doivent être alignées. Si seules 5 personnes sont présentes, le match S1 est considéré comme perdu 5:3, 5:3.
 
-6.1.10 Pour les deux autres matchs (D3, D4), il faut également quatre joueurs différents.
+6.1.10 Pour les deux autres matchs (D3, D4), quatre personnes différentes doivent également être alignées.
 
-6.1.11 Un joueur peut participer à 2 matchs maximum par rencontre dont un seul simple.
+6.1.11 Une personne peut participer à 2 matchs maximum par rencontre, dont un seul simple.
 
-6.1.12 Il faut échanger avec l'équipe adverse et avant la rencontre la composition intégrale des équipes y compris les remplaçants.
+6.1.12 Avant la rencontre, il faut échanger avec l'équipe adverse la composition intégrale des équipes, y compris les personnes remplaçantes.
 
-6.1.13 Pendant une rencontre, il est possible d'effectuer deux remplacements. Seuls les joueurs ayant déjà effectué un match complet, donc uniquement les joueurs des matchs D3 ou D4, peuvent être remplacés (pour les dames à partir du S2). Le remplacement doit s'effectuer avant le match et doit être notifié au capitaine de l'équipe adverse. Seul un joueur n'ayant pas encore joué de match peut remplacer un autre joueur. Ainsi, les joueurs remplacés ne peuvent plus être remplaçants (déjà un match joué). De même, les joueurs remplaçants ayant pris place dans le jeu ne peuvent plus être remplacés.
+6.1.13 Pendant une rencontre, il est possible d'effectuer deux remplacements. Seules les personnes ayant déjà effectué un match complet, donc uniquement celles des matchs D3 ou D4, peuvent être remplacées (dans la ligue féminine, à partir du S2). Le remplacement doit s'effectuer avant le match et doit être notifié au capitaine de l'équipe adverse. Seule une personne n'ayant pas encore joué de match peut remplacer une autre personne. Les personnes remplacées ne peuvent plus être remplaçantes (ayant déjà joué un match). De même, les personnes remplaçantes ayant pris place dans le jeu ne peuvent plus être remplacées.
 
 *Figure 1: Classement tour préliminaire et phase de KO*
 
@@ -235,15 +235,15 @@ Toutes les confrontations sont jouées pour établir un classement même s'il n'
 
 ## 8. Engagement, choix du côté de la table
 
-8.1 Avant chaque match et avant la communication de la composition des équipes entre les capitaines, un tirage au sort est effectué entre les équipes : le gagnant peut décider du côté où il souhaite jouer ou sur quelle table le match commencera. Le perdant du lancer de pièce dispose de l'autre option. Le choix du côté de la table s'applique aux deux tables et pour l'ensemble du match. Les joueurs changent de table après chaque set. L'équipe jouant sur sa table a la 1ere balle d'engagement du set.
+8.1 Avant chaque match et avant la communication de la composition des équipes entre les capitaines, un tirage au sort est effectué entre les équipes : l'équipe qui remporte le tirage peut décider du côté où elle souhaite jouer ou de la table sur laquelle le match commencera. L'autre équipe dispose de l'option restante. Le choix du côté de la table s'applique aux deux tables et pour l'ensemble du match. Les personnes participantes changent de table après chaque set. L'équipe jouant sur sa table a la 1re balle d'engagement du set.
 
 ## 9. Double décisif
 
-9.1 Avant le début du double décisif, chaque équipe définit deux joueurs.
+9.1 Avant le début du double décisif, chaque équipe désigne deux personnes.
 
 9.2 Le double décisif est un set en 5 points avec deux points d'écarts mais 8 au maximum.
 
-9.3 Si les deux équipes jouent sur des modèles de tables différents, le premier point est joué sur la première table. Ensuite, le jeu continue sur la 2eme table où deux balles sont jouées. Ensuite, deux balles sont à nouveau jouées sur la première table et ainsi de suite. Le gagnant du tirage au sort décide entre le choix de la table de départ ou le coup d'envoi.
+9.3 Si les deux équipes jouent sur des modèles de tables différents, le premier point est joué sur la première table. Ensuite, le jeu continue sur la 2e table où deux balles sont jouées. Ensuite, deux balles sont à nouveau jouées sur la première table et ainsi de suite. L'équipe qui remporte le tirage au sort décide entre le choix de la table de départ ou le coup d'envoi.
 
 9.4 Si les deux équipes jouent sur le même modèle de table de jeu, c'est le tirage au sort qui détermine quelle équipe a le coup d'envoi.
 

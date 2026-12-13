@@ -36,7 +36,7 @@
   - [3. Tischwahl](#3-tischwahl)
   - [4. Spielstätte](#4-spielstatte)
   - [5. Heimteam](#5-heimteam)
-  - [6. Schiedsrichter](#6-schiedsrichter)
+  - [6. Schiedsrichter*innen](#6-schiedsrichterinnen)
 
 ---
 
@@ -62,13 +62,13 @@
 
 ### 4. Titel und Preise
 
-**4.1** Das Gewinnerteam darf sich "Cupsieger Swiss Tablesoccer Cup im Jahr 20xx" nennen.
+**4.1** Das Gewinnerteam darf sich "Gewinnerteam im Swiss Tablesoccer Cup 20xx" nennen.
 
 **4.2** Es wird kein Preisgeld ausgeschüttet.
 
 ### 5. Schadenersatzansprüche gegen die STF
 
-**5.1** Schadenersatzansprüche gegen die STF, ihre Organe und das Schiedsgericht wegen ihres Handelns aufgrund der vorliegenden Statuten und der sonstigen Ordnungen und Bestimmungen der STF sind ausgeschlossen, es sei denn, ein Lizenznehmer oder ein/e Sportler/in weist nach, dass die Schädigung vorsätzlich oder grob fahrlässig erfolgt ist, sowie dass der Verein oder der/die Sportler/in sämtliche Rechtsbehelfe zur Abwendung des Schadens ergriffen haben und der Geschädigte nicht anderweitig Schadenersatz erlangen kann.
+**5.1** Schadenersatzansprüche gegen die STF, ihre Organe und das Schiedsgericht wegen ihres Handelns aufgrund der vorliegenden Statuten und der sonstigen Ordnungen und Bestimmungen der STF sind ausgeschlossen, es sei denn, eine lizenznehmende oder sportausübende Person weist nach, dass die Schädigung vorsätzlich oder grob fahrlässig erfolgt ist, dass der Verein oder die sportausübende Person sämtliche Rechtsbehelfe zur Abwendung des Schadens ergriffen hat und dass die geschädigte Person nicht anderweitig Schadenersatz erlangen kann.
 
 ### 6. Salvatorische Klausel
 
@@ -114,6 +114,6 @@
 
 **5.1** Heimteam ist der schlechterplatzierte Verein der letztjährigen Swiss Tablesoccer League.
 
-### 6. Schiedsrichter
+### 6. Schiedsrichter*innen
 
-**6.1** Von der STF werden keine Referees zur Verfügung gestellt. Es ist jedoch gestattet, die Schiedsrichterfrage bilateral zu lösen.
+**6.1** Von der STF werden keine Referees zur Verfügung gestellt. Es ist jedoch gestattet, die Schiedsrichter*innenfrage bilateral zu lösen.

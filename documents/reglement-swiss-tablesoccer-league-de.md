@@ -39,7 +39,7 @@
   - [1. Spieltische und Bälle](#1-spieltische-und-balle)
   - [2. Mannschaftsmeldung](#2-mannschaftsmeldung)
   - [3. Nichtantreten einer Mannschaft](#3-nichtantreten-einer-mannschaft)
-  - [4. Spielerlaubnis und Spielerpass](#4-spielerlaubnis-und-spielerpass)
+  - [4. Spielberechtigung und Lizenz](#4-spielberechtigung-und-lizenz)
   - [5. Liga-Einteilung und Namen](#5-liga-einteilung-und-namen)
   - [6. Modus](#6-modus)
     - [6.1 Modus offene Liga](#61-modus-offene-liga)
@@ -87,9 +87,9 @@
 
 ## 6. Bekleidung
 
-6.1 Alle Spielerinnen und Spieler müssen in einheitlicher Oberbekleidung erscheinen. Zulässige Bekleidung besteht aus Trainingsjacken und -hosen, Trikots, Sport-T-Shirts, Polohemden, kurzen Sporthosen und Sportschuhen. Außerdem sind Kappen, Visoren, Schweißbänder und Sportkopftücher erlaubt.
+6.1 Alle Spielenden müssen in einheitlicher Oberbekleidung erscheinen. Zulässige Bekleidung besteht aus Trainingsjacken und -hosen, Trikots, Sport-T-Shirts, Polohemden, kurzen Sporthosen und Sportschuhen. Außerdem sind Kappen, Visoren, Schweißbänder und Sportkopftücher erlaubt.
 
-6.2 Alle Spielerinnen und Spieler müssen zwingend Schuhe mit nicht abfärbender Sohle tragen.
+6.2 Alle Spielenden müssen zwingend Schuhe mit nicht abfärbender Sohle tragen.
 
 6.3 Unzulässig sind Jeans und Cargo-Hosen. Ebenso sind Flip-Flops, Sandalen und unsportliche Schuhe nicht zulässig.
 
@@ -109,7 +109,7 @@
 
 ## 8. Schadenersatzansprüche gegen die STF
 
-8.1 Schadenersatzansprüche gegen die STF, ihre Organe und das Schiedsgericht wegen ihres Handelns aufgrund der vorliegenden Statuten und der sonstigen Ordnungen und Bestimmungen der STF sind ausgeschlossen, es sein denn, ein Lizenznehmer oder ein/e Sportler/in weist nach, dass die Schädigung vorsätzlich oder grob fahrlässig erfolgt ist, sowie dass der Verein oder der/die Sportler/in sämtliche Rechtsbehelfe zur Abwendung des Schadens ergriffen haben und der Geschädigte nicht anderweitig Schadenersatz erlangen kann.
+8.1 Schadenersatzansprüche gegen die STF, ihre Organe und das Schiedsgericht wegen ihres Handelns aufgrund der vorliegenden Statuten und der sonstigen Ordnungen und Bestimmungen der STF sind ausgeschlossen, es sei denn, eine lizenznehmende oder sportausübende Person weist nach, dass die Schädigung vorsätzlich oder grob fahrlässig erfolgt ist, dass der Verein oder die sportausübende Person sämtliche Rechtsbehelfe zur Abwendung des Schadens ergriffen hat und dass die geschädigte Person nicht anderweitig Schadenersatz erlangen kann.
 
 ## 9. Salvatorische Klausel
 
@@ -131,25 +131,25 @@
 
 ## 2. Mannschaftsmeldung
 
-2.1 Jede Mannschaft meldet in der Offenen Liga mindestens 6 bis maximal 9 Spieler. Der Verein ist dafür verantwortlich, eine allfällige Meldung auf der STF-Homepage zu prüfen.
+2.1 Jede Mannschaft meldet in der Offenen Liga mindestens 6 bis maximal 9 Spielende. Der Verein ist dafür verantwortlich, eine allfällige Meldung auf der STF-Homepage zu prüfen.
 
-2.2 Jede Damen-Mannschaft meldet mindestens 3 bis maximal 6 Spielerinnen. Der Verein ist dafür verantwortlich, die Meldung auf der STF-Homepage zu prüfen.
+2.2 Jede Damen-Mannschaft meldet mindestens 3 bis maximal 6 Spielende. Der Verein ist dafür verantwortlich, die Meldung auf der STF-Homepage zu prüfen.
 
-2.3 In begründeten Fällen dürfen Spieler/innen nach der Anmeldefrist nachgemeldet werden. Der Entscheid fällt das Organisationskomitee.
+2.3 In begründeten Fällen dürfen Spielende nach der Anmeldefrist nachgemeldet werden. Der Entscheid fällt das Organisationskomitee.
 
 ## 3. Nichtantreten einer Mannschaft
 
-3.1 Stehen einer Mannschaft in der Offenen Liga am Spieltag weniger als 5 Spielende zur Verfügung, ist dies ein Nichtantreten. Bei 5 Spielenden ist jeweils das erste Einzelspiel als 5:3; 5:3 Niederlage zu werten. In der Damen Liga ist es bei weniger als 3 Spielerinnen ein Nichtantreten.
+3.1 Stehen einer Mannschaft in der Offenen Liga am Spieltag weniger als 5 Spielende zur Verfügung, ist dies ein Nichtantreten. Bei 5 Spielenden ist jeweils das erste Einzelspiel als 5:3; 5:3 Niederlage zu werten. In der Damen Liga ist es bei weniger als 3 Spielenden ein Nichtantreten.
 
 3.2 Ist eine Mannschaft am Spielort anwesend und tritt jedoch aus irgendwelchen Gründen nicht an, so ist dies mit einem Nichtantreten gleichzusetzen. Alle Ergebnisse werden somit storniert.
 
 3.3 In all diesen Fällen erhält die betreffende Mannschaft gemäß Punkt 2.2 kein Anrecht auf die Rückzahlung der Teilnahmegebühren und ist für den weiteren Verlauf der Tablesoccer League nicht mehr spielberechtigt.
 
-## 4. Spielerlaubnis und Spielerpass
+## 4. Spielberechtigung und Lizenz
 
-4.1 Voraussetzung für die Teilnahme eines/r Spielers/in am Wettbewerb ist, dass er oder sie über eine für das betreffende Jahr gültige STF-Jahreslizenz verfügt oder eine Tageslizenz für die Tablesoccer League löst.
+4.1 Voraussetzung für die Teilnahme einer Person am Wettbewerb ist, dass sie über eine für das betreffende Jahr gültige STF-Jahreslizenz verfügt oder eine Tageslizenz für die Tablesoccer League löst.
 
-4.2 Während der laufenden Saison kann ein Spieler nur für eine Mannschaft gemeldet werden, d.h. ein Wechsel während der laufenden Saison ist nicht gestattet.
+4.2 Während der laufenden Saison darf eine Person nur für eine Mannschaft gemeldet werden, d.h. ein Wechsel während der laufenden Saison ist nicht gestattet.
 
 ## 5. Liga-Einteilung und Namen
 
@@ -181,15 +181,15 @@
 
 6.1.8 Pro Satz dürfen von jeder Mannschaft 2 Timeouts genommen werden.
 
-6.1.9 In den ersten vier Spielen (D1, D2, S1, S2) müssen sechs unterschiedliche Spieler eingesetzt werden. Sollten nur 5 Spieler anwesend sein gilt das Spiel S1 als 5:3; 5:3 verloren.
+6.1.9 In den ersten vier Spielen (D1, D2, S1, S2) müssen sechs unterschiedliche Spielende eingesetzt werden. Sollten nur 5 Spielende anwesend sein, gilt das Spiel S1 als 5:3; 5:3 verloren.
 
-6.1.10 In den weiteren zwei Spielen (D3, D4) müssen ebenfalls vier unterschiedliche Spieler eingesetzt werden.
+6.1.10 In den weiteren zwei Spielen (D3, D4) müssen ebenfalls vier unterschiedliche Spielende eingesetzt werden.
 
-6.1.11 Ein Spieler darf in maximal 2 Spielen eingesetzt werden und nicht mehr als ein Einzel spielen.
+6.1.11 Spielende dürfen in maximal 2 Spielen eingesetzt werden und nicht mehr als ein Einzel spielen.
 
-6.1.12 Die Mannschaftsaufstellungen sind vor Beginn der Begegnung vollständig inkl. der Auswechselspieler einzutragen und auszutauschen.
+6.1.12 Die Mannschaftsaufstellungen sind vor Beginn der Begegnung vollständig inklusive aller für Auswechslungen vorgesehenen Spielenden einzutragen und auszutauschen.
 
-6.1.13 Während einer Begegnung sind zwei Auswechslungen möglich. Es können nur Spieler ausgewechselt werden, die bereits ein komplettes Spiel absolviert haben, d.h. nur in D3 oder D4 (Damen auch S2). Die Auswechslung hat vor Beginn eines Spiels zu erfolgen und muss dem gegnerischen Spielführer mitgeteilt werden. Es können nur Spieler eingewechselt werden, die zuvor noch kein Spiel absolviert haben. Ausgewechselte Spieler können somit nicht mehr eingewechselt werden. Ebenso wenig können eingewechselte Spieler nochmals ausgewechselt werden.
+6.1.13 Während einer Begegnung sind zwei Auswechslungen möglich. Es können nur Spielende ausgewechselt werden, die bereits ein komplettes Spiel absolviert haben, d.h. nur in D3 oder D4 (Damen auch S2). Die Auswechslung hat vor Beginn eines Spiels zu erfolgen und muss der gegnerischen Teamvertretung mitgeteilt werden. Es können nur Spielende eingewechselt werden, die zuvor noch kein Spiel absolviert haben. Ausgewechselte Spielende können somit nicht mehr eingewechselt werden. Ebenso wenig können eingewechselte Spielende nochmals ausgewechselt werden.
 
 *Abbildung 1: Beispiel Vorrunde und KO-Spiele*
 
@@ -212,11 +212,11 @@
 
 6.2.1 In der Vorrunde wie in der KO-Phase werden folgenden Spiele ausgetragen: Doppel 1 - Einzel 1 - Einzel 2 - Doppel 2. Gespielt werden 2 Sätze bis 5 Tore mit zwei Toren Differenz bis maximal 6 Tore.
 
-6.2.2 In den ersten zwei Spielen (D1, S1) müssen drei unterschiedliche Spielerinnen eingesetzt werden.
+6.2.2 In den ersten zwei Spielen (D1, S1) müssen drei unterschiedliche Spielende eingesetzt werden.
 
-6.2.3 In den weiteren zwei Spielen (S2, D2) müssen ebenfalls drei unterschiedliche Spielerinnen eingesetzt werden.
+6.2.3 In den weiteren zwei Spielen (S2, D2) müssen ebenfalls drei unterschiedliche Spielende eingesetzt werden.
 
-6.2.4 Auswechslungen nur erlaubt, wenn eine Spielerin bereits ein komplettes Spiel absolvierte, d.h. nur in S2, D2.
+6.2.4 Auswechslungen sind nur erlaubt, wenn eine spielende Person bereits ein komplettes Spiel absolviert hat, d.h. nur in S2, D2.
 
 6.2.5 Bei den restlichen Punkten ist der Modus der Damen Liga ist identisch zur offenen Liga.
 
@@ -238,7 +238,7 @@
 
 ## 9. Entscheidungsdoppel
 
-9.1 Vor Beginn des Entscheidungsdoppels definieren beide Mannschaften zwei Spieler.
+9.1 Vor Beginn des Entscheidungsdoppels definieren beide Mannschaften zwei Spielende.
 
 9.2 Das Entscheidungsdoppel ist ein Satz auf 5 Punkte mit zwei Abstand bis maximal 8.
 

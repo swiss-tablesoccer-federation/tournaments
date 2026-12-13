@@ -76,20 +76,20 @@ Im Falle von Widersprüchen haben die übergeordneten Regelwerke Vorrang.
 Im Sinne dieses Reglements gelten folgende Begriffe:
 
 - **Aktivität** - Regelmässige Teilnahme am nationalen und/oder internationalen Turnierbetrieb.
-- **A-Kader** - Spieler*innen mit aktueller Priorität für internationale Einsätze und zentraler Rolle.
-- **B-Kader** - Spieler*innen mit Entwicklungspotenzial, die für zukünftige Einsätze aufgebaut werden können.
-- **Captain** - Spieler*in der Nationalmannschaft mit sportlicher Führungsverantwortung während eines Wettkampfs.
+- **A-Kader** - Spielende mit aktueller Priorität für internationale Einsätze und zentraler Rolle.
+- **B-Kader** - Spielende mit Entwicklungspotenzial, die für zukünftige Einsätze aufgebaut werden können.
+- **Captain** - Person aus der Nationalmannschaft mit sportlicher Führungsverantwortung während eines Wettkampfs.
 - **Coach (Nationaltrainer*in)** - Verantwortliche Person für die sportliche Führung, Entwicklung, Selektion und Nomination der Nationalmannschaft.
-- **Doppelkompatibilität** - Spielerische, taktische und kommunikative Abstimmung zwischen zwei Spieler*innen, insbesondere im Hinblick auf eingespielte Doppelkonstellationen (i.e. Dopell-Einsätze).
-- **Multi-Table-Fähigkeit** - Fähigkeit einer Spielerin oder eines Spielers, auf unterschiedlichen Tischtypen konkurrenzfähig zu agieren und sich flexibel an verschiedene Spielbedingungen anzupassen.
+- **Doppelkompatibilität** - Spielerische, taktische und kommunikative Abstimmung zwischen zwei Spielenden, insbesondere im Hinblick auf eingespielte Doppelkonstellationen (i.e. Dopell-Einsätze).
+- **Multi-Table-Fähigkeit** - Fähigkeit von Spielenden, auf unterschiedlichen Tischtypen konkurrenzfähig zu agieren und sich flexibel an verschiedene Spielbedingungen anzupassen.
 - **Nationalmannschaft** - Entspricht dem A-Kader.
-- **Nomination** - Endgültige Bestimmung der Spieler*innen für einen konkreten internationalen Einsatz.
-- **Selektion** - Prozess der Auswahl von Spieler*innen für ein Kader oder einen Wettbewerb.
-- **Sichtungskader** - Erweiterter Kreis von Spieler*innen, die durch den Coach beobachtet werden.
-- **Spielerpool** - Gesamtheit aller potenziell selektionsrelevanten Spieler*innen im Spielbetrieb.
+- **Nomination** - Endgültige Bestimmung der Spielenden für einen konkreten internationalen Einsatz.
+- **Selektion** - Prozess der Auswahl von Spielenden für ein Kader oder einen Wettbewerb.
+- **Sichtungskader** - Erweiterter Kreis von Spielenden, die durch den Coach beobachtet werden.
+- **Pool der Spielenden** - Gesamtheit aller potenziell selektionsrelevanten Spielenden im Spielbetrieb.
 - **Sportlich sinnvolle Teamstruktur** - Zusammensetzung eines Teams, die eine konkurrenzfähige und strategisch sinnvolle Teilnahme an einem Wettbewerb ermöglicht.
 - **Teamfähigkeit** - Fähigkeit, sich konstruktiv in ein Team einzubringen, Verantwortung zu übernehmen und im Sinne des Teamerfolgs zu handeln.
-- **Verfügbarkeit** - Bereitschaft und Möglichkeit einer Spielerin oder eines Spielers, an Trainings, Vorbereitungsmassnahmen und Wettbewerben der Nationalmannschaft teilzunehmen.
+- **Verfügbarkeit** - Bereitschaft und Möglichkeit von Spielenden, an Trainings, Vorbereitungsmassnahmen und Wettbewerben der Nationalmannschaft teilzunehmen.
 - **Vorstand Leistungssport (VL)** - Person innerhalb des STF-Vorstands mit strategischer Verantwortung für den Leistungssport und die Nationalmannschaften.
 
 ### 1.4 Grundprinzipien

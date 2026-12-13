@@ -48,7 +48,7 @@
 
 **1.2** Chaque club ne peut inscrire qu'une seule équipe.
 
-**1.3** Les joueurs et joueuses ne peuvent jouer que pour un seul club au cours d'une même année. Cela signifie qu'ils/elles ne peuvent pas jouer pour différents clubs dans la Swiss Tablesoccer League et la Swiss Tablesoccer Cup.
+**1.3** Chaque personne ne peut jouer que pour un seul club au cours d'une même année. Cela signifie qu'une même personne ne peut pas jouer pour différents clubs dans la Swiss Tablesoccer League et la Swiss Tablesoccer Cup.
 
 ### 2. Obligations financières
 
@@ -68,7 +68,7 @@
 
 ### 5. Demandes de dommages-intérêts à l'encontre de la STF
 
-**5.1** Toute demande de dommages-intérêts à l'encontre de la STF, de ses organes ou du tribunal arbitral, en lien avec l'application des statuts présents ou d'autres règlements et dispositions de la STF, est exclue, sauf si un titulaire de licence ou un(e) sportif(ve) peut prouver que le dommage a été causé intentionnellement ou par négligence grave, que tous les recours juridiques ont été épuisés, et qu'aucune autre compensation n'est possible.
+**5.1** Toute demande de dommages-intérêts à l'encontre de la STF, de ses organes ou du tribunal arbitral, en lien avec l'application des statuts présents ou d'autres règlements et dispositions de la STF, est exclue, sauf si une personne titulaire d'une licence ou pratiquant le sport prouve que le dommage a été causé intentionnellement ou par négligence grave, que le club ou la personne pratiquant le sport a épuisé tous les recours juridiques pour prévenir le dommage, et que la personne lésée ne peut obtenir de dédommagement par un autre moyen.
 
 ### 6. Clause de sauvegarde
 
@@ -86,7 +86,7 @@
 
 **1.4** Le format recommandé est celui de la Swiss Tablesoccer League.[^1] D'un commun accord, il est possible de s'écarter du format standard (par exemple : jouer un Best-of-3 selon le format STL).
 
-**1.5** Après chaque rencontre, l'équipe gagnante ainsi que les joueurs/joueuses ayant participé doivent être communiqués.
+**1.5** Après chaque rencontre, il faut communiquer l'équipe gagnante ainsi que les personnes ayant participé.
 
 **1.6** Si une rencontre n'a pas lieu, les deux clubs sont éliminés de la Coupe.
 
@@ -96,9 +96,9 @@
 
 ### 2. Inscription des équipes
 
-**2.1** Chaque équipe doit inscrire au moins 6 joueurs/joueuses pour la Coupe. Le club est responsable de vérifier l'exactitude de l'inscription sur le site de la STF.
+**2.1** Chaque équipe doit inscrire au moins 6 personnes pour la Coupe. Le club est responsable de vérifier l'exactitude de l'inscription sur le site de la STF.
 
-**2.2** Dans des cas justifiés, il est possible d'ajouter des joueurs/joueuses après la date limite. La décision revient au comité d'organisation.
+**2.2** Dans des cas justifiés, il est possible d'inscrire des personnes supplémentaires après la date limite. La décision revient au comité d'organisation.
 
 ### 3. Choix de la table
 
