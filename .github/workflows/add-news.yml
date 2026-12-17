@@ -1,0 +1,52 @@
+name: Publish Multilingual News
+
+on:
+  repository_dispatch:
+    types: [new-entry]
+
+# Add a fine-grained personal access token with the "Copilot Requests" permission
+# as the COPILOT_GITHUB_TOKEN Actions secret.
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  publish-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Copilot CLI
+        run: npm install --global @github/copilot
+
+      - name: Translate and create localized news
+        id: news
+        env:
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+          COPILOT_AUTO_UPDATE: "false"
+        run: python3 .github/scripts/add_news.py
+
+      - name: Create pull request
+        if: steps.news.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEWS_BRANCH: ${{ steps.news.outputs.branch }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git switch --create "$NEWS_BRANCH"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news/
+          git commit -m "Add multilingual news entry $NEWS_BRANCH"
+          git push --set-upstream origin "$NEWS_BRANCH"
+          gh pr create \
+            --base "$DEFAULT_BRANCH" \
+            --head "$NEWS_BRANCH" \
+            --title "Add multilingual news entry" \
+            --body "Add a new news entry translated into German, English, French, and Italian."
